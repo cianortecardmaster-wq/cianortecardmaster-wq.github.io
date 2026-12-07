@@ -10307,7 +10307,7 @@ h3 {
 .fab-result-card-image .tcg-card-image img {
   height: 100%;
   width: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center top;
   background: linear-gradient(180deg, rgba(0,0,0,.04), rgba(0,0,0,.12));
   border-radius: 0;

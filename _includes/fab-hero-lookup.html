@@ -1,0 +1,27 @@
+{%- assign fab_hero_key = include.name | downcase | replace: 'α', 'a' | replace: '&', ' and ' | slugify: 'latin' -%}
+{%- assign fab_hero_regular = site.data.fab_heroes.regular[fab_hero_key] -%}
+{%- assign fab_hero_young = site.data.fab_heroes.young[fab_hero_key] -%}
+{%- if include.young -%}
+  {%- assign fab_hero = fab_hero_young | default: fab_hero_regular -%}
+{%- else -%}
+  {%- assign fab_hero = fab_hero_regular | default: fab_hero_young -%}
+{%- endif -%}
+{%- assign fab_hero_portrait = include.result.hero_icon | default: include.result.heroIcon | default: include.result.icon -%}
+{%- if fab_hero.portrait -%}
+  {%- assign catalog_portrait = '/' | append: fab_hero.portrait -%}
+  {%- assign fab_hero_portrait = fab_hero_portrait | default: catalog_portrait -%}
+{%- endif -%}
+{% if include.kind == "podium" %}
+  {% assign podium_card_name = fab_hero.name | default: include.name %}
+  {% include tcg-card.html game="fab" name=podium_card_name fab_hero=true fab_card=fab_hero.card cover=true fallback=fab_hero_portrait alt=include.name fallback_alt=include.name %}
+{% elsif include.kind == "avatar" %}
+  <span class="fab-result-hero-avatar{% unless fab_hero_portrait %} is-missing{% endunless %}{% if include.young %} is-young-hero-badge{% endif %}">
+    {% if fab_hero_portrait %}<img src="{{ fab_hero_portrait | relative_url }}" alt="{{ include.name | escape }}" loading="lazy" decoding="async" onerror="this.closest('.fab-result-hero-avatar').classList.add('is-missing');this.remove();">{% endif %}
+    <span>{{ include.name | slice: 0, 1 }}</span>
+  </span>
+{% elsif include.kind == "table" %}
+  <span class="armory-hero-badge armory-hero-badge-normal{% if fab_hero_portrait %} has-image{% endif %}{% if include.young %} armory-hero-badge-young{% endif %}" title="{{ include.name | escape }}">
+    {% if fab_hero_portrait %}<img src="{{ fab_hero_portrait | relative_url }}" alt="{{ include.name | escape }}" loading="lazy" decoding="async" onerror="this.closest('.armory-hero-badge').classList.remove('has-image');this.remove();">{% endif %}
+    <span class="armory-hero-initials">{{ include.name | slice: 0, 1 }}</span>
+  </span>
+{% endif %}

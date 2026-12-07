@@ -99,20 +99,13 @@
           {% assign podium_record = podium_result.record | default: podium_result.campanha | default: podium_result.score | default: "-" %}
           {% assign podium_wins = podium_result.wins | default: podium_result.vitorias | default: "-" %}
           {% assign podium_photo = podium_result.player_image | default: placeholder_photo %}
-          {% assign podium_hero_slug = podium_hero | slugify %}
-          {% if use_young_hero_badges %}
-            {% assign podium_hero_young_slug = site.data.fab_young_hero_badges.aliases[podium_hero_slug] | default: podium_hero_slug %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/young/" | append: podium_hero_young_slug | append: ".webp" %}
-          {% else %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/" | append: podium_hero_slug | append: ".webp" %}
-          {% endif %}
           <article class="fab-result-podium-card fab-result-podium-card-side is-rank-2 is-{{ podium_tone }}">
             <div class="fab-result-winner-hex">
               <img class="fab-result-player-photo" src="{{ podium_photo | relative_url }}" alt="Foto de {{ podium_player | escape }}" loading="lazy" decoding="async">
               <img class="fab-result-winner-frame" src="{{ podium_hex | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
             </div>
             <div class="fab-result-card-art">
-              <div class="fab-result-card-image">{% include tcg-card.html game="fab" name=podium_hero cover=true fallback=podium_hero_fallback alt=podium_hero fallback_alt=podium_hero %}</div>
+              <div class="fab-result-card-image">{% include fab-hero-lookup.html kind="podium" name=podium_hero result=podium_result young=use_young_hero_badges %}</div>
               <div class="fab-result-card-overlay" aria-hidden="true"></div>
               <img class="fab-result-card-frame" src="{{ podium_frame | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
               <div class="fab-result-podium-caption">
@@ -137,20 +130,13 @@
           {% assign podium_record = podium_result.record | default: podium_result.campanha | default: podium_result.score | default: "-" %}
           {% assign podium_wins = podium_result.wins | default: podium_result.vitorias | default: "-" %}
           {% assign podium_photo = podium_result.player_image | default: placeholder_photo %}
-          {% assign podium_hero_slug = podium_hero | slugify %}
-          {% if use_young_hero_badges %}
-            {% assign podium_hero_young_slug = site.data.fab_young_hero_badges.aliases[podium_hero_slug] | default: podium_hero_slug %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/young/" | append: podium_hero_young_slug | append: ".webp" %}
-          {% else %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/" | append: podium_hero_slug | append: ".webp" %}
-          {% endif %}
           <article class="fab-result-podium-card fab-result-podium-card-champion is-rank-1 is-{{ podium_tone }}">
             <div class="fab-result-winner-hex">
               <img class="fab-result-player-photo" src="{{ podium_photo | relative_url }}" alt="Foto de {{ podium_player | escape }}" loading="lazy" decoding="async">
               <img class="fab-result-winner-frame" src="{{ podium_hex | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
             </div>
             <div class="fab-result-card-art">
-              <div class="fab-result-card-image">{% include tcg-card.html game="fab" name=podium_hero cover=true fallback=podium_hero_fallback alt=podium_hero fallback_alt=podium_hero %}</div>
+              <div class="fab-result-card-image">{% include fab-hero-lookup.html kind="podium" name=podium_hero result=podium_result young=use_young_hero_badges %}</div>
               <div class="fab-result-card-overlay" aria-hidden="true"></div>
               <img class="fab-result-card-frame" src="{{ podium_frame | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
               <div class="fab-result-podium-caption">
@@ -175,20 +161,13 @@
           {% assign podium_record = podium_result.record | default: podium_result.campanha | default: podium_result.score | default: "-" %}
           {% assign podium_wins = podium_result.wins | default: podium_result.vitorias | default: "-" %}
           {% assign podium_photo = podium_result.player_image | default: placeholder_photo %}
-          {% assign podium_hero_slug = podium_hero | slugify %}
-          {% if use_young_hero_badges %}
-            {% assign podium_hero_young_slug = site.data.fab_young_hero_badges.aliases[podium_hero_slug] | default: podium_hero_slug %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/young/" | append: podium_hero_young_slug | append: ".webp" %}
-          {% else %}
-            {% assign podium_hero_fallback = "/assets/img/fab-heroes/" | append: podium_hero_slug | append: ".webp" %}
-          {% endif %}
           <article class="fab-result-podium-card fab-result-podium-card-side is-rank-3 is-{{ podium_tone }}">
             <div class="fab-result-winner-hex">
               <img class="fab-result-player-photo" src="{{ podium_photo | relative_url }}" alt="Foto de {{ podium_player | escape }}" loading="lazy" decoding="async">
               <img class="fab-result-winner-frame" src="{{ podium_hex | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
             </div>
             <div class="fab-result-card-art">
-              <div class="fab-result-card-image">{% include tcg-card.html game="fab" name=podium_hero cover=true fallback=podium_hero_fallback alt=podium_hero fallback_alt=podium_hero %}</div>
+              <div class="fab-result-card-image">{% include fab-hero-lookup.html kind="podium" name=podium_hero result=podium_result young=use_young_hero_badges %}</div>
               <div class="fab-result-card-overlay" aria-hidden="true"></div>
               <img class="fab-result-card-frame" src="{{ podium_frame | relative_url }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
               <div class="fab-result-podium-caption">
@@ -246,18 +225,8 @@
             {% assign result_hero = result.hero | default: result.heroi | default: result.deck | default: "Herói" %}
             {% assign result_record = result.record | default: result.campanha | default: result.score | default: "-" %}
             {% assign result_wins = result.wins | default: result.vitorias | default: "-" %}
-            {% assign result_hero_slug = result_hero | slugify %}
-            {% if use_young_hero_badges %}
-              {% assign result_hero_young_slug = site.data.fab_young_hero_badges.aliases[result_hero_slug] | default: result_hero_slug %}
-              {% assign result_hero_local = "/assets/img/fab-heroes/young/" | append: result_hero_young_slug | append: ".webp" %}
-            {% else %}
-              {% assign result_hero_local = "/assets/img/fab-heroes/" | append: result_hero_slug | append: ".webp" %}
-            {% endif %}
             <article class="fab-result-hero-chip">
-              <span class="fab-result-hero-avatar{% if use_young_hero_badges %} is-young-hero-badge{% endif %}">
-                <img src="{{ result_hero_local | relative_url }}" alt="{{ result_hero | escape }}" loading="lazy" decoding="async" onerror="this.closest('.fab-result-hero-avatar').classList.add('is-missing');this.remove();">
-                <span>{{ result_hero | slice: 0, 1 }}</span>
-              </span>
+              {% include fab-hero-lookup.html kind="avatar" name=result_hero result=result young=use_young_hero_badges %}
               <span>
                 <strong>{{ result_hero }}</strong>
                 <small>{{ forloop.index }}º • {{ result_player }} • {{ result_record }} • {{ result_wins }} vitórias</small>
@@ -289,13 +258,6 @@
                 {% assign result_hero = result.hero | default: result.heroi | default: result.deck | default: "Herói" %}
                 {% assign result_record = result.record | default: result.campanha | default: result.score | default: "-" %}
                 {% assign result_wins = result.wins | default: result.vitorias | default: "-" %}
-                {% assign result_hero_slug = result_hero | slugify %}
-                {% if use_young_hero_badges %}
-                  {% assign result_hero_young_slug = site.data.fab_young_hero_badges.aliases[result_hero_slug] | default: result_hero_slug %}
-                  {% assign result_hero_local = "/assets/img/fab-heroes/young/" | append: result_hero_young_slug | append: ".webp" %}
-                {% else %}
-                  {% assign result_hero_local = "/assets/img/fab-heroes/" | append: result_hero_slug | append: ".webp" %}
-                {% endif %}
                 {% assign row_rank_icon = rank_icon_placement %}
                 {% if forloop.index == 1 %}{% assign row_rank_icon = rank_icon_champion %}{% endif %}
                 <tr class="{% if forloop.index == 1 %}is-champion{% elsif forloop.index == 2 %}is-runner-up{% elsif forloop.index == 3 %}is-third-place{% endif %}">
@@ -308,10 +270,7 @@
                   <td><strong>{{ result_player }}</strong></td>
                   <td>
                     <div class="fab-result-table-hero armory-player-cell">
-                      <span class="armory-hero-badge armory-hero-badge-normal has-image{% if use_young_hero_badges %} armory-hero-badge-young{% endif %}" title="{{ result_hero | escape }}">
-                        <img src="{{ result_hero_local | relative_url }}" alt="{{ result_hero | escape }}" loading="lazy" decoding="async" onerror="this.closest('.armory-hero-badge').classList.remove('has-image');this.remove();">
-                        <span class="armory-hero-initials">{{ result_hero | slice: 0, 1 }}</span>
-                      </span>
+                      {% include fab-hero-lookup.html kind="table" name=result_hero result=result young=use_young_hero_badges %}
                       <div>
                         <strong>{{ result_hero }}</strong>
                       </div>

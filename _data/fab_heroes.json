@@ -1,0 +1,1331 @@
+{
+  "regular": {
+    "arakni": {
+      "card": "HNT263-MV",
+      "name": "Arakni, Huntsman",
+      "portrait": "assets/img/fab-heroes/arakni-huntsman.webp"
+    },
+    "arakni-5l-p3d-7hru-7h3-cr4x": {
+      "card": "AAC001",
+      "name": "Arakni, 5L!p3d 7hRu 7h3 cR4X",
+      "portrait": "assets/img/fab-heroes/arakni-5lp3d-7hru-7h3-cr4x.webp"
+    },
+    "arakni-5lp3d-7hru-7h3-cr4x": {
+      "card": "AAC001",
+      "name": "Arakni, 5L!p3d 7hRu 7h3 cR4X",
+      "portrait": "assets/img/fab-heroes/arakni-5lp3d-7hru-7h3-cr4x.webp"
+    },
+    "arakni-huntsman": {
+      "card": "HNT263-MV",
+      "name": "Arakni, Huntsman",
+      "portrait": "assets/img/fab-heroes/arakni-huntsman.webp"
+    },
+    "arakni-marionette": {
+      "card": "HNT001",
+      "name": "Arakni, Marionette",
+      "portrait": "assets/img/fab-heroes/arakni-marionette.webp"
+    },
+    "aurora": {
+      "card": "AST001",
+      "name": "Aurora, Shooting Star",
+      "portrait": "assets/img/fab-heroes/aurora-shooting-star.webp"
+    },
+    "aurora-legacy-of-tempest": {
+      "card": "OMN047",
+      "name": "Aurora, Legacy of Tempest",
+      "portrait": "assets/img/fab-heroes/aurora-legacy-of-tempest.webp"
+    },
+    "aurora-shooting-star": {
+      "card": "AST001",
+      "name": "Aurora, Shooting Star",
+      "portrait": "assets/img/fab-heroes/aurora-shooting-star.webp"
+    },
+    "azalea-ace-in-the-hole": {
+      "card": "AAZ001",
+      "name": "Azalea, Ace in the Hole",
+      "portrait": "assets/img/fab-heroes/azalea-ace-in-the-hole.webp"
+    },
+    "azalea-ace-of-spades": {
+      "card": "OBK080",
+      "name": "Azalea, Ace of Spades",
+      "portrait": "assets/img/fab-heroes/azalea-ace-of-spades.webp"
+    },
+    "babaza-bloodbeat-heartfather": {
+      "card": "MPB002",
+      "name": "Babaza, Bloodbeat Heartfather",
+      "portrait": "assets/img/fab-heroes/babaza-bloodbeat-heartfather.webp"
+    },
+    "betsy-skin-in-the-game": {
+      "card": "HVY045",
+      "name": "Betsy, Skin in the Game",
+      "portrait": "assets/img/fab-heroes/betsy-skin-in-the-game.webp"
+    },
+    "bolfar-bear-hands": {
+      "card": "SMP001",
+      "name": "Bolfar, Bear Hands",
+      "portrait": "assets/img/fab-heroes/bolfar-bear-hands.webp"
+    },
+    "boltyn": {
+      "card": "ASB001",
+      "name": "Ser Boltyn, Breaker of Dawn",
+      "portrait": "assets/img/fab-heroes/ser-boltyn-breaker-of-dawn.webp"
+    },
+    "boltyn-breaker-of-dawn": {
+      "card": "ASB001",
+      "name": "Ser Boltyn, Breaker of Dawn",
+      "portrait": "assets/img/fab-heroes/ser-boltyn-breaker-of-dawn.webp"
+    },
+    "bravo": {
+      "card": "U-CRU022",
+      "name": "Bravo, Showstopper",
+      "portrait": "assets/img/fab-heroes/bravo-showstopper.webp"
+    },
+    "bravo-showstopper": {
+      "card": "U-CRU022",
+      "name": "Bravo, Showstopper",
+      "portrait": "assets/img/fab-heroes/bravo-showstopper.webp"
+    },
+    "bravo-star-of-the-show": {
+      "card": "EVR017",
+      "name": "Bravo, Star of the Show",
+      "portrait": "assets/img/fab-heroes/bravo-star-of-the-show.webp"
+    },
+    "briar": {
+      "card": "ROS254-MV",
+      "name": "Briar, Warden of Thorns",
+      "portrait": "assets/img/fab-heroes/briar-warden-of-thorns.webp"
+    },
+    "briar-warden-of-thorns": {
+      "card": "ROS254-MV",
+      "name": "Briar, Warden of Thorns",
+      "portrait": "assets/img/fab-heroes/briar-warden-of-thorns.webp"
+    },
+    "brutus-summa-rudis": {
+      "card": "JDG024-CF",
+      "name": "Brutus, Summa Rudis",
+      "portrait": "assets/img/fab-heroes/brutus-summa-rudis.webp"
+    },
+    "chane-bound-by-shadow": {
+      "card": "U-MON153",
+      "name": "Chane, Bound by Shadow",
+      "portrait": "assets/img/fab-heroes/chane-bound-by-shadow.webp"
+    },
+    "cindra-dracai-of-retribution": {
+      "card": "HNT054",
+      "name": "Cindra, Dracai of Retribution",
+      "portrait": "assets/img/fab-heroes/cindra-dracai-of-retribution.webp"
+    },
+    "dash-i-o": {
+      "card": "AIO001",
+      "name": "Dash I/O",
+      "portrait": "assets/img/fab-heroes/dash-io.webp"
+    },
+    "dash-inventor-extraordinaire": {
+      "card": "U-CRU098",
+      "name": "Dash, Inventor Extraordinaire",
+      "portrait": "assets/img/fab-heroes/dash-inventor-extraordinaire.webp"
+    },
+    "dash-io": {
+      "card": "AIO001",
+      "name": "Dash I/O",
+      "portrait": "assets/img/fab-heroes/dash-io.webp"
+    },
+    "dorinthea-ironsong": {
+      "card": "U-CRU076",
+      "name": "Dorinthea Ironsong",
+      "portrait": "assets/img/fab-heroes/dorinthea-ironsong.webp"
+    },
+    "dr-mortimer-blight-of-the-pits": {
+      "card": "AMO001-RF",
+      "name": "Dr. Mortimer, Blight of the Pits",
+      "portrait": "assets/img/fab-heroes/dr-mortimer-blight-of-the-pits.webp"
+    },
+    "dromai-ash-artist": {
+      "card": "UPR001",
+      "name": "Dromai, Ash Artist",
+      "portrait": "assets/img/fab-heroes/dromai-ash-artist.webp"
+    },
+    "enigma-ledger-of-ancestry": {
+      "card": "MST025",
+      "name": "Enigma, Ledger of Ancestry",
+      "portrait": "assets/img/fab-heroes/enigma-ledger-of-ancestry.webp"
+    },
+    "fai": {
+      "card": "UPR044",
+      "name": "Fai, Rising Rebellion",
+      "portrait": "assets/img/fab-heroes/fai-rising-rebellion.webp"
+    },
+    "fai-rising-rebellion": {
+      "card": "UPR044",
+      "name": "Fai, Rising Rebellion",
+      "portrait": "assets/img/fab-heroes/fai-rising-rebellion.webp"
+    },
+    "fang-dracai-of-blades": {
+      "card": "HNT098",
+      "name": "Fang, Dracai of Blades",
+      "portrait": "assets/img/fab-heroes/fang-dracai-of-blades.webp"
+    },
+    "fightmaster-kox": {
+      "card": "SMP003",
+      "name": "Fightmaster Kox",
+      "portrait": "assets/img/fab-heroes/fightmaster-kox.webp"
+    },
+    "florian": {
+      "card": "ROS001",
+      "name": "Florian, Rotwood Harbinger",
+      "portrait": "assets/img/fab-heroes/florian-rotwood-harbinger.webp"
+    },
+    "florian-rotwood-harbinger": {
+      "card": "ROS001",
+      "name": "Florian, Rotwood Harbinger",
+      "portrait": "assets/img/fab-heroes/florian-rotwood-harbinger.webp"
+    },
+    "gravy-bones": {
+      "card": "SEA043",
+      "name": "Gravy Bones, Shipwrecked Looter",
+      "portrait": "assets/img/fab-heroes/gravy-bones-shipwrecked-looter.webp"
+    },
+    "gravy-bones-shipwrecked-looter": {
+      "card": "SEA043",
+      "name": "Gravy Bones, Shipwrecked Looter",
+      "portrait": "assets/img/fab-heroes/gravy-bones-shipwrecked-looter.webp"
+    },
+    "groundbreaker-crix": {
+      "card": "SMP004",
+      "name": "Groundbreaker Crix",
+      "portrait": "assets/img/fab-heroes/groundbreaker-crix.webp"
+    },
+    "hala": {
+      "card": "MPW003",
+      "name": "Hala, Bladesaint of the Vow",
+      "portrait": "assets/img/fab-heroes/hala-bladesaint-of-the-vow.webp"
+    },
+    "hala-bladesaint-of-the-vow": {
+      "card": "MPW003",
+      "name": "Hala, Bladesaint of the Vow",
+      "portrait": "assets/img/fab-heroes/hala-bladesaint-of-the-vow.webp"
+    },
+    "huxley-racketeer": {
+      "card": "OBK071",
+      "name": "Huxley, Racketeer",
+      "portrait": "assets/img/fab-heroes/huxley-racketeer.webp"
+    },
+    "ira": {
+      "card": "ASR001-RF",
+      "name": "Ira, Scarlet Revenger",
+      "portrait": "assets/img/fab-heroes/ira-scarlet-revenger.webp"
+    },
+    "ira-scarlet-revenger": {
+      "card": "ASR001-RF",
+      "name": "Ira, Scarlet Revenger",
+      "portrait": "assets/img/fab-heroes/ira-scarlet-revenger.webp"
+    },
+    "iyslander": {
+      "card": "UPR102",
+      "name": "Iyslander, Stormbind",
+      "portrait": "assets/img/fab-heroes/iyslander-stormbind.webp"
+    },
+    "iyslander-stormbind": {
+      "card": "UPR102",
+      "name": "Iyslander, Stormbind",
+      "portrait": "assets/img/fab-heroes/iyslander-stormbind.webp"
+    },
+    "jarl-vetrei-i": {
+      "card": "MPG000-MV",
+      "name": "Jarl Vetreiði",
+      "portrait": "assets/img/fab-heroes/jarl-vetreidi.webp"
+    },
+    "jarl-vetreidi": {
+      "card": "MPG000-MV",
+      "name": "Jarl Vetreiði",
+      "portrait": "assets/img/fab-heroes/jarl-vetreidi.webp"
+    },
+    "kano-dracai-of-aether": {
+      "card": "U-CRU158",
+      "name": "Kano, Dracai of Aether",
+      "portrait": "assets/img/fab-heroes/kano-dracai-of-aether.webp"
+    },
+    "kassai-of-the-golden-sand": {
+      "card": "HVY090",
+      "name": "Kassai of the Golden Sand",
+      "portrait": "assets/img/fab-heroes/kassai-of-the-golden-sand.webp"
+    },
+    "katsu-the-wanderer": {
+      "card": "OUT045",
+      "name": "Katsu, the Wanderer",
+      "portrait": "assets/img/fab-heroes/katsu-the-wanderer.webp"
+    },
+    "kayo": {
+      "card": "AKO001",
+      "name": "Kayo, Armed and Dangerous",
+      "portrait": "assets/img/fab-heroes/kayo-armed-and-dangerous.webp"
+    },
+    "kayo-armed-and-dangerous": {
+      "card": "AKO001",
+      "name": "Kayo, Armed and Dangerous",
+      "portrait": "assets/img/fab-heroes/kayo-armed-and-dangerous.webp"
+    },
+    "kayo-underhanded-cheat": {
+      "card": "SUP063",
+      "name": "Kayo, Underhanded Cheat",
+      "portrait": "assets/img/fab-heroes/kayo-underhanded-cheat.webp"
+    },
+    "levia": {
+      "card": "DTD103",
+      "name": "Levia, Shadowborn Abomination",
+      "portrait": "assets/img/fab-heroes/levia-shadowborn-abomination.webp"
+    },
+    "levia-shadowborn-abomination": {
+      "card": "DTD103",
+      "name": "Levia, Shadowborn Abomination",
+      "portrait": "assets/img/fab-heroes/levia-shadowborn-abomination.webp"
+    },
+    "lexi": {
+      "card": "U-ELE031",
+      "name": "Lexi, Livewire",
+      "portrait": "assets/img/fab-heroes/lexi-livewire.webp"
+    },
+    "lexi-livewire": {
+      "card": "U-ELE031",
+      "name": "Lexi, Livewire",
+      "portrait": "assets/img/fab-heroes/lexi-livewire.webp"
+    },
+    "lyath-goldmane-vile-savant": {
+      "card": "SUP071",
+      "name": "Lyath Goldmane, Vile Savant",
+      "portrait": "assets/img/fab-heroes/lyath-goldmane-vile-savant.webp"
+    },
+    "malice-domina-of-the-dead": {
+      "card": "AMA001-RF",
+      "name": "Malice, Domina of the Dead",
+      "portrait": "assets/img/fab-heroes/malice-domina-of-the-dead.webp"
+    },
+    "marlynn-treasure-hunter": {
+      "card": "SEA082",
+      "name": "Marlynn, Treasure Hunter",
+      "portrait": "assets/img/fab-heroes/marlynn-treasure-hunter.webp"
+    },
+    "maxx-the-hype-nitro": {
+      "card": "AMX001",
+      "name": "Maxx 'The Hype' Nitro",
+      "portrait": "assets/img/fab-heroes/maxx-the-hype-nitro.webp"
+    },
+    "min-genius": {
+      "card": "AMG001-RF",
+      "name": "Min, Genius",
+      "portrait": "assets/img/fab-heroes/min-genius.webp"
+    },
+    "nuu-alluring-desire": {
+      "card": "MST001",
+      "name": "Nuu, Alluring Desire",
+      "portrait": "assets/img/fab-heroes/nuu-alluring-desire.webp"
+    },
+    "oldhim-grandfather-of-eternity": {
+      "card": "U-ELE001",
+      "name": "Oldhim, Grandfather of Eternity",
+      "portrait": "assets/img/fab-heroes/oldhim-grandfather-of-eternity.webp"
+    },
+    "olympia": {
+      "card": "AOL001",
+      "name": "Olympia, Prized Fighter",
+      "portrait": "assets/img/fab-heroes/olympia-prized-fighter.webp"
+    },
+    "olympia-prized-fighter": {
+      "card": "AOL001",
+      "name": "Olympia, Prized Fighter",
+      "portrait": "assets/img/fab-heroes/olympia-prized-fighter.webp"
+    },
+    "oscilio-constella-intelligence": {
+      "card": "ROS019",
+      "name": "Oscilio, Constella Intelligence",
+      "portrait": "assets/img/fab-heroes/oscilio-constella-intelligence.webp"
+    },
+    "oscilio-forked-continuum": {
+      "card": "OMN094",
+      "name": "Oscilio, Forked Continuum",
+      "portrait": "assets/img/fab-heroes/oscilio-forked-continuum.webp"
+    },
+    "pleiades": {
+      "card": "APS001",
+      "name": "Pleiades, Superstar",
+      "portrait": "assets/img/fab-heroes/pleiades-superstar.webp"
+    },
+    "pleiades-superstar": {
+      "card": "APS001",
+      "name": "Pleiades, Superstar",
+      "portrait": "assets/img/fab-heroes/pleiades-superstar.webp"
+    },
+    "prism": {
+      "card": "DTD001",
+      "name": "Prism, Awakener of Sol",
+      "portrait": "assets/img/fab-heroes/prism-awakener-of-sol.webp"
+    },
+    "prism-awakener-of-sol": {
+      "card": "DTD001",
+      "name": "Prism, Awakener of Sol",
+      "portrait": "assets/img/fab-heroes/prism-awakener-of-sol.webp"
+    },
+    "prism-sculptor-of-arc-light": {
+      "card": "APR001",
+      "name": "Prism, Sculptor of Arc Light",
+      "portrait": "assets/img/fab-heroes/prism-sculptor-of-arc-light.webp"
+    },
+    "puffin": {
+      "card": "SEA001",
+      "name": "Puffin, Hightail",
+      "portrait": "assets/img/fab-heroes/puffin-hightail.webp"
+    },
+    "puffin-hightail": {
+      "card": "SEA001",
+      "name": "Puffin, Hightail",
+      "portrait": "assets/img/fab-heroes/puffin-hightail.webp"
+    },
+    "reya-the-unyielding": {
+      "card": "SMP005",
+      "name": "Reya, the Unyielding",
+      "portrait": "assets/img/fab-heroes/reya-the-unyielding.webp"
+    },
+    "rhinar-reckless-rampage": {
+      "card": "ARR001",
+      "name": "Rhinar, Reckless Rampage",
+      "portrait": "assets/img/fab-heroes/rhinar-reckless-rampage.webp"
+    },
+    "riptide-lurker-of-the-deep": {
+      "card": "OUT091",
+      "name": "Riptide, Lurker of the Deep",
+      "portrait": "assets/img/fab-heroes/riptide-lurker-of-the-deep.webp"
+    },
+    "ser-boltyn-breaker-of-dawn": {
+      "card": "ASB001",
+      "name": "Ser Boltyn, Breaker of Dawn",
+      "portrait": "assets/img/fab-heroes/ser-boltyn-breaker-of-dawn.webp"
+    },
+    "taipanis-dracai-of-judgement": {
+      "card": "JDG001-CF",
+      "name": "Taipanis, Dracai of Judgement",
+      "portrait": "assets/img/fab-heroes/taipanis-dracai-of-judgement.webp"
+    },
+    "teklovossen": {
+      "card": "EVO007",
+      "name": "Teklovossen, Esteemed Magnate",
+      "portrait": "assets/img/fab-heroes/teklovossen-esteemed-magnate.webp"
+    },
+    "teklovossen-esteemed-magnate": {
+      "card": "EVO007",
+      "name": "Teklovossen, Esteemed Magnate",
+      "portrait": "assets/img/fab-heroes/teklovossen-esteemed-magnate.webp"
+    },
+    "the-librarian-magister-of-history": {
+      "card": "JDG062-CF",
+      "name": "The Librarian, Magister of History",
+      "portrait": "assets/img/fab-heroes/the-librarian-magister-of-history.webp"
+    },
+    "theryon-magister-of-justice": {
+      "card": "JDG006-CF",
+      "name": "Theryon, Magister of Justice",
+      "portrait": "assets/img/fab-heroes/theryon-magister-of-justice.webp"
+    },
+    "tuffnut-bumbling-hulkster": {
+      "card": "SUP001",
+      "name": "Tuffnut, Bumbling Hulkster",
+      "portrait": "assets/img/fab-heroes/tuffnut-bumbling-hulkster.webp"
+    },
+    "uzuri-switchblade": {
+      "card": "OUT001",
+      "name": "Uzuri, Switchblade",
+      "portrait": "assets/img/fab-heroes/uzuri-switchblade.webp"
+    },
+    "valda": {
+      "card": "MPG001",
+      "name": "Valda, Seismic Impact",
+      "portrait": "assets/img/fab-heroes/valda-seismic-impact.webp"
+    },
+    "valda-seismic-impact": {
+      "card": "MPG001",
+      "name": "Valda, Seismic Impact",
+      "portrait": "assets/img/fab-heroes/valda-seismic-impact.webp"
+    },
+    "verdance-thorn-of-the-rose": {
+      "card": "ROS013",
+      "name": "Verdance, Thorn of the Rose",
+      "portrait": "assets/img/fab-heroes/verdance-thorn-of-the-rose.webp"
+    },
+    "victor-goldmane-high-and-mighty": {
+      "card": "HVY047",
+      "name": "Victor Goldmane, High and Mighty",
+      "portrait": "assets/img/fab-heroes/victor-goldmane-high-and-mighty.webp"
+    },
+    "victor-goldmane-match-fixer": {
+      "card": "SMP006",
+      "name": "Victor Goldmane, Match Fixer",
+      "portrait": "assets/img/fab-heroes/victor-goldmane-match-fixer.webp"
+    },
+    "viserai": {
+      "card": "AVS001",
+      "name": "Viserai, Rune Blood",
+      "portrait": "assets/img/fab-heroes/viserai-rune-blood.webp"
+    },
+    "viserai-rune-blood": {
+      "card": "AVS001",
+      "name": "Viserai, Rune Blood",
+      "portrait": "assets/img/fab-heroes/viserai-rune-blood.webp"
+    },
+    "viserai-the-forsaken": {
+      "card": "IAR106",
+      "name": "Viserai, the Forsaken",
+      "portrait": "assets/img/fab-heroes/viserai-the-forsaken.webp"
+    },
+    "vyle-catalyst-of-collapse": {
+      "card": "OBK012",
+      "name": "Vyle, Catalyst of Collapse",
+      "portrait": "assets/img/fab-heroes/vyle-catalyst-of-collapse.webp"
+    },
+    "vynnset-iron-maiden": {
+      "card": "DTD133",
+      "name": "Vynnset, Iron Maiden",
+      "portrait": "assets/img/fab-heroes/vynnset-iron-maiden.webp"
+    },
+    "zen-tamer-of-purpose": {
+      "card": "MST046",
+      "name": "Zen, Tamer of Purpose",
+      "portrait": "assets/img/fab-heroes/zen-tamer-of-purpose.webp"
+    },
+    "ziggy-starlight": {
+      "card": "AZS001-RF",
+      "name": "Zyggy Starlight",
+      "portrait": "assets/img/fab-heroes/zyggy-starlight.webp"
+    },
+    "zuul-clubcaste": {
+      "card": "MPB004",
+      "name": "Zuul, Clubcaste",
+      "portrait": "assets/img/fab-heroes/zuul-clubcaste.webp"
+    },
+    "zyggy-starlight": {
+      "card": "AZS001-RF",
+      "name": "Zyggy Starlight",
+      "portrait": "assets/img/fab-heroes/zyggy-starlight.webp"
+    }
+  },
+  "young": {
+    "a-01-first-cogwarden": {
+      "card": "OBK089",
+      "name": "α-01, First Cogwarden",
+      "portrait": "assets/img/fab-heroes/young/a-01-first-cogwarden.webp"
+    },
+    "arakni": {
+      "card": "MPA001",
+      "name": "Arakni",
+      "portrait": "assets/img/fab-heroes/young/arakni.webp"
+    },
+    "arakni-5l-p3d-7hru-7h3-cr4x": {
+      "card": "MPA001",
+      "name": "Arakni",
+      "portrait": "assets/img/fab-heroes/young/arakni.webp"
+    },
+    "arakni-huntsman": {
+      "card": "MPA001",
+      "name": "Arakni",
+      "portrait": "assets/img/fab-heroes/young/arakni.webp"
+    },
+    "arakni-marionette": {
+      "card": "MPA001",
+      "name": "Arakni",
+      "portrait": "assets/img/fab-heroes/young/arakni.webp"
+    },
+    "arakni-solitary-confinement": {
+      "card": "HNT262-MV",
+      "name": "Arakni, Solitary Confinement",
+      "portrait": "assets/img/fab-heroes/young/arakni-solitary-confinement.webp"
+    },
+    "arakni-web-of-deceit": {
+      "card": "SAR001",
+      "name": "Arakni, Web of Deceit",
+      "portrait": "assets/img/fab-heroes/young/arakni-web-of-deceit.webp"
+    },
+    "aurora": {
+      "card": "ROS008",
+      "name": "Aurora",
+      "portrait": "assets/img/fab-heroes/young/aurora.webp"
+    },
+    "aurora-emissary-of-lightning": {
+      "card": "OMN048",
+      "name": "Aurora, Emissary of Lightning",
+      "portrait": "assets/img/fab-heroes/young/aurora-emissary-of-lightning.webp"
+    },
+    "aurora-legacy-of-tempest": {
+      "card": "ROS008",
+      "name": "Aurora",
+      "portrait": "assets/img/fab-heroes/young/aurora.webp"
+    },
+    "aurora-shooting-star": {
+      "card": "ROS008",
+      "name": "Aurora",
+      "portrait": "assets/img/fab-heroes/young/aurora.webp"
+    },
+    "azalea": {
+      "card": "SAZ001",
+      "name": "Azalea",
+      "portrait": "assets/img/fab-heroes/young/azalea.webp"
+    },
+    "azalea-ace-in-the-hole": {
+      "card": "SAZ001",
+      "name": "Azalea",
+      "portrait": "assets/img/fab-heroes/young/azalea.webp"
+    },
+    "azalea-lone-vigilante": {
+      "card": "OBK081",
+      "name": "Azalea, Lone Vigilante",
+      "portrait": "assets/img/fab-heroes/young/azalea-lone-vigilante.webp"
+    },
+    "baalghor-omen-of-the-end": {
+      "card": "IAR159-RF",
+      "name": "Baalghor, Omen of the End",
+      "portrait": "assets/img/fab-heroes/young/baalghor-omen-of-the-end.webp"
+    },
+    "babaza": {
+      "card": "MPB003",
+      "name": "Babaza",
+      "portrait": "assets/img/fab-heroes/young/babaza.webp"
+    },
+    "benji": {
+      "card": "OUT047",
+      "name": "Benji, the Piercing Wind",
+      "portrait": "assets/img/fab-heroes/young/benji-the-piercing-wind.webp"
+    },
+    "benji-piercing-wind": {
+      "card": "OUT047",
+      "name": "Benji, the Piercing Wind",
+      "portrait": "assets/img/fab-heroes/young/benji-the-piercing-wind.webp"
+    },
+    "benji-the-piercing-wind": {
+      "card": "OUT047",
+      "name": "Benji, the Piercing Wind",
+      "portrait": "assets/img/fab-heroes/young/benji-the-piercing-wind.webp"
+    },
+    "betsy": {
+      "card": "HVY046",
+      "name": "Betsy",
+      "portrait": "assets/img/fab-heroes/young/betsy.webp"
+    },
+    "betsy-skin-in-the-game": {
+      "card": "HVY046",
+      "name": "Betsy",
+      "portrait": "assets/img/fab-heroes/young/betsy.webp"
+    },
+    "blaze": {
+      "card": "SBZ001",
+      "name": "Blaze, Firemind",
+      "portrait": "assets/img/fab-heroes/young/blaze-firemind.webp"
+    },
+    "blaze-firemind": {
+      "card": "SBZ001",
+      "name": "Blaze, Firemind",
+      "portrait": "assets/img/fab-heroes/young/blaze-firemind.webp"
+    },
+    "boltyn": {
+      "card": "SBL001",
+      "name": "Boltyn",
+      "portrait": "assets/img/fab-heroes/young/boltyn.webp"
+    },
+    "boltyn-breaker-of-dawn": {
+      "card": "SBL001",
+      "name": "Boltyn",
+      "portrait": "assets/img/fab-heroes/young/boltyn.webp"
+    },
+    "bravo": {
+      "card": "MPG129-CF",
+      "name": "Bravo",
+      "portrait": "assets/img/fab-heroes/young/bravo.webp"
+    },
+    "bravo-flattering-showman": {
+      "card": "SBR001",
+      "name": "Bravo, Flattering Showman",
+      "portrait": "assets/img/fab-heroes/young/bravo-flattering-showman.webp"
+    },
+    "bravo-showstopper": {
+      "card": "MPG129-CF",
+      "name": "Bravo",
+      "portrait": "assets/img/fab-heroes/young/bravo.webp"
+    },
+    "bravo-star-of-the-show": {
+      "card": "MPG129-CF",
+      "name": "Bravo",
+      "portrait": "assets/img/fab-heroes/young/bravo.webp"
+    },
+    "brevant": {
+      "card": "TCC027-RF",
+      "name": "Brevant, Civic Protector",
+      "portrait": "assets/img/fab-heroes/young/brevant-civic-protector.webp"
+    },
+    "brevant-civic-protector": {
+      "card": "TCC027-RF",
+      "name": "Brevant, Civic Protector",
+      "portrait": "assets/img/fab-heroes/young/brevant-civic-protector.webp"
+    },
+    "briar": {
+      "card": "SBA001",
+      "name": "Briar",
+      "portrait": "assets/img/fab-heroes/young/briar.webp"
+    },
+    "chane": {
+      "card": "U-MON154",
+      "name": "Chane",
+      "portrait": "assets/img/fab-heroes/young/chane.webp"
+    },
+    "chane-bound-by-shadow": {
+      "card": "U-MON154",
+      "name": "Chane",
+      "portrait": "assets/img/fab-heroes/young/chane.webp"
+    },
+    "cindra": {
+      "card": "HNT055",
+      "name": "Cindra",
+      "portrait": "assets/img/fab-heroes/young/cindra.webp"
+    },
+    "cindra-dracai-of-retribution": {
+      "card": "HNT055",
+      "name": "Cindra",
+      "portrait": "assets/img/fab-heroes/young/cindra.webp"
+    },
+    "dash": {
+      "card": "SDA001",
+      "name": "Dash",
+      "portrait": "assets/img/fab-heroes/young/dash.webp"
+    },
+    "dash-database": {
+      "card": "EVO002",
+      "name": "Dash, Database",
+      "portrait": "assets/img/fab-heroes/young/dash-database.webp"
+    },
+    "dash-i-o": {
+      "card": "SDA001",
+      "name": "Dash",
+      "portrait": "assets/img/fab-heroes/young/dash.webp"
+    },
+    "dash-inventor-extraordinaire": {
+      "card": "SDA001",
+      "name": "Dash",
+      "portrait": "assets/img/fab-heroes/young/dash.webp"
+    },
+    "dash-io": {
+      "card": "SDA001",
+      "name": "Dash",
+      "portrait": "assets/img/fab-heroes/young/dash.webp"
+    },
+    "data-doll-mk2": {
+      "card": "U-CRU099",
+      "name": "Data Doll MKII",
+      "portrait": "assets/img/fab-heroes/young/data-doll-mkii.webp"
+    },
+    "data-doll-mkii": {
+      "card": "U-CRU099",
+      "name": "Data Doll MKII",
+      "portrait": "assets/img/fab-heroes/young/data-doll-mkii.webp"
+    },
+    "dorinthea": {
+      "card": "SDO001",
+      "name": "Dorinthea",
+      "portrait": "assets/img/fab-heroes/young/dorinthea.webp"
+    },
+    "dorinthea-ironsong": {
+      "card": "SDO001",
+      "name": "Dorinthea",
+      "portrait": "assets/img/fab-heroes/young/dorinthea.webp"
+    },
+    "dorinthea-quicksilver-prodigy": {
+      "card": "DDD001",
+      "name": "Dorinthea, Quicksilver Prodigy",
+      "portrait": "assets/img/fab-heroes/young/dorinthea-quicksilver-prodigy.webp"
+    },
+    "dr-mortimer": {
+      "card": "MPA003",
+      "name": "Dr. Mortimer",
+      "portrait": "assets/img/fab-heroes/young/dr-mortimer.webp"
+    },
+    "dr-mortman": {
+      "card": "MPA003",
+      "name": "Dr. Mortimer",
+      "portrait": "assets/img/fab-heroes/young/dr-mortimer.webp"
+    },
+    "dromai": {
+      "card": "UPR002",
+      "name": "Dromai",
+      "portrait": "assets/img/fab-heroes/young/dromai.webp"
+    },
+    "dromai-ash-artist": {
+      "card": "UPR002",
+      "name": "Dromai",
+      "portrait": "assets/img/fab-heroes/young/dromai.webp"
+    },
+    "emperor": {
+      "card": "DYN001-CF",
+      "name": "Emperor, Dracai of Aesir",
+      "portrait": "assets/img/fab-heroes/young/emperor-dracai-of-aesir.webp"
+    },
+    "emperor-dracai-of-aesir": {
+      "card": "DYN001-CF",
+      "name": "Emperor, Dracai of Aesir",
+      "portrait": "assets/img/fab-heroes/young/emperor-dracai-of-aesir.webp"
+    },
+    "enigma": {
+      "card": "SEN001",
+      "name": "Enigma",
+      "portrait": "assets/img/fab-heroes/young/enigma.webp"
+    },
+    "enigma-ledger-of-ancestry": {
+      "card": "SEN001",
+      "name": "Enigma",
+      "portrait": "assets/img/fab-heroes/young/enigma.webp"
+    },
+    "enigma-new-moon": {
+      "card": "MST238-MV",
+      "name": "Enigma, New Moon",
+      "portrait": "assets/img/fab-heroes/young/enigma-new-moon.webp"
+    },
+    "fai": {
+      "card": "SFA001",
+      "name": "Fai",
+      "portrait": "assets/img/fab-heroes/young/fai.webp"
+    },
+    "fai-rising-rebellion": {
+      "card": "SFA001",
+      "name": "Fai",
+      "portrait": "assets/img/fab-heroes/young/fai.webp"
+    },
+    "fang": {
+      "card": "HNT099",
+      "name": "Fang",
+      "portrait": "assets/img/fab-heroes/young/fang.webp"
+    },
+    "fang-dracai-of-blades": {
+      "card": "HNT099",
+      "name": "Fang",
+      "portrait": "assets/img/fab-heroes/young/fang.webp"
+    },
+    "florian": {
+      "card": "ROS002",
+      "name": "Florian",
+      "portrait": "assets/img/fab-heroes/young/florian.webp"
+    },
+    "florian-rotwood-harbinger": {
+      "card": "ROS002",
+      "name": "Florian",
+      "portrait": "assets/img/fab-heroes/young/florian.webp"
+    },
+    "frankie": {
+      "card": "LSS025-RF",
+      "name": "Frankie, Make Ends Meat",
+      "portrait": "assets/img/fab-heroes/young/frankie-make-ends-meat.webp"
+    },
+    "frankie-make-ends-meat": {
+      "card": "LSS025-RF",
+      "name": "Frankie, Make Ends Meat",
+      "portrait": "assets/img/fab-heroes/young/frankie-make-ends-meat.webp"
+    },
+    "genis-wotchuneed": {
+      "card": "EVR085",
+      "name": "Genis Wotchuneed",
+      "portrait": "assets/img/fab-heroes/young/genis-wotchuneed.webp"
+    },
+    "gravy-bones": {
+      "card": "SGB001",
+      "name": "Gravy Bones",
+      "portrait": "assets/img/fab-heroes/young/gravy-bones.webp"
+    },
+    "gravy-bones-shipwrecked-looter": {
+      "card": "SGB001",
+      "name": "Gravy Bones",
+      "portrait": "assets/img/fab-heroes/young/gravy-bones.webp"
+    },
+    "hala": {
+      "card": "MPW004",
+      "name": "Hala",
+      "portrait": "assets/img/fab-heroes/young/hala.webp"
+    },
+    "hala-bladesaint-of-the-vow": {
+      "card": "MPW004",
+      "name": "Hala",
+      "portrait": "assets/img/fab-heroes/young/hala.webp"
+    },
+    "huxley": {
+      "card": "OBK072",
+      "name": "Huxley",
+      "portrait": "assets/img/fab-heroes/young/huxley.webp"
+    },
+    "ira": {
+      "card": "TCC077-RF",
+      "name": "Ira, Crimson Haze",
+      "portrait": "assets/img/fab-heroes/young/ira-crimson-haze.webp"
+    },
+    "ira-crimson-haze": {
+      "card": "TCC077-RF",
+      "name": "Ira, Crimson Haze",
+      "portrait": "assets/img/fab-heroes/young/ira-crimson-haze.webp"
+    },
+    "ira-scarlet-revenger": {
+      "card": "TCC077-RF",
+      "name": "Ira, Crimson Haze",
+      "portrait": "assets/img/fab-heroes/young/ira-crimson-haze.webp"
+    },
+    "iyslander": {
+      "card": "SIY001",
+      "name": "Iyslander",
+      "portrait": "assets/img/fab-heroes/young/iyslander.webp"
+    },
+    "iyslander-stormbind": {
+      "card": "SIY001",
+      "name": "Iyslander",
+      "portrait": "assets/img/fab-heroes/young/iyslander.webp"
+    },
+    "kano": {
+      "card": "U-ARC114",
+      "name": "Kano",
+      "portrait": "assets/img/fab-heroes/young/kano.webp"
+    },
+    "kano-dracai-of-aether": {
+      "card": "U-ARC114",
+      "name": "Kano",
+      "portrait": "assets/img/fab-heroes/young/kano.webp"
+    },
+    "kassai": {
+      "card": "HVY091",
+      "name": "Kassai",
+      "portrait": "assets/img/fab-heroes/young/kassai.webp"
+    },
+    "kassai-cintari-sellsword": {
+      "card": "U-CRU077",
+      "name": "Kassai, Cintari Sellsword",
+      "portrait": "assets/img/fab-heroes/young/kassai-cintari-sellsword.webp"
+    },
+    "kassai-of-the-golden-sand": {
+      "card": "HVY091",
+      "name": "Kassai",
+      "portrait": "assets/img/fab-heroes/young/kassai.webp"
+    },
+    "katsu": {
+      "card": "OUT046",
+      "name": "Katsu",
+      "portrait": "assets/img/fab-heroes/young/katsu.webp"
+    },
+    "katsu-the-wanderer": {
+      "card": "OUT046",
+      "name": "Katsu",
+      "portrait": "assets/img/fab-heroes/young/katsu.webp"
+    },
+    "kavdaen": {
+      "card": "U-CRU118",
+      "name": "Kavdaen, Trader of Skins",
+      "portrait": "assets/img/fab-heroes/young/kavdaen-trader-of-skins.webp"
+    },
+    "kavdaen-trader-of-skins": {
+      "card": "U-CRU118",
+      "name": "Kavdaen, Trader of Skins",
+      "portrait": "assets/img/fab-heroes/young/kavdaen-trader-of-skins.webp"
+    },
+    "kayo": {
+      "card": "SKA001",
+      "name": "Kayo",
+      "portrait": "assets/img/fab-heroes/young/kayo.webp"
+    },
+    "kayo-armed-and-dangerous": {
+      "card": "SKA001",
+      "name": "Kayo",
+      "portrait": "assets/img/fab-heroes/young/kayo.webp"
+    },
+    "kayo-berserker-runt": {
+      "card": "U-CRU002",
+      "name": "Kayo, Berserker Runt",
+      "portrait": "assets/img/fab-heroes/young/kayo-berserker-runt.webp"
+    },
+    "kayo-strong-arm": {
+      "card": "SUP064",
+      "name": "Kayo, Strong-arm",
+      "portrait": "assets/img/fab-heroes/young/kayo-strong-arm.webp"
+    },
+    "kayo-underhanded-cheat": {
+      "card": "SKA001",
+      "name": "Kayo",
+      "portrait": "assets/img/fab-heroes/young/kayo.webp"
+    },
+    "killjoy-the-crooked-blade": {
+      "card": "SPW001-RF",
+      "name": "Killjoy, the Crooked Blade",
+      "portrait": "assets/img/fab-heroes/young/killjoy-the-crooked-blade.webp"
+    },
+    "levia": {
+      "card": "IAR002",
+      "name": "Levia",
+      "portrait": "assets/img/fab-heroes/young/levia.webp"
+    },
+    "levia-shadowborn-abomination": {
+      "card": "IAR002",
+      "name": "Levia",
+      "portrait": "assets/img/fab-heroes/young/levia.webp"
+    },
+    "lexi": {
+      "card": "U-ELE032",
+      "name": "Lexi",
+      "portrait": "assets/img/fab-heroes/young/lexi.webp"
+    },
+    "lexi-livewire": {
+      "card": "U-ELE032",
+      "name": "Lexi",
+      "portrait": "assets/img/fab-heroes/young/lexi.webp"
+    },
+    "lyath-goldmane": {
+      "card": "SLY001",
+      "name": "Lyath Goldmane",
+      "portrait": "assets/img/fab-heroes/young/lyath-goldmane.webp"
+    },
+    "malice": {
+      "card": "IAR054",
+      "name": "Malice",
+      "portrait": "assets/img/fab-heroes/young/malice.webp"
+    },
+    "marlynn": {
+      "card": "SEA083",
+      "name": "Marlynn",
+      "portrait": "assets/img/fab-heroes/young/marlynn.webp"
+    },
+    "marlynn-treasure-hunter": {
+      "card": "SEA083",
+      "name": "Marlynn",
+      "portrait": "assets/img/fab-heroes/young/marlynn.webp"
+    },
+    "maxx-nitro": {
+      "card": "EVO005",
+      "name": "Maxx Nitro",
+      "portrait": "assets/img/fab-heroes/young/maxx-nitro.webp"
+    },
+    "maxx-the-hype-nitro": {
+      "card": "EVO005",
+      "name": "Maxx Nitro",
+      "portrait": "assets/img/fab-heroes/young/maxx-nitro.webp"
+    },
+    "melody": {
+      "card": "TCC049-RF",
+      "name": "Melody, Sing-along",
+      "portrait": "assets/img/fab-heroes/young/melody-sing-along.webp"
+    },
+    "melody-sing-along": {
+      "card": "TCC049-RF",
+      "name": "Melody, Sing-along",
+      "portrait": "assets/img/fab-heroes/young/melody-sing-along.webp"
+    },
+    "min-half-genius": {
+      "card": "OBK007",
+      "name": "Min, Half-Genius",
+      "portrait": "assets/img/fab-heroes/young/min-half-genius.webp"
+    },
+    "mortimer-living-virus": {
+      "card": "OBK001",
+      "name": "Mortimer, Living Virus",
+      "portrait": "assets/img/fab-heroes/young/mortimer-living-virus.webp"
+    },
+    "nuu": {
+      "card": "MST002",
+      "name": "Nuu",
+      "portrait": "assets/img/fab-heroes/young/nuu.webp"
+    },
+    "nuu-alluring-desire": {
+      "card": "MST002",
+      "name": "Nuu",
+      "portrait": "assets/img/fab-heroes/young/nuu.webp"
+    },
+    "oldhim": {
+      "card": "U-ELE002",
+      "name": "Oldhim",
+      "portrait": "assets/img/fab-heroes/young/oldhim.webp"
+    },
+    "oldhim-grandfather-of-eternity": {
+      "card": "U-ELE002",
+      "name": "Oldhim",
+      "portrait": "assets/img/fab-heroes/young/oldhim.webp"
+    },
+    "olympia": {
+      "card": "MPW006",
+      "name": "Olympia",
+      "portrait": "assets/img/fab-heroes/young/olympia.webp"
+    },
+    "oscilio": {
+      "card": "ROS020",
+      "name": "Oscilio",
+      "portrait": "assets/img/fab-heroes/young/oscilio.webp"
+    },
+    "oscilio-constella-intelligence": {
+      "card": "ROS020",
+      "name": "Oscilio",
+      "portrait": "assets/img/fab-heroes/young/oscilio.webp"
+    },
+    "oscilio-forked-continuum": {
+      "card": "ROS020",
+      "name": "Oscilio",
+      "portrait": "assets/img/fab-heroes/young/oscilio.webp"
+    },
+    "oscilio-scion-of-the-third-age": {
+      "card": "OMN095",
+      "name": "Oscilio, Scion of the Third Age",
+      "portrait": "assets/img/fab-heroes/young/oscilio-scion-of-the-third-age.webp"
+    },
+    "oscilo": {
+      "card": "ROS020",
+      "name": "Oscilio",
+      "portrait": "assets/img/fab-heroes/young/oscilio.webp"
+    },
+    "pleiades": {
+      "card": "APS002",
+      "name": "Pleiades",
+      "portrait": "assets/img/fab-heroes/young/pleiades.webp"
+    },
+    "pleiades-superstar": {
+      "card": "APS002",
+      "name": "Pleiades",
+      "portrait": "assets/img/fab-heroes/young/pleiades.webp"
+    },
+    "prism": {
+      "card": "U-MON002",
+      "name": "Prism",
+      "portrait": "assets/img/fab-heroes/young/prism.webp"
+    },
+    "prism-advent-of-thrones": {
+      "card": "SAT001",
+      "name": "Prism, Advent of Thrones",
+      "portrait": "assets/img/fab-heroes/young/prism-advent-of-thrones.webp"
+    },
+    "prism-awakener-of-sol": {
+      "card": "U-MON002",
+      "name": "Prism",
+      "portrait": "assets/img/fab-heroes/young/prism.webp"
+    },
+    "prism-sculptor-of-arc-light": {
+      "card": "U-MON002",
+      "name": "Prism",
+      "portrait": "assets/img/fab-heroes/young/prism.webp"
+    },
+    "professor-teklovossen": {
+      "card": "TCC001-RF",
+      "name": "Professor Teklovossen",
+      "portrait": "assets/img/fab-heroes/young/professor-teklovossen.webp"
+    },
+    "puffin": {
+      "card": "SEA002",
+      "name": "Puffin",
+      "portrait": "assets/img/fab-heroes/young/puffin.webp"
+    },
+    "rhinar": {
+      "card": "MPB001",
+      "name": "Rhinar",
+      "portrait": "assets/img/fab-heroes/young/rhinar.webp"
+    },
+    "rhinar-reckless-rampage": {
+      "card": "MPB001",
+      "name": "Rhinar",
+      "portrait": "assets/img/fab-heroes/young/rhinar.webp"
+    },
+    "riptide": {
+      "card": "OUT092",
+      "name": "Riptide",
+      "portrait": "assets/img/fab-heroes/young/riptide.webp"
+    },
+    "riptide-lurker-of-the-deep": {
+      "card": "OUT092",
+      "name": "Riptide",
+      "portrait": "assets/img/fab-heroes/young/riptide.webp"
+    },
+    "scurv": {
+      "card": "SEA123",
+      "name": "Scurv, Stowaway",
+      "portrait": "assets/img/fab-heroes/young/scurv-stowaway.webp"
+    },
+    "scurv-stowaway": {
+      "card": "SEA123",
+      "name": "Scurv, Stowaway",
+      "portrait": "assets/img/fab-heroes/young/scurv-stowaway.webp"
+    },
+    "ser-boltyn": {
+      "card": "SBL001",
+      "name": "Boltyn",
+      "portrait": "assets/img/fab-heroes/young/boltyn.webp"
+    },
+    "ser-boltyn-breaker-of-dawn": {
+      "card": "SBL001",
+      "name": "Boltyn",
+      "portrait": "assets/img/fab-heroes/young/boltyn.webp"
+    },
+    "shiyana": {
+      "card": "CRU097-CF",
+      "name": "Shiyana, Diamond Gemini",
+      "portrait": "assets/img/fab-heroes/young/shiyana-diamond-gemini.webp"
+    },
+    "shiyana-diamond-gemini": {
+      "card": "CRU097-CF",
+      "name": "Shiyana, Diamond Gemini",
+      "portrait": "assets/img/fab-heroes/young/shiyana-diamond-gemini.webp"
+    },
+    "squizzy-and-floof": {
+      "card": "HER100-CF",
+      "name": "Squizzy & Floof",
+      "portrait": "assets/img/fab-heroes/young/squizzy-floof.webp"
+    },
+    "squizzy-floof": {
+      "card": "HER100-CF",
+      "name": "Squizzy & Floof",
+      "portrait": "assets/img/fab-heroes/young/squizzy-floof.webp"
+    },
+    "taylor": {
+      "card": "LSS003-CF",
+      "name": "Taylor",
+      "portrait": "assets/img/fab-heroes/young/taylor.webp"
+    },
+    "teklovossen": {
+      "card": "EVO008",
+      "name": "Teklovossen",
+      "portrait": "assets/img/fab-heroes/young/teklovossen.webp"
+    },
+    "teklovossen-esteemed-magnate": {
+      "card": "EVO008",
+      "name": "Teklovossen",
+      "portrait": "assets/img/fab-heroes/young/teklovossen.webp"
+    },
+    "terra": {
+      "card": "TER001",
+      "name": "Terra",
+      "portrait": "assets/img/fab-heroes/young/terra.webp"
+    },
+    "tuffnut": {
+      "card": "SUP002",
+      "name": "Tuffnut",
+      "portrait": "assets/img/fab-heroes/young/tuffnut.webp"
+    },
+    "tuffnut-bumbling-hulkster": {
+      "card": "SUP002",
+      "name": "Tuffnut",
+      "portrait": "assets/img/fab-heroes/young/tuffnut.webp"
+    },
+    "uzuri": {
+      "card": "MPA004",
+      "name": "Uzuri",
+      "portrait": "assets/img/fab-heroes/young/uzuri.webp"
+    },
+    "uzuri-switchblade": {
+      "card": "MPA004",
+      "name": "Uzuri",
+      "portrait": "assets/img/fab-heroes/young/uzuri.webp"
+    },
+    "valda": {
+      "card": "MPG002",
+      "name": "Valda Brightaxe",
+      "portrait": "assets/img/fab-heroes/young/valda-brightaxe.webp"
+    },
+    "valda-brightaxe": {
+      "card": "MPG002",
+      "name": "Valda Brightaxe",
+      "portrait": "assets/img/fab-heroes/young/valda-brightaxe.webp"
+    },
+    "valda-seismic-impact": {
+      "card": "MPG002",
+      "name": "Valda Brightaxe",
+      "portrait": "assets/img/fab-heroes/young/valda-brightaxe.webp"
+    },
+    "verdance": {
+      "card": "ROS014",
+      "name": "Verdance",
+      "portrait": "assets/img/fab-heroes/young/verdance.webp"
+    },
+    "verdance-thorn-of-the-rose": {
+      "card": "ROS014",
+      "name": "Verdance",
+      "portrait": "assets/img/fab-heroes/young/verdance.webp"
+    },
+    "victor-goldmane": {
+      "card": "HVY048",
+      "name": "Victor Goldmane",
+      "portrait": "assets/img/fab-heroes/young/victor-goldmane.webp"
+    },
+    "victor-goldmane-high-and-mighty": {
+      "card": "HVY048",
+      "name": "Victor Goldmane",
+      "portrait": "assets/img/fab-heroes/young/victor-goldmane.webp"
+    },
+    "viserai": {
+      "card": "SVI001",
+      "name": "Viserai",
+      "portrait": "assets/img/fab-heroes/young/viserai.webp"
+    },
+    "viserai-between-worlds": {
+      "card": "IAR107",
+      "name": "Viserai, Between Worlds",
+      "portrait": "assets/img/fab-heroes/young/viserai-between-worlds.webp"
+    },
+    "viserai-rune-blood": {
+      "card": "SVI001",
+      "name": "Viserai",
+      "portrait": "assets/img/fab-heroes/young/viserai.webp"
+    },
+    "vyle": {
+      "card": "OBK013",
+      "name": "Vyle",
+      "portrait": "assets/img/fab-heroes/young/vyle.webp"
+    },
+    "vynnset": {
+      "card": "DTD134",
+      "name": "Vynnset",
+      "portrait": "assets/img/fab-heroes/young/vynnset.webp"
+    },
+    "vynnset-iron-maiden": {
+      "card": "DTD134",
+      "name": "Vynnset",
+      "portrait": "assets/img/fab-heroes/young/vynnset.webp"
+    },
+    "yoji": {
+      "card": "DYN025",
+      "name": "Yoji, Royal Protector",
+      "portrait": "assets/img/fab-heroes/young/yoji-royal-protector.webp"
+    },
+    "yoji-royal-protector": {
+      "card": "DYN025",
+      "name": "Yoji, Royal Protector",
+      "portrait": "assets/img/fab-heroes/young/yoji-royal-protector.webp"
+    },
+    "yorick": {
+      "card": "LSS004-CF",
+      "name": "Yorick, Weaver of Tales",
+      "portrait": "assets/img/fab-heroes/young/yorick-weaver-of-tales.webp"
+    },
+    "yorick-weaver-of-tales": {
+      "card": "LSS004-CF",
+      "name": "Yorick, Weaver of Tales",
+      "portrait": "assets/img/fab-heroes/young/yorick-weaver-of-tales.webp"
+    },
+    "zane-broadly-beloved": {
+      "card": "SPW003-RF",
+      "name": "Zane, Broadly Beloved",
+      "portrait": "assets/img/fab-heroes/young/zane-broadly-beloved.webp"
+    },
+    "zen": {
+      "card": "MST047",
+      "name": "Zen",
+      "portrait": "assets/img/fab-heroes/young/zen.webp"
+    },
+    "zen-tamer-of-purpose": {
+      "card": "MST047",
+      "name": "Zen",
+      "portrait": "assets/img/fab-heroes/young/zen.webp"
+    },
+    "ziggy-starlight": {
+      "card": "OMN002",
+      "name": "Zyggy",
+      "portrait": "assets/img/fab-heroes/young/zyggy.webp"
+    },
+    "zuul": {
+      "card": "MPB005",
+      "name": "Zuul",
+      "portrait": "assets/img/fab-heroes/young/zuul.webp"
+    },
+    "zyggy": {
+      "card": "OMN002",
+      "name": "Zyggy",
+      "portrait": "assets/img/fab-heroes/young/zyggy.webp"
+    }
+  }
+}

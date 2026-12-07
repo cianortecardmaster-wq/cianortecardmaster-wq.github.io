@@ -53,7 +53,7 @@
     return "";
   }
 
-  function setCardImage(element, imageUrl, altText, isFallback = false) {
+  function setCardImage(element, imageUrl, altText, isFallback = false, onFailure = null) {
     const img = document.createElement("img");
     img.src = imageUrl;
     img.alt = element.dataset.alt || altText || "Carta";
@@ -63,6 +63,10 @@
 
     img.onerror = () => {
       img.onerror = null;
+      if (onFailure) {
+        onFailure();
+        return;
+      }
       if (!isFallback && setCardFallback(element, altText)) return;
       const wrapper = document.createElement("span");
       wrapper.className = "tcg-card-loading";
@@ -143,8 +147,8 @@
     );
   }
 
-  async function fetchFabCard(name, pitch = "") {
-    const cacheKey = `${normalizeText(name)}|${normalizeText(pitch)}`;
+  async function fetchFabCard(name, pitch = "", heroOnly = false) {
+    const cacheKey = `${normalizeText(name)}|${normalizeText(pitch)}|${heroOnly}`;
     if (caches.fab.has(cacheKey)) return caches.fab.get(cacheKey);
 
     const request = jsonFetch(`https://api.goagain.dev/v1/cards?name=${encodeURIComponent(name)}&limit=20`)
@@ -155,6 +159,7 @@
         const wantedPitch = normalizeText(pitch);
 
         let exact = cards.filter(card => normalizeText(card.name || card.card_name) === wanted);
+        if (heroOnly) return exact.find(card => Array.isArray(card.types) && card.types.some(type => normalizeText(type) === "hero")) || null;
         if (!exact.length) exact = cards.filter(card => normalizeText(card.name || card.card_name).includes(wanted));
         if (!exact.length) exact = cards;
 
@@ -495,6 +500,27 @@
 
   /* ================= Loader Global ================= */
 
+  function loadFabHero(element, name) {
+    const useGoAgain = async () => {
+      try {
+        const card = await fetchFabCard(name, "", true);
+        const imageUrl = fabImageUrl(card);
+        if (imageUrl) {
+          setCardImage(element, imageUrl, name);
+          return;
+        }
+      } catch (error) {
+        console.warn("Erro ao carregar herói:", name, error);
+      }
+      setCardError(element, "Imagem indisponível", name);
+    };
+
+    const cardId = element.dataset.fabCard;
+    if (!cardId) return useGoAgain();
+    const imageUrl = `https://content.fabrary.net/cards/${encodeURIComponent(cardId)}.webp`;
+    setCardImage(element, imageUrl, name, false, useGoAgain);
+  }
+
   async function loadCardElement(element) {
     if (!element || element.dataset.loaded === "true") return;
     element.dataset.loaded = "true";
@@ -509,6 +535,10 @@
     if (!game || !name) {
       setCardError(element, "Carta inválida");
       return;
+    }
+
+    if (game === "fab" && element.dataset.fabHero === "true") {
+      return loadFabHero(element, name);
     }
 
     try {

@@ -1,4 +1,4 @@
-const CCM_CACHE = 'ccm-pwa-v2026-08-27-home-moderna-01';
+const CCM_CACHE = 'ccm-pwa-v2026-12-07-fab-heroes';
 
 const CORE_ASSETS = [
   '/',

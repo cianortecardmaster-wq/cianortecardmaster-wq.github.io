@@ -50,4 +50,4 @@ results:
     wins: 0
 ---
 
-O torneio de Silver Age da confraternização do Cianorte Card Masters reuniu dez jogadores em quatro rodadas. Adrian foi campeão invicto de Fai, com quatro vitórias. Natã (Hermes) ficou em segundo com Terra, e Cláudio completou o pódio com Bravo. Os dois terminaram com três vitórias e uma derrota.
+O torneio de Silver Age da confraternização do Cianorte Card Masters reuniu dez jogadores em quatro rodadas. Adrian foi campeão invicto de Fai, com quatro vitórias. Hermes ficou em segundo com Olympia, e Cláudio completou o pódio com Bravo. Os dois terminaram com três vitórias e uma derrota.
