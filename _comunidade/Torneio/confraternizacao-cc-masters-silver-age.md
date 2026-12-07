@@ -13,7 +13,7 @@ results:
     record: "4-0"
     wins: 4
   - player: "Hermes"
-    hero: "Terra"
+    hero: "Olympia"
     record: "3-1"
     wins: 3
   - player: "Cláudio"
@@ -29,7 +29,7 @@ results:
     record: "2-2"
     wins: 2
   - player: "Tati"
-    hero: "Ira, Crimson Haze"
+    hero: "Kayo"
     record: "2-2"
     wins: 2
   - player: "Arilson"
