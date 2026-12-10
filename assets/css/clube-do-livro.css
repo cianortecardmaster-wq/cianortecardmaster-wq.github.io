@@ -1,0 +1,41 @@
+
+.ccm-book-poll{color-scheme:light;--paper:#f7f1e4;--sheet:#fffcf5;--ink:#182c24;--forest:#173a2e;--green:#285343;--muted:#526259;--clay:#934128;--line:#dacfb9;--track:#d9cdb6}
+.ccm-book-poll *{box-sizing:border-box}
+.ccm-book-poll{margin-block:1.7rem 2.2rem;padding:clamp(.8rem,3vw,1.4rem);border-radius:14px;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+.ccm-book-poll [hidden]{display:none!important}
+.ccm-book-poll h2{font-family:Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.037em}
+.ccm-book-poll .progress{margin-bottom:1rem}
+.ccm-book-poll .progress-label{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.48rem;font-size:.9rem;color:var(--muted)}
+.ccm-book-poll .progress-label strong{color:var(--ink)}
+.ccm-book-poll progress{display:block;width:100%;height:6px;border:0;border-radius:9px;overflow:hidden;background:var(--track);appearance:none;accent-color:var(--green)}
+.ccm-book-poll progress::-webkit-progress-bar{background:var(--track)}
+.ccm-book-poll progress::-webkit-progress-value{background:var(--green)}
+.ccm-book-poll progress::-moz-progress-bar{background:var(--green)}
+.ccm-book-poll .panel{border:1px solid var(--line);border-radius:14px;background:var(--sheet);box-shadow:0 12px 30px #492b1410}
+.ccm-book-poll .book{display:grid;grid-template-columns:clamp(80px,21vw,138px) minmax(0,1fr);align-items:start;gap:clamp(.9rem,4vw,1.85rem);padding:clamp(1.1rem,4vw,2rem)}
+.ccm-book-poll .cover{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:3px 5px 12px #32271c40}
+.ccm-book-poll .genre{margin:0 0 .42rem;color:var(--clay);font-size:.83rem;font-weight:750;letter-spacing:.06em}
+.ccm-book-poll h2{margin:0 0 .5rem;font-size:clamp(1.67rem,5vw,2.9rem);overflow-wrap:anywhere}
+.ccm-book-poll .author{margin:0;font-weight:700}
+.ccm-book-poll .meta{margin:.25rem 0 0;color:var(--muted);font-size:.9rem}
+.ccm-book-poll .synopsis{margin:.8rem 0 0}
+.ccm-book-poll .award{margin:.7rem 0 0;padding-left:.66rem;border-left:2px solid #ad7642;color:#6c3b19;font-size:.88rem}
+.ccm-book-poll .choice{display:flex;align-items:center;gap:.75rem;min-height:52px;margin:0 clamp(1.1rem,4vw,2rem) clamp(1.1rem,4vw,2rem);padding:.65rem .9rem;border:1px solid var(--line);border-radius:8px;font-weight:740;cursor:pointer}
+.ccm-book-poll .choice:has(input:checked){background:#e4edde;border-color:var(--green)}
+.ccm-book-poll .choice input{margin:0;width:1.2rem;height:1.2rem;accent-color:var(--green);flex:none}
+.ccm-book-poll .actions{display:flex;justify-content:space-between;gap:.8rem;margin-top:.95rem}
+.ccm-book-poll button{min-height:46px;padding:.6rem .95rem;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--ink);font:inherit;font-weight:740;cursor:pointer}
+.ccm-book-poll button.primary{margin-left:auto;background:var(--forest);border-color:var(--forest);color:#fff9e9}
+.ccm-book-poll button:not(:disabled):hover{border-color:var(--green)}
+.ccm-book-poll button.primary:not(:disabled):hover{background:var(--green)}
+.ccm-book-poll button:disabled{opacity:.45;cursor:default}
+.ccm-book-poll button:focus-visible,.ccm-book-poll input:focus-visible,.ccm-book-poll a:focus-visible,.ccm-book-poll h2:focus-visible{outline:2px solid var(--clay);outline-offset:4px}
+.ccm-book-poll .review{padding:clamp(1.1rem,4vw,2rem)}
+.ccm-book-poll .review p{margin:.5rem 0}
+.ccm-book-poll .review ul{margin:.75rem 0 1.1rem;padding-left:1.25rem}
+.ccm-book-poll .review li+li{margin-top:.3rem}
+.ccm-book-poll .note{font-size:.9rem;color:var(--muted)}
+@media(max-width:470px){.ccm-book-poll .book{row-gap:.6rem}.ccm-book-poll .synopsis,.ccm-book-poll .award{grid-column:1/-1}.ccm-book-poll .synopsis{margin-top:.25rem}}
+@media(min-width:471px){.ccm-book-poll .synopsis,.ccm-book-poll .award{grid-column:2;margin-top:.06rem}.ccm-book-poll .book{row-gap:.62rem}.ccm-book-poll .cover{grid-row:1/span 4}}
+.ccm-book-poll .ccm-tally-frame { display:block; width:100%; height:350px; margin-top:1rem; border:1px solid var(--line); border-radius:8px; background:#fff; }
+.ccm-book-poll .ccm-tally-link { color:var(--green); text-decoration:underline; }
