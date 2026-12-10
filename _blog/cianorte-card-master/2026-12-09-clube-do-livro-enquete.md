@@ -11,7 +11,7 @@ permalink: /blog/clube-do-livro-enquete/
 tally_url: "https://tally.so/r/Z9Np4v"
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/clube-do-livro.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/clube-do-livro.css' | relative_url }}?v=2">
 
 <div id="ccm-book-poll" class="ccm-book-poll" data-tally-url="{{ page.tally_url | escape }}" data-covers-path="{{ '/assets/img/clube-do-livro/' | relative_url }}">
   <p>Veja as fichas e marque os livros que você quer ler. Você pode escolher mais de um.</p>
