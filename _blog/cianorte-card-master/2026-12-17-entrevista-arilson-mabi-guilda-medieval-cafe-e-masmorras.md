@@ -23,7 +23,7 @@ tags:
   - Cianorte
 ---
 
-<p id="entrevista-guilda"><em>Entrevista de Neto com Mabi e Arilson, em 15 de dezembro de 2026.</em></p>
+<p id="entrevista-guilda"><em>Entrevista de Neto com Mabi e Arilson, em 15 de dezembro de 2026. A conversa foi editada para leitura e organizada por tema.</em></p>
 
 ## Como nasceu a Guilda Medieval
 
@@ -253,6 +253,41 @@ Eu sempre defendi essa ideia de que você tem que gostar de um boneco e querer f
 
 É isso que tento trazer para todo mundo contra quem jogo. Quero que a pessoa, dentro da dificuldade dela, se sinta confortável para ganhar ou perder.
 
+<section class="guilda-gallery" aria-labelledby="galeria-guilda-titulo">
+  <h2 id="galeria-guilda-titulo">A Guilda Medieval em imagens</h2>
+  <div class="guilda-gallery-grid">
+    <figure class="wide">
+      <a href="/assets/img/entrevistas/guilda-medieval/encontro-medieval.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Encontro de participantes da Guilda Medieval."><img src="/assets/img/entrevistas/guilda-medieval/encontro-medieval.webp" alt="Encontro de participantes da Guilda Medieval." width="1384" height="923" loading="lazy" decoding="async"></a>
+      <figcaption>Encontro de participantes da Guilda Medieval.</figcaption>
+    </figure>
+    <figure>
+      <a href="/assets/img/entrevistas/guilda-medieval/cosplayers-na-feira.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Cosplayers na feira medieval."><img src="/assets/img/entrevistas/guilda-medieval/cosplayers-na-feira.webp" alt="Cosplayers na feira medieval." width="1384" height="923" loading="lazy" decoding="async"></a>
+      <figcaption>Cosplayers na feira medieval.</figcaption>
+    </figure>
+    <figure>
+      <a href="/assets/img/entrevistas/guilda-medieval/culinaria-medieval.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Gastronomia temática na feira."><img src="/assets/img/entrevistas/guilda-medieval/culinaria-medieval.webp" alt="Gastronomia temática na feira." width="1384" height="923" loading="lazy" decoding="async"></a>
+      <figcaption>Gastronomia temática na feira.</figcaption>
+    </figure>
+    <figure class="portrait">
+      <a href="/assets/img/entrevistas/guilda-medieval/evandro-de-castro-e-arilson-rodrigues.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Evandro de Castro e Arilson Rodrigues."><img src="/assets/img/entrevistas/guilda-medieval/evandro-de-castro-e-arilson-rodrigues.webp" alt="Evandro de Castro e Arilson Rodrigues." width="1200" height="1600" loading="lazy" decoding="async"></a>
+      <figcaption>Evandro de Castro e Arilson Rodrigues.</figcaption>
+    </figure>
+    <figure>
+      <a href="/assets/img/entrevistas/guilda-medieval/luta-de-espadas.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Combate de espadas na Guilda Medieval."><img src="/assets/img/entrevistas/guilda-medieval/luta-de-espadas.webp" alt="Combate de espadas na Guilda Medieval." width="1384" height="923" loading="lazy" decoding="async"></a>
+      <figcaption>Combate de espadas na Guilda Medieval.</figcaption>
+    </figure>
+    <figure>
+      <a href="/assets/img/entrevistas/guilda-medieval/premiacao-concurso-de-tortas.webp" target="_blank" rel="noopener" aria-label="Ampliar foto: Premiação do concurso de tortas."><img src="/assets/img/entrevistas/guilda-medieval/premiacao-concurso-de-tortas.webp" alt="Premiação do concurso de tortas." width="1384" height="923" loading="lazy" decoding="async"></a>
+      <figcaption>Premiação do concurso de tortas.</figcaption>
+    </figure>
+  </div>
+  <dialog class="guilda-gallery-dialog" aria-label="Foto ampliada">
+    <button type="button" class="guilda-gallery-close" aria-label="Fechar imagem ampliada">×</button>
+    <img alt="">
+    <div class="guilda-gallery-caption"></div>
+  </dialog>
+</section>
+
 <style>
 /* Estilo local desta entrevista. */
 .post-page:has(#entrevista-guilda) .post-hero {
@@ -357,4 +392,73 @@ Eu sempre defendi essa ideia de que você tem que gostar de um boneco e querer f
   .post-content #entrevista-guilda, .post-content #entrevista-guilda ~ :is(p,h2,figure),
   .post-content #entrevista-guilda ~ :is(p,figure) * { color: #171717 !important; }
 }
+
+/* Galeria de fotos da Guilda Medieval. */
+.post-content .guilda-gallery { margin-block: 3rem 1rem; }
+.post-content .guilda-gallery h2 {
+  color: #edc967; font-size: clamp(1.65rem,3vw,2.25rem);
+  margin: 0 0 1.4rem; border-top: 1px solid rgba(237,201,103,.35); padding-top: 1.4rem;
+}
+.guilda-gallery .guilda-gallery-grid {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem 1rem;
+  align-items: start;
+}
+.post-content .guilda-gallery figure { min-width: 0; margin: 0; padding: 0; }
+.guilda-gallery figure.wide { grid-column: 1/-1; }
+.guilda-gallery figure.portrait { grid-row: span 2; }
+.guilda-gallery figure a { display: block; cursor: zoom-in; }
+.post-content .guilda-gallery figure img {
+  display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;
+  box-shadow: none; max-width: 100%;
+}
+.guilda-gallery figure figcaption {
+  font-size: .86rem; line-height: 1.4; color: #d3cbb9; margin-top: .5rem;
+}
+.guilda-gallery .guilda-gallery-dialog {
+  position: fixed; inset: 0; margin: auto; width: max-content; max-width: 94vw;
+  max-height: 94vh; box-sizing: border-box; padding: .6rem; border: 1px solid #6d6657;
+  border-radius: 8px; background: #171717; color: #fff5d3; text-align: center;
+}
+.guilda-gallery .guilda-gallery-dialog::backdrop { background: rgba(0,0,0,.89); }
+.post-content .guilda-gallery-dialog img {
+  display: block; width: auto; max-width: min(90vw,1400px);
+  height: auto; max-height: 79vh; object-fit: contain; margin: 0 auto;
+}
+.guilda-gallery .guilda-gallery-close {
+  position: absolute; top: .8rem; right: .8rem; border: 1px solid #ddd;
+  background: #141414; color: white; border-radius: 50%; width: 2.5rem; height: 2.5rem;
+  font-size: 1.6rem; cursor: pointer; padding: 0; line-height: 1;
+}
+.guilda-gallery .guilda-gallery-caption { padding: .65rem .25rem .2rem; font-size: .95rem; }
+@media (max-width: 600px) {
+  .guilda-gallery .guilda-gallery-grid { grid-template-columns: minmax(0,1fr); }
+  .guilda-gallery figure.portrait { grid-row: auto; }
+}
+@media print {
+  .guilda-gallery figure { break-inside: avoid; }
+  .guilda-gallery .guilda-gallery-dialog { display: none; }
+}
 </style>
+<script>
+(function () {
+  const gallery = document.querySelector('.guilda-gallery');
+  if (!gallery) return;
+  const dialog = gallery.querySelector('dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const photo = dialog.querySelector('img');
+  const caption = dialog.querySelector('.guilda-gallery-caption');
+  gallery.querySelectorAll('figure a').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      photo.src = link.href;
+      photo.alt = link.querySelector('img').alt;
+      caption.textContent = link.parentElement.querySelector('figcaption').textContent;
+      dialog.showModal();
+    });
+  });
+  dialog.querySelector('button').addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
+})();
+</script>
+
