@@ -47,7 +47,7 @@ tags:
   - Cianorte
 ---
 
-<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+<div class="cta-box"><h2>Encontros no Centro Cultural em recesso</h2><p>Os encontros de card games no Centro Cultural estão temporariamente em recesso. A programação da DAMAGE continua normalmente. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
 
 
 Se você pesquisou **outros card games em Cianorte**, **TCG em Cianorte**, **Lorcana Cianorte**, **Riftbound Cianorte**, **Star Wars Unlimited Cianorte**, **Digimon Card Game Cianorte**, **Dragon Ball Card Game Cianorte**, **Gundam Card Game Cianorte**, **Sorcery Contested Realm Cianorte** ou **Éther TCG Campo Mourão**, esta página é o seu mapa inicial antes de cair no buraco sem fundo das cartinhas.

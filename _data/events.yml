@@ -10,7 +10,7 @@
   maps_url: https://www.google.com/maps/search/?api=1&query=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR
   directions_url: https://www.google.com/maps/dir/?api=1&destination=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR
   maps_embed_url: https://www.google.com/maps?q=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR&output=embed
-  calendar_note: Horário comercial
+  calendar_note: Horários e eventos semanais
   note: 'Domingo: consultar o grupo do WhatsApp.'
   schedule:
   - day: Terça a sexta
@@ -22,3 +22,19 @@
   - day: Domingo
     event: Consultar grupo do WhatsApp
     time: A confirmar
+  - day: Quarta
+    event: Armory
+    game: Flesh and Blood
+    time: '19:30'
+  - day: Quinta
+    event: Pokémon
+    game: Pokémon TCG
+    time: '19:00'
+  - day: Sexta
+    event: Friday Night Magic
+    game: 'Magic: The Gathering'
+    time: '19:00'
+  - day: Sábado
+    event: Eventos
+    game: Card games variados
+    time: 14:00 - 18:00

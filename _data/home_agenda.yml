@@ -1,1 +1,28 @@
-[]
+- weekday: 3
+  day: Quarta
+  title: Armory
+  game: Flesh and Blood
+  time: '19:30'
+  location: DAMAGE
+  url: /agenda/
+- weekday: 4
+  day: Quinta
+  title: Pokémon
+  game: Pokémon TCG
+  time: '19:00'
+  location: DAMAGE
+  url: /agenda/
+- weekday: 5
+  day: Sexta
+  title: Friday Night Magic
+  game: 'Magic: The Gathering'
+  time: '19:00'
+  location: DAMAGE
+  url: /agenda/
+- weekday: 6
+  day: Sábado
+  title: Eventos
+  game: Card games variados
+  time: 14:00 - 18:00
+  location: DAMAGE
+  url: /agenda/

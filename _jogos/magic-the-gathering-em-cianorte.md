@@ -41,7 +41,7 @@ tags:
   - TCG
 ---
 
-<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+<div class="cta-box"><h2>Encontros no Centro Cultural em recesso</h2><p>Os encontros de card games no Centro Cultural estão temporariamente em recesso. A programação da DAMAGE continua normalmente. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
 
 
 Se você pesquisou **Magic: The Gathering em Cianorte**, **Magic Commander em Cianorte**, **onde jogar MTG na região** ou **Friday Night Magic em Cianorte**, esta página é o ponto de partida. O **Cianorte Card Masters** reúne jogadores de card games presenciais, e Magic é um daqueles jogos que parecem simples quando alguém fala “é só baixar terreno e conjurar mágica”, até a mesa virar uma reunião de condomínio com dragões, goblins, anjos, combo infinito e quatro pessoas discutindo prioridade como se fosse audiência pública.

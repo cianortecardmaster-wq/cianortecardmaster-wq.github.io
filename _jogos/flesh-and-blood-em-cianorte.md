@@ -31,7 +31,7 @@ tags:
   - DAMAGE
 ---
 
-<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+<div class="cta-box"><h2>Encontros no Centro Cultural em recesso</h2><p>Os encontros de card games no Centro Cultural estão temporariamente em recesso. A programação da DAMAGE continua normalmente. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
 
 
 Se você pesquisou **Flesh and Blood em Cianorte**, caiu no lugar certo. O **Cianorte Card Masters** reúne jogadores para partidas presenciais, treino, torneios, ligas e recepção de novatos que querem conhecer o jogo sem precisar decifrar a Matrix sozinho.
@@ -42,7 +42,7 @@ Flesh and Blood é um **trading card game de duelo entre heróis**. Cada jogador
   <div class="ccm-internal-links-header">
     <p class="ccm-internal-links-kicker">Resumo rápido</p>
     <h2 id="fab-cianorte-resumo-title">Onde jogar Flesh and Blood em Cianorte?</h2>
-    <p>Temos encontros abertos aos domingos e torneios semanais Armory com premiação na loja parceira.</p>
+    <p>Os encontros no Centro Cultural estão em recesso. Os torneios Armory continuam às quartas, às 19h30, na DAMAGE.</p>
   </div>
   <div class="ccm-internal-links-grid">
     <a class="ccm-internal-link-item featured" href="{{ '/onde-jogar/' | relative_url }}">
@@ -67,7 +67,7 @@ Flesh and Blood é um **trading card game de duelo entre heróis**. Cada jogador
 
 Flesh and Blood é hoje um dos focos principais da comunidade. O jogo já teve **duas ligas patrocinadas pela Prefeitura**, ajudando a fortalecer a cena local e a criar um ambiente para jogadores novos, casuais e competitivos.
 
-Aos **domingos**, a comunidade se encontra no **Centro Cultural de Cianorte**, geralmente das **13h30 às 18h**, para jogar, treinar, testar decks e receber quem está começando. A ideia é simples: chegar, conhecer a galera, aprender na mesa e sair com menos dúvidas — ou pelo menos com dúvidas melhores.
+Antes do recesso, aos **domingos**, a comunidade se encontrava no **Centro Cultural de Cianorte**, geralmente das **13h30 às 18h**, para jogar, treinar, testar decks e receber quem está começando. A ideia é simples: chegar, conhecer a galera, aprender na mesa e sair com menos dúvidas — ou pelo menos com dúvidas melhores.
 
 Também temos os torneios semanais chamados **Armory**, realizados com apoio da loja parceira **DAMAGE**. Esses eventos costumam ter premiação em **crédito da loja** e **cartas promocionais**, além de servirem como o melhor laboratório possível para testar deck, apanhar com propósito e melhorar de verdade.
 
@@ -215,7 +215,7 @@ Embora Flesh and Blood seja um dos focos principais, o Cianorte Card Masters tam
 
 ### Quando acontecem os encontros?
 
-Normalmente aos **domingos**, no **Centro Cultural de Cianorte**, das **13h30 às 18h**, com foco em jogar, treinar e receber novos jogadores.
+Antes do recesso, aos **domingos**, no **Centro Cultural de Cianorte**, das **13h30 às 18h**, com foco em jogar, treinar e receber novos jogadores.
 
 ### Onde acontecem os Armory?
 
@@ -254,7 +254,7 @@ Para conferir regras sempre atualizadas, use os materiais oficiais da Legend Sto
       "name": "Onde jogar Flesh and Blood em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O Cianorte Card Masters se encontra aos domingos no Centro Cultural de Cianorte, geralmente das 13h30 às 18h, para jogar, treinar e receber novos jogadores."
+        "text": "Antes do recesso, o Cianorte Card Masters se encontrava aos domingos no Centro Cultural de Cianorte, geralmente das 13h30 às 18h, para jogar, treinar e receber novos jogadores."
       }
     },
     {

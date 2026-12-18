@@ -40,7 +40,7 @@ tags:
   - DAMAGE
 ---
 
-<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+<div class="cta-box"><h2>Encontros no Centro Cultural em recesso</h2><p>Os encontros de card games no Centro Cultural estão temporariamente em recesso. A programação da DAMAGE continua normalmente. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
 
 
 Se você pesquisou **Yu-Gi-Oh! em Cianorte**, **Yugioh Cianorte**, **onde jogar Yu-Gi-Oh na região** ou só ouviu uma voz interna dizendo “é hora do duelo” depois de vinte anos, você chegou no lugar certo.
