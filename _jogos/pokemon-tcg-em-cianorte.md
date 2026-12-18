@@ -3,8 +3,8 @@ layout: post
 title: "Pokémon TCG em Cianorte: onde jogar, Standard, Expanded e coleção"
 category_label: "Jogos"
 content_style: "pokemon"
-summary: "Conheça Pokémon TCG em Cianorte: como funciona o jogo, formatos Standard e Expanded, rotação atual, montagem de deck, eventos e a loja parceira Bazar do Weezing."
-description: "Quer jogar Pokémon TCG em Cianorte? Veja onde jogar, como funciona o jogo, formatos Standard e Expanded, rotação atual, deck, coleção, eventos e Bazar do Weezing."
+summary: "Conheça Pokémon TCG em Cianorte: como funciona o jogo, formatos Standard e Expanded, rotação atual, montagem de deck, eventos e a loja parceira DAMAGE."
+description: "Quer jogar Pokémon TCG em Cianorte? Veja onde jogar, como funciona o jogo, formatos Standard e Expanded, rotação atual, deck, coleção, eventos e DAMAGE."
 keywords:
   - Pokémon TCG Cianorte
   - Pokemon TCG Cianorte
@@ -12,8 +12,8 @@ keywords:
   - onde jogar Pokémon TCG em Cianorte
   - Pokémon Estampas Ilustradas Cianorte
   - cartas Pokémon Cianorte
-  - Bazar do Weezing Pokémon
-  - Bazar Weezing Pokémon
+  - DAMAGE Pokémon
+  - DAMAGE Pokémon
   - card game Cianorte
   - TCG Cianorte
   - Cianorte Card Masters
@@ -31,7 +31,7 @@ tags:
   - Expanded
   - Rotação
   - Coleção
-  - Bazar do Weezing
+  - DAMAGE
   - TCG
 ---
 
@@ -126,9 +126,9 @@ Uma das maiores forças de Pokémon TCG é que ele não é só jogo competitivo.
 
 Quem gosta de **Pokémon GO** costuma se identificar rápido com a ideia de capturar, evoluir e montar times. Quem joga Pokémon no **Nintendo Switch** ou em outros consoles também encontra no TCG uma forma presencial de continuar curtindo o universo Pokémon, só que agora com cartas físicas, mesa, amigos e uma dose saudável de caos.
 
-## Bazar do Weezing: loja parceira com foco em Pokémon
+## DAMAGE: loja parceira com foco em Pokémon
 
-A loja parceira **Bazar do Weezing** tem foco forte em **Pokémon TCG** e costuma trazer novidades, produtos, cartas, acessórios e lançamentos para jogadores e colecionadores. Também realiza eventos e é um ponto importante para encontrar jogadores de Pokémon TCG na cidade.
+A loja parceira **DAMAGE** tem foco forte em **Pokémon TCG** e costuma trazer novidades, produtos, cartas, acessórios e lançamentos para jogadores e colecionadores. Também realiza eventos e é um ponto importante para encontrar jogadores de Pokémon TCG na cidade.
 
 Para quem está começando, a loja é um ótimo lugar para perguntar sobre decks iniciais, boosters, sleeves, deck box, cartas avulsas e produtos recentes. Para quem já joga, é um ponto de encontro natural para testar listas, trocar cartas e acompanhar novidades.
 
@@ -144,7 +144,7 @@ Se você veio de outros jogos da comunidade, Pokémon TCG tem uma pegada própri
 
 ## Como começar em Cianorte
 
-O caminho mais simples é aparecer nos encontros da comunidade, visitar o Bazar do Weezing ou falar com jogadores locais para entender qual produto faz sentido para seu objetivo. Nem todo mundo precisa começar comprando cartas competitivas. Às vezes o melhor início é um deck pronto, uma partida ensinada com calma e uma boa noção de como funciona o formato atual.
+O caminho mais simples é aparecer nos encontros da comunidade, visitar a DAMAGE ou falar com jogadores locais para entender qual produto faz sentido para seu objetivo. Nem todo mundo precisa começar comprando cartas competitivas. Às vezes o melhor início é um deck pronto, uma partida ensinada com calma e uma boa noção de como funciona o formato atual.
 
 <div class="ccm-internal-links-card" aria-labelledby="pokemon-caminhos-title">
   <div class="ccm-internal-links-header">
@@ -205,9 +205,9 @@ Para a maioria dos iniciantes, **Standard** é o melhor ponto de partida, porque
 
 Sim. Pokémon TCG funciona muito bem como jogo casual, coleção e torneio. Você pode jogar para competir, para aprender, para colecionar ou para usar seu Pokémon favorito mesmo que ele não seja a escolha mais cruel do metagame.
 
-### O Bazar do Weezing vende produtos de Pokémon?
+### A DAMAGE vende produtos de Pokémon?
 
-Sim. O **Bazar do Weezing** tem foco forte em Pokémon TCG, costuma trazer novidades e também realiza eventos, além de ser um ponto onde frequentemente há jogadores de Pokémon TCG no local.
+Sim. A **DAMAGE** tem foco forte em Pokémon TCG, costuma trazer novidades e também realiza eventos, além de ser um ponto onde frequentemente há jogadores de Pokémon TCG no local.
 
 ### Quem joga Pokémon GO ou nos consoles vai gostar?
 
@@ -232,7 +232,7 @@ Para conferir regras, formatos e atualizações de rotação, use sempre os mate
       "name": "Onde jogar Pokémon TCG em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jogadores de Pokémon TCG podem acompanhar a agenda do Cianorte Card Masters, visitar a loja parceira Bazar do Weezing e participar dos encontros e eventos da comunidade em Cianorte."
+        "text": "Jogadores de Pokémon TCG podem acompanhar a agenda do Cianorte Card Masters, visitar a loja parceira DAMAGE e participar dos encontros e eventos da comunidade em Cianorte."
       }
     },
     {

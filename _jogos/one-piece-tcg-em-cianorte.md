@@ -18,8 +18,8 @@ keywords:
   - cartas One Piece Cianorte
   - cartas manga One Piece
   - deck One Piece Card Game
-  - Bazar do Weezing One Piece
-  - Bazar Weezing One Piece
+  - DAMAGE One Piece
+  - DAMAGE One Piece
   - Cianorte Card Masters
   - card game Cianorte
 image: "/assets/img/banners/default-tcg.webp"
@@ -34,7 +34,7 @@ tags:
   - One Piece TCG
   - Anime
   - Cianorte
-  - Bazar do Weezing
+  - DAMAGE
   - TCG
   - Card games
   - Mangá
@@ -45,7 +45,7 @@ Se você pesquisou **One Piece Card Game em Cianorte**, **One Piece TCG Cianorte
 
 O **One Piece Card Game** é o TCG oficial inspirado no universo de **One Piece**, um dos mangás e animes mais famosos do mundo. É um jogo de cartas colecionáveis com líderes, personagens, eventos, estágios, cartas DON!! e muita arte bonita para fazer o jogador dizer “é só para colecionar” antes de comprar sleeve, deck box e começar a falar de matchup.
 
-Em **Cianorte**, alguns jogadores já têm decks de **One Piece TCG** para jogar, ensinar e apresentar o jogo. Quem é fã do anime, gosta de card game ou só ficou curioso com aquelas cartas lindas pode aparecer na loja parceira **Bazar do Weezing** ou nos encontros de domingo da comunidade para conversar, ver uma partida e, quando possível, testar um deck emprestado.
+Em **Cianorte**, alguns jogadores já têm decks de **One Piece TCG** para jogar, ensinar e apresentar o jogo. Quem é fã do anime, gosta de card game ou só ficou curioso com aquelas cartas lindas pode aparecer na loja parceira **DAMAGE** ou nos encontros de domingo da comunidade para conversar, ver uma partida e, quando possível, testar um deck emprestado.
 
 <div class="ccm-internal-links-card" aria-labelledby="one-piece-resumo-title">
   <div class="ccm-internal-links-header">
@@ -177,9 +177,9 @@ E aí entram as cartas especiais, paralelas e as famosas **cartas manga**, chama
 
 Para quem já coleciona produtos de anime, figures, mangás, cards de Pokémon ou cartas de outros TCGs, One Piece TCG é perigoso no melhor sentido: dá vontade de jogar e de colecionar ao mesmo tempo.
 
-## Bazar do Weezing e encontros em Cianorte
+## DAMAGE e encontros em Cianorte
 
-A loja parceira **Bazar do Weezing** é um ponto importante para quem quer conhecer card games em Cianorte. Quem tem interesse em **One Piece Card Game** pode aparecer na loja, perguntar sobre produtos, decks, jogadores e disponibilidade de novidades.
+A loja parceira **DAMAGE** é um ponto importante para quem quer conhecer card games em Cianorte. Quem tem interesse em **One Piece Card Game** pode aparecer na loja, perguntar sobre produtos, decks, jogadores e disponibilidade de novidades.
 
 Além da loja, a comunidade também se reúne aos **domingos**. Nos encontros, fãs de anime, jogadores de Commander, Pokémon, Flesh and Blood, Magic, **[RPG]({{ '/jogos/rpg-em-cianorte/' | relative_url }})** e outros card games sempre acabam conversando sobre decks, personagens, coleção e jogos novos. Se você é fã de One Piece e quer ver se o TCG é para você, o caminho mais simples é aparecer, conversar e pedir para ver uma partida.
 
@@ -203,7 +203,7 @@ One Piece Card Game costuma agradar muito:
 O melhor caminho é simples:
 
 1. veja a **[agenda da comunidade]({{ '/agenda/' | relative_url }})**;
-2. apareça no **Bazar do Weezing** ou no encontro de domingo;
+2. apareça na **DAMAGE** ou no encontro de domingo;
 3. diga que tem interesse em One Piece Card Game;
 4. peça para ver uma partida ou testar um deck, se houver disponível;
 5. só depois pense em comprar deck, booster ou cartas específicas.
@@ -259,7 +259,7 @@ Isso evita o erro clássico: comprar carta solta sem saber líder, formato, cor,
 
 ### Onde jogar One Piece Card Game em Cianorte?
 
-Você pode procurar jogadores no **Bazar do Weezing** e nos encontros de domingo do **Cianorte Card Masters**. Alguns jogadores locais têm decks e podem apresentar o jogo quando houver disponibilidade.
+Você pode procurar jogadores na **DAMAGE** e nos encontros de domingo do **Cianorte Card Masters**. Alguns jogadores locais têm decks e podem apresentar o jogo quando houver disponibilidade.
 
 ### Preciso ter deck para começar?
 
@@ -304,7 +304,7 @@ Para conferir regras, produtos e atualizações oficiais do One Piece Card Game,
       "name": "Onde jogar One Piece Card Game em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jogadores interessados em One Piece Card Game podem procurar o Bazar do Weezing e os encontros de domingo do Cianorte Card Masters em Cianorte. Alguns jogadores locais têm decks e podem apresentar o jogo quando houver disponibilidade."
+        "text": "Jogadores interessados em One Piece Card Game podem procurar a DAMAGE e os encontros de domingo do Cianorte Card Masters em Cianorte. Alguns jogadores locais têm decks e podem apresentar o jogo quando houver disponibilidade."
       }
     },
     {

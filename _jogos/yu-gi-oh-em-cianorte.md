@@ -18,7 +18,7 @@ keywords:
   - fãs de anime Cianorte
   - Yu-Gi-Oh banlist
   - banimento Yu-Gi-Oh
-  - Bazar do Weezing Yu-Gi-Oh
+  - DAMAGE Yu-Gi-Oh
   - Cianorte Card Masters
   - Flesh and Blood Cianorte
 image: "/assets/img/banners/default-tcg.webp"
@@ -37,7 +37,7 @@ tags:
   - Card games
   - Competitivo
   - Banlist
-  - Bazar do Weezing
+  - DAMAGE
 ---
 
 Se você pesquisou **Yu-Gi-Oh! em Cianorte**, **Yugioh Cianorte**, **onde jogar Yu-Gi-Oh na região** ou só ouviu uma voz interna dizendo “é hora do duelo” depois de vinte anos, você chegou no lugar certo.
@@ -46,7 +46,7 @@ Se você pesquisou **Yu-Gi-Oh! em Cianorte**, **Yugioh Cianorte**, **onde jogar 
 
 Na mesa real, porém, **Yu-Gi-Oh! TCG** é um jogo rápido, técnico, cheio de combos e muito competitivo. Ele recompensa estudo, treino, leitura de campo e conhecimento das cartas. É famoso por ser complexo, porque muitas partidas são decididas por timing, sequência de efeitos, interação com o oponente e domínio da lista de banidas e limitadas. Em outras palavras: nostalgia traz a pessoa até a mesa; a pilha de efeitos encadeados decide se ela sobrevive.
 
-Em **Cianorte**, existem jogadores experientes e competitivos, além de pessoas que gostam do anime e têm curiosidade de voltar ou começar. Quem quer conhecer pode aparecer na loja parceira **Bazar do Weezing** ou nos encontros de domingo do **Cianorte Card Masters**, conversar com a galera, ver uma partida e entender se o estilo combina com você.
+Em **Cianorte**, existem jogadores experientes e competitivos, além de pessoas que gostam do anime e têm curiosidade de voltar ou começar. Quem quer conhecer pode aparecer na loja parceira **DAMAGE** ou nos encontros de domingo do **Cianorte Card Masters**, conversar com a galera, ver uma partida e entender se o estilo combina com você.
 
 <div class="ccm-internal-links-card" aria-labelledby="yugioh-resumo-title">
   <div class="ccm-internal-links-header">
@@ -214,9 +214,9 @@ O ponto é: você não precisa começar sabendo tudo. Ninguém começa sabendo t
 
 O melhor caminho é aprender com alguém, ver partidas, testar deck emprestado se houver disponibilidade e começar por um deck mais direto. Depois, com o tempo, você entende as staples, hand traps, engines, Extra Deck, side deck e o metagame.
 
-## Bazar do Weezing e encontros aos domingos
+## DAMAGE e encontros aos domingos
 
-A loja parceira **Bazar do Weezing** é um ponto importante para card games em Cianorte. Jogadores interessados em Yu-Gi-Oh! podem aparecer na loja, perguntar sobre produtos, jogadores, decks, horários e novidades disponíveis.
+A loja parceira **DAMAGE** é um ponto importante para card games em Cianorte. Jogadores interessados em Yu-Gi-Oh! podem aparecer na loja, perguntar sobre produtos, jogadores, decks, horários e novidades disponíveis.
 
 Além disso, nos encontros de domingo do **Cianorte Card Masters**, jogadores de vários card games se reúnem para jogar, conversar e receber novatos. Mesmo quando a mesa principal é de Flesh and Blood, Magic, Pokémon ou One Piece, sempre aparece conversa de anime, cartas antigas, deck competitivo e “eu jogava isso na época da escola”.
 
@@ -239,7 +239,7 @@ Yu-Gi-Oh! pode ser uma ótima opção para:
 O caminho mais prático é:
 
 1. veja a **[agenda da comunidade]({{ '/agenda/' | relative_url }})**;
-2. apareça no **Bazar do Weezing** ou em um encontro de domingo;
+2. apareça na **DAMAGE** ou em um encontro de domingo;
 3. diga que tem interesse em Yu-Gi-Oh!;
 4. converse com jogadores locais sobre decks, banlist e estilo de jogo;
 5. assista uma partida antes de comprar cartas aleatórias;
@@ -296,7 +296,7 @@ A dica principal é não sair comprando carta só pela nostalgia. O Dragão Bran
 
 ### Onde jogar Yu-Gi-Oh! em Cianorte?
 
-Você pode procurar jogadores no **Bazar do Weezing** e nos encontros de domingo do **Cianorte Card Masters**. A melhor forma é aparecer, conversar e verificar quem está com deck disponível no dia.
+Você pode procurar jogadores na **DAMAGE** e nos encontros de domingo do **Cianorte Card Masters**. A melhor forma é aparecer, conversar e verificar quem está com deck disponível no dia.
 
 ### Yu-Gi-Oh! é bom para quem viu o anime?
 
@@ -341,7 +341,7 @@ Para conferir regras, lista de banidas e informações oficiais de Yu-Gi-Oh!, us
       "name": "Onde jogar Yu-Gi-Oh! em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jogadores interessados em Yu-Gi-Oh! podem procurar o Bazar do Weezing e os encontros de domingo do Cianorte Card Masters em Cianorte. O ideal é aparecer, conversar com jogadores locais e verificar quem está com deck disponível no dia."
+        "text": "Jogadores interessados em Yu-Gi-Oh! podem procurar a DAMAGE e os encontros de domingo do Cianorte Card Masters em Cianorte. O ideal é aparecer, conversar com jogadores locais e verificar quem está com deck disponível no dia."
       }
     },
     {

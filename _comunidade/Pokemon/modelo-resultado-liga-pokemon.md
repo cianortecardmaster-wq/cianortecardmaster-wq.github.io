@@ -12,7 +12,7 @@ players: 6
 date: 2026-08-04
 event_date: 2026-08-04
 time: "19:00"
-local: "Bazar do Weezing"
+local: "DAMAGE"
 next_event: "Quinta • 19:00"
 # Use "points" quando a classificação for por pontos.
 # Remova esta linha quando o evento usar campanha e vitórias.

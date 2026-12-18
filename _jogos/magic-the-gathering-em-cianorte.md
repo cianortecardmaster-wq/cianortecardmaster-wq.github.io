@@ -4,7 +4,7 @@ title: "Magic: The Gathering em Cianorte: Commander, FNM, Standard e Pauper"
 category_label: "Jogos"
 content_style: "magic"
 summary: "Conheça Magic: The Gathering em Cianorte: como funciona o jogo, história, Commander, Pauper, Standard, outros formatos oficiais, Friday Night Magic e encontros locais."
-description: "Quer jogar Magic: The Gathering em Cianorte? Veja onde jogar MTG, Commander, Friday Night Magic, Pauper, Standard, formatos oficiais, produtos e eventos no Bazar do Weezing."
+description: "Quer jogar Magic: The Gathering em Cianorte? Veja onde jogar MTG, Commander, Friday Night Magic, Pauper, Standard, formatos oficiais, produtos e eventos na DAMAGE."
 keywords:
   - Magic The Gathering Cianorte
   - Magic Cianorte
@@ -17,8 +17,8 @@ keywords:
   - FNM Cianorte
   - Pauper Cianorte
   - Standard Magic Cianorte
-  - Bazar do Weezing Magic
-  - Bazar Weezing Magic
+  - DAMAGE Magic
+  - DAMAGE Magic
   - card game Cianorte
   - TCG Cianorte
   - Cianorte Card Masters
@@ -37,7 +37,7 @@ tags:
   - Friday Night Magic
   - Pauper
   - Standard
-  - Bazar do Weezing
+  - DAMAGE
   - TCG
 ---
 
@@ -148,11 +148,11 @@ Além dos eventos de loja, nos **encontros de domingo** da comunidade sempre exi
 
 Para começar com orçamento controlado, veja também o guia **[Como montar um deck Commander até R$ 500]({{ '/guias/como-montar-deck-commander-ate-500/' | relative_url }})**.
 
-## Friday Night Magic no Bazar do Weezing
+## Friday Night Magic na DAMAGE
 
-Nas **sextas-feiras**, acontece o **Friday Night Magic**, conhecido como **FNM**, na loja parceira **Bazar do Weezing**. O FNM é uma tradição de Magic: um evento de loja para jogar, conhecer pessoas, testar decks e manter a comunidade viva sem depender apenas de grupo de WhatsApp e promessa de “semana que vem eu apareço”.
+Nas **sextas-feiras**, acontece o **Friday Night Magic**, conhecido como **FNM**, na loja parceira **DAMAGE**. O FNM é uma tradição de Magic: um evento de loja para jogar, conhecer pessoas, testar decks e manter a comunidade viva sem depender apenas de grupo de WhatsApp e promessa de “semana que vem eu apareço”.
 
-O **Bazar do Weezing** também traz novidades em produtos de Magic, como boosters, decks, acessórios e lançamentos, conforme disponibilidade. Para quem está começando, é um bom lugar para perguntar sobre produtos de entrada, decks de Commander, sleeves, deck box, coleções novas e eventos da semana.
+A **DAMAGE** também traz novidades em produtos de Magic, como boosters, decks, acessórios e lançamentos, conforme disponibilidade. Para quem está começando, é um bom lugar para perguntar sobre produtos de entrada, decks de Commander, sleeves, deck box, coleções novas e eventos da semana.
 
 Se você quer jogar **Magic em Cianorte**, acompanhar o FNM é um dos melhores caminhos. Se prefere uma mesa mais casual e social, os encontros de domingo também ajudam bastante, especialmente para Commander.
 
@@ -339,7 +339,7 @@ Para Commander, decks pré-construídos podem ser uma boa porta de entrada. Para
 
 ### Onde jogar Magic em Cianorte?
 
-Você pode acompanhar o **Friday Night Magic** nas sextas-feiras no **Bazar do Weezing** e também participar dos encontros de domingo da comunidade, especialmente para mesas de Commander.
+Você pode acompanhar o **Friday Night Magic** nas sextas-feiras na **DAMAGE** e também participar dos encontros de domingo da comunidade, especialmente para mesas de Commander.
 
 ### Commander é bom para iniciante?
 
@@ -349,9 +349,9 @@ Sim. Commander é uma ótima porta de entrada para quem quer jogar casualmente, 
 
 Friday Night Magic, ou FNM, é o evento tradicional de sexta-feira de Magic em lojas. Ele pode usar formatos diferentes conforme a organização local, como Commander, Draft, Standard, Pauper ou outros formatos.
 
-### O Bazar do Weezing vende produtos de Magic?
+### A DAMAGE vende produtos de Magic?
 
-Sim. A loja parceira **Bazar do Weezing** traz novidades em produtos de Magic conforme disponibilidade, além de receber jogadores e organizar o Friday Night Magic.
+Sim. A loja parceira **DAMAGE** traz novidades em produtos de Magic conforme disponibilidade, além de receber jogadores e organizar o Friday Night Magic.
 
 ### Qual formato é mais popular?
 
@@ -383,7 +383,7 @@ Para conferir regras, formatos e legalidade sempre atualizados, use os materiais
       "name": "Onde jogar Magic: The Gathering em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jogadores de Magic: The Gathering em Cianorte podem acompanhar o Friday Night Magic nas sextas-feiras no Bazar do Weezing e participar dos encontros de domingo do Cianorte Card Masters, especialmente para mesas de Commander."
+        "text": "Jogadores de Magic: The Gathering em Cianorte podem acompanhar o Friday Night Magic nas sextas-feiras na DAMAGE e participar dos encontros de domingo do Cianorte Card Masters, especialmente para mesas de Commander."
       }
     },
     {
@@ -399,7 +399,7 @@ Para conferir regras, formatos e legalidade sempre atualizados, use os materiais
       "name": "Existe Friday Night Magic em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Nas sextas-feiras acontece Friday Night Magic no Bazar do Weezing, loja parceira da comunidade que também traz novidades em produtos de Magic conforme disponibilidade."
+        "text": "Sim. Nas sextas-feiras acontece Friday Night Magic na DAMAGE, loja parceira da comunidade que também traz novidades em produtos de Magic conforme disponibilidade."
       }
     },
     {

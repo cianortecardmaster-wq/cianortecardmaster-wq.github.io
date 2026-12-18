@@ -27,7 +27,7 @@ permalink: /agenda/
     "Projeto Card Game em Cianorte",
     "projeto cultural de card games em Cianorte",
     "loja de cartinhas em Cianorte",
-    "Bazar do Weezing Cianorte",
+    "DAMAGE Cianorte",
     "sleeves e playmats em Cianorte"
   ]
 }
@@ -81,6 +81,7 @@ permalink: /agenda/
           {% if event.image %}
             <img
               class="agenda-card-image"
+              {% if event.whatsapp_url %}style="object-fit:contain;background:#35104f;"{% endif %}
               src="{{ event.image | relative_url }}"
               alt="{{ event.location | default: event.title | escape }} em Cianorte"
               loading="lazy"
@@ -133,6 +134,10 @@ permalink: /agenda/
 
               {% if event.maps_url %}
                 <a class="btn" href="{{ event.maps_url }}" target="_blank" rel="noopener">Abrir no Google Maps</a>
+              {% endif %}
+
+              {% if event.whatsapp_url %}
+                <a class="btn" href="{{ event.whatsapp_url }}" target="_blank" rel="noopener">WhatsApp: {{ event.whatsapp_phone }}</a>
               {% endif %}
 
               {% if event.calendar_note %}

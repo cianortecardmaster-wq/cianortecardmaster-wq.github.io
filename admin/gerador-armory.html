@@ -334,7 +334,7 @@
 
             <div class="field two">
               <label for="local">Local</label>
-              <input id="local" list="localOptions" placeholder="Ex: Bazar do Weezing" required />
+              <input id="local" list="localOptions" placeholder="Ex: DAMAGE" required />
               <datalist id="localOptions"></datalist>
             </div>
 
@@ -420,7 +420,7 @@
             "Scopel"
       ],
       "locations": [
-            "Bazar do Weezing",
+            "DAMAGE",
             "Centro Cultural",
             "Centro Cultural de Cianorte",
             "Ecomuseu de Cianorte",
@@ -759,7 +759,7 @@
         game: "Flesh and Blood",
         format: "Classic Constructed",
         rounds: 3,
-        local: "Bazar do Weezing",
+        local: "DAMAGE",
         next: "Quarta • 19:00"
       },
       Liga: {
@@ -773,22 +773,23 @@
         game: "Flesh and Blood",
         format: "Silver Age",
         rounds: 4,
-        local: "Bazar do Weezing",
+        local: "DAMAGE",
         next: ""
       }
     };
 
     const ARMORY_IMAGES = [
-      { label: "Armory Verde - Bazar do Weezing", value: "/assets/img/banners/banner-armory-bazar-do-weezing-green.webp" },
-      { label: "Armory Amarelo - Bazar do Weezing", value: "/assets/img/banners/banner-armory-bazar-do-weezing-yellow.webp" },
-      { label: "Armory Azul - Bazar do Weezing", value: "/assets/img/banners/banner-armory-bazar-do-weezing-blue.webp" },
-      { label: "Armory Vermelho - Bazar do Weezing", value: "/assets/img/banners/banner-armory-bazar-do-weezing-red.webp" }
+      { label: "DAMAGE - Logo", value: "/assets/img/agenda/damage-logo.webp" },
+        { label: "Armory Verde - Bazar do Weezing (histórico)", value: "/assets/img/banners/banner-armory-bazar-do-weezing-green.webp" },
+      { label: "Armory Amarelo - Bazar do Weezing (histórico)", value: "/assets/img/banners/banner-armory-bazar-do-weezing-yellow.webp" },
+      { label: "Armory Azul - Bazar do Weezing (histórico)", value: "/assets/img/banners/banner-armory-bazar-do-weezing-blue.webp" },
+      { label: "Armory Vermelho - Bazar do Weezing (histórico)", value: "/assets/img/banners/banner-armory-bazar-do-weezing-red.webp" }
     ];
 
     const BASE_IMAGES = [
       { label: "Liga Flesh and Blood", value: "/assets/img/banners/banner-liga-fab-resultado.png", event: "Liga", game: "Flesh and Blood" },
       { label: "Liga Pokémon", value: "/assets/img/banners/banner-liga-pokemon-resultado.png", event: "Liga", game: "Pokemon" },
-      { label: "Torneio Silver Age - Bazar do Weezing", value: "/assets/img/banners/banner-silver-age-bazar-do-weezing.webp", event: "Torneio", game: "Flesh and Blood", format: "Silver Age" },
+      { label: "Torneio Silver Age - Bazar do Weezing (histórico)", value: "/assets/img/banners/banner-silver-age-bazar-do-weezing.webp", event: "Torneio", game: "Flesh and Blood", format: "Silver Age" },
       { label: "Flesh and Blood padrão", value: "/assets/img/banners/default-flesh-and-blood.webp", game: "Flesh and Blood" },
       { label: "Pokémon padrão", value: "/assets/img/banners/default-pokemon.webp", game: "Pokemon" },
       { label: "Magic padrão", value: "/assets/img/banners/default-magic.jpg", game: "Magic: The Gathering" },
@@ -1270,7 +1271,7 @@
       document.querySelector("#local").value = DEFAULTS.Armory.local;
       document.querySelector("#nextEvent").value = DEFAULTS.Armory.next;
       renderFormatOptions(DEFAULTS.Armory.format);
-      renderImageOptions("/assets/img/banners/banner-armory-bazar-do-weezing-green.webp");
+      renderImageOptions("/assets/img/agenda/damage-logo.webp");
       playerList.innerHTML = "";
       createPlayerRow({ player: "Scopel", hero: "Prism, Awakener of Sol", wins: 2 });
       createPlayerRow({ player: "Mizuno", hero: "Arakni, Huntsman", wins: 2 });
@@ -1315,7 +1316,7 @@
 
     document.querySelector("#date").value = todayISO();
     renderFormatOptions(DEFAULTS.Armory.format);
-    renderImageOptions("/assets/img/banners/banner-armory-bazar-do-weezing-green.webp");
+    renderImageOptions("/assets/img/agenda/damage-logo.webp");
 
     if (!loadDraft()) resetForm();
     generateMarkdown();

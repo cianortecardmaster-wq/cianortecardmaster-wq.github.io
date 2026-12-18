@@ -319,7 +319,7 @@ Se você é de **Cianorte ou região** e quer começar no Pokémon TCG, a comuni
 Acompanhe os encontros, conteúdos e avisos pelos links abaixo:
 
 - [Instagram do Cianorte Card Masters](https://www.instagram.com/cianortecardmasters/)
-- [Instagram do Bazar do Weezing](https://www.instagram.com/bazardoweezing/)
+- [WhatsApp da DAMAGE](https://wa.me/5544998849946)
 - [Grupo de WhatsApp da comunidade](https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R)
 
 O deck Avalugg + Kyogre é justamente esse tipo de lista que combina com mesa casual, jogador novo e noite de teste: barato, direto e com chance real de render boas risadas quando o Avalugg decide virar uma máquina de gelo assassina.

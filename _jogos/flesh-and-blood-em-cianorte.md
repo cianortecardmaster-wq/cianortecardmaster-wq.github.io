@@ -3,14 +3,14 @@ layout: post
 title: "Flesh and Blood em Cianorte: onde jogar, Armory e ligas"
 category_label: "Jogos"
 content_style: "flesh-and-blood"
-summary: "Conheça Flesh and Blood em Cianorte: encontros aos domingos no Centro Cultural, torneios Armory no Bazar do Weezing, ligas, formatos e caminhos para começar."
-description: "Quer jogar Flesh and Blood em Cianorte? Veja onde jogar, como começar, encontros no Centro Cultural, Armory no Bazar do Weezing, ligas, formatos e eventos oficiais."
+summary: "Conheça Flesh and Blood em Cianorte: encontros aos domingos no Centro Cultural, torneios Armory na DAMAGE, ligas, formatos e caminhos para começar."
+description: "Quer jogar Flesh and Blood em Cianorte? Veja onde jogar, como começar, encontros no Centro Cultural, Armory na DAMAGE, ligas, formatos e eventos oficiais."
 keywords:
   - Flesh and Blood Cianorte
   - jogar Flesh and Blood em Cianorte
   - Flesh and Blood Paraná
   - Armory Cianorte
-  - Bazar do Weezing Flesh and Blood
+  - DAMAGE Flesh and Blood
   - card game Cianorte
   - TCG Cianorte
   - Cianorte Card Masters
@@ -28,7 +28,7 @@ tags:
   - Silver Age
   - Classic Constructed
   - TCG
-  - Bazar do Weezing
+  - DAMAGE
 ---
 
 Se você pesquisou **Flesh and Blood em Cianorte**, caiu no lugar certo. O **Cianorte Card Masters** reúne jogadores para partidas presenciais, treino, torneios, ligas e recepção de novatos que querem conhecer o jogo sem precisar decifrar a Matrix sozinho.
@@ -50,7 +50,7 @@ Flesh and Blood é um **trading card game de duelo entre heróis**. Cada jogador
     <a class="ccm-internal-link-item" href="{{ '/agenda/' | relative_url }}">
       <span class="ccm-internal-link-tag">Armory</span>
       <strong>Torneios semanais</strong>
-      <small>Eventos com premiação em crédito da loja e cartas promocionais no Bazar do Weezing.</small>
+      <small>Eventos com premiação em crédito da loja e cartas promocionais na DAMAGE.</small>
     </a>
     <a class="ccm-internal-link-item" href="{{ '/guias/guia-fab-para-lerdos/' | relative_url }}">
       <span class="ccm-internal-link-tag">Iniciante</span>
@@ -66,7 +66,7 @@ Flesh and Blood é hoje um dos focos principais da comunidade. O jogo já teve *
 
 Aos **domingos**, a comunidade se encontra no **Centro Cultural de Cianorte**, geralmente das **13h30 às 18h**, para jogar, treinar, testar decks e receber quem está começando. A ideia é simples: chegar, conhecer a galera, aprender na mesa e sair com menos dúvidas — ou pelo menos com dúvidas melhores.
 
-Também temos os torneios semanais chamados **Armory**, realizados com apoio da loja parceira **Bazar do Weezing**. Esses eventos costumam ter premiação em **crédito da loja** e **cartas promocionais**, além de servirem como o melhor laboratório possível para testar deck, apanhar com propósito e melhorar de verdade.
+Também temos os torneios semanais chamados **Armory**, realizados com apoio da loja parceira **DAMAGE**. Esses eventos costumam ter premiação em **crédito da loja** e **cartas promocionais**, além de servirem como o melhor laboratório possível para testar deck, apanhar com propósito e melhorar de verdade.
 
 ## Por que Flesh and Blood é diferente?
 
@@ -145,7 +145,7 @@ A comunidade pode adaptar o formato conforme o número de jogadores, disponibili
       <summary><span class="ccm-decklist-section-title">Decks prontos</span><span class="ccm-decklist-count">começar rápido</span></summary>
       <div class="ccm-decklist-note">
         <p>Também existem <strong>decks prontos</strong> para aprender e jogar sem montar tudo do zero. Eles são uma boa porta de entrada para entender herói, equipamento, ataque, defesa e ritmo da partida.</p>
-        <p>Na comunidade, esses produtos podem ser encontrados ou encomendados pela loja parceira <strong>Bazar do Weezing</strong>, conforme disponibilidade.</p>
+        <p>Na comunidade, esses produtos podem ser encontrados ou encomendados pela loja parceira <strong>DAMAGE</strong>, conforme disponibilidade.</p>
       </div>
     </details>
   </div>
@@ -216,11 +216,11 @@ Normalmente aos **domingos**, no **Centro Cultural de Cianorte**, das **13h30 à
 
 ### Onde acontecem os Armory?
 
-Os torneios semanais **Armory** acontecem com apoio da loja parceira **Bazar do Weezing**, com premiação em crédito da loja e cartas promocionais, conforme organização e disponibilidade da semana.
+Os torneios semanais **Armory** acontecem com apoio da loja parceira **DAMAGE**, com premiação em crédito da loja e cartas promocionais, conforme organização e disponibilidade da semana.
 
 ### Preciso ter deck para começar?
 
-Não obrigatoriamente. É recomendado avisar a comunidade antes para verificarmos se há deck disponível para demonstração ou empréstimo. Também existem decks prontos para começar a jogar, disponíveis conforme estoque no Bazar do Weezing.
+Não obrigatoriamente. É recomendado avisar a comunidade antes para verificarmos se há deck disponível para demonstração ou empréstimo. Também existem decks prontos para começar a jogar, disponíveis conforme estoque na DAMAGE.
 
 ### Qual formato é melhor para iniciante?
 
@@ -259,7 +259,7 @@ Para conferir regras sempre atualizadas, use os materiais oficiais da Legend Sto
       "name": "Tem torneio de Flesh and Blood em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. A comunidade organiza torneios semanais Armory com apoio da loja parceira Bazar do Weezing, com premiação em crédito da loja e cartas promocionais, conforme disponibilidade."
+        "text": "Sim. A comunidade organiza torneios semanais Armory com apoio da loja parceira DAMAGE, com premiação em crédito da loja e cartas promocionais, conforme disponibilidade."
       }
     },
     {

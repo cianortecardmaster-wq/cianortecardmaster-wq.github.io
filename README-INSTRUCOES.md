@@ -123,7 +123,7 @@ _data/events.yml
 Foram cadastrados:
 
 - Domingo, 14:00 - 18:00, Centro Cultural de Cianorte;
-- Bazar do Weezing com calendário semanal:
+- DAMAGE com calendário semanal:
   - Quarta: Armory Flesh and Blood, 19:00 - 22:30;
   - Quinta: Pokémon, 19:00 - 22:30;
   - Sexta: Friday Night Magic, 19:00 - 22:30;
@@ -135,7 +135,7 @@ As imagens do topo dos cards estão em:
 
 ```text
 assets/img/agenda/fachada-centro-cultural.webp
-assets/img/agenda/bazar-do-weezing-fachada.webp
+assets/img/agenda/damage-logo.webp
 ```
 
 Você pode substituir por outras fotos mantendo o mesmo caminho e nome do arquivo, ou alterar o caminho no `_data/events.yml`.

@@ -15,7 +15,7 @@
   title: "Armory"
   game: "Flesh and Blood"
   time: "19:00 - 22:30"
-  location: "Bazar do Weezing"
+  location: "DAMAGE"
   url: "/agenda/"
 
 - weekday: 4
@@ -23,7 +23,7 @@
   title: "Pokémon"
   game: "Pokémon TCG"
   time: "19:00 - 22:30"
-  location: "Bazar do Weezing"
+  location: "DAMAGE"
   url: "/agenda/"
 
 - weekday: 5
@@ -31,7 +31,7 @@
   title: "Friday Night Magic"
   game: "Magic: The Gathering"
   time: "19:00 - 22:30"
-  location: "Bazar do Weezing"
+  location: "DAMAGE"
   url: "/agenda/"
 
 - weekday: 6
@@ -39,5 +39,5 @@
   title: "Eventos"
   game: "Card games variados"
   time: "14:00 - 18:00"
-  location: "Bazar do Weezing"
+  location: "DAMAGE"
   url: "/agenda/"

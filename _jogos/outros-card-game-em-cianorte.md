@@ -23,7 +23,7 @@ keywords:
   - Ether TCG Campo Mourão
   - anime Cianorte
   - fãs de anime Cianorte
-  - Bazar do Weezing
+  - DAMAGE
   - Cianorte Card Masters
 image: "/assets/img/banners/default-tcg.webp"
 image_alt: "Mesa com vários card games alternativos, cartas colecionáveis e clima geek em Cianorte"
@@ -370,7 +370,7 @@ O melhor caminho é:
 1. conferir a **[agenda da comunidade]({{ '/agenda/' | relative_url }})**;
 2. aparecer nos encontros presenciais;
 3. perguntar se alguém tem deck de demonstração;
-4. visitar a loja parceira **Bazar do Weezing** e conversar sobre produtos e novidades;
+4. visitar a loja parceira **DAMAGE** e conversar sobre produtos e novidades;
 5. entrar em contato com a comunidade antes de comprar algo muito específico;
 6. trazer seu TCG favorito para apresentar.
 
@@ -420,7 +420,7 @@ Muitos desses jogos podem não ter cena fixa toda semana, mas isso não impede p
 
 ### Onde jogar outros TCGs em Cianorte?
 
-Você pode aparecer nos encontros do **Cianorte Card Masters**, conversar com jogadores e verificar se alguém tem deck para demonstrar. Também vale visitar a loja parceira **Bazar do Weezing** para saber sobre produtos e novidades.
+Você pode aparecer nos encontros do **Cianorte Card Masters**, conversar com jogadores e verificar se alguém tem deck para demonstrar. Também vale visitar a loja parceira **DAMAGE** para saber sobre produtos e novidades.
 
 ### Preciso comprar deck antes de conhecer um jogo?
 
@@ -466,7 +466,7 @@ Para regras atualizadas, produtos e documentos oficiais, consulte sempre os mate
       "name": "Onde jogar outros card games em Cianorte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Interessados em outros card games podem aparecer nos encontros do Cianorte Card Masters, conversar com jogadores e visitar a loja parceira Bazar do Weezing para saber sobre produtos e novidades."
+        "text": "Interessados em outros card games podem aparecer nos encontros do Cianorte Card Masters, conversar com jogadores e visitar a loja parceira DAMAGE para saber sobre produtos e novidades."
       }
     },
     {
