@@ -4,14 +4,14 @@ published: true
 title: "Do Dia da Toalha à Arena Geek"
 category_label: "Entrevista"
 category: "cianorte-card-master"
-summary: "Como uma ideia que nasceu entre os livros de uma biblioteca ajudou a construir a comunidade geek de Cianorte."
+summary: "Entrevista com Diego e Yara sobre o Encontro Geek da Festa Literária de Cianorte (FLICIA)."
 description: "Diego e Yara contam a Neto como surgiu o Encontro Geek da FLICIA, das primeiras oficinas de cartas em 2023 à Arena Geek de 2026, em Cianorte."
 image: "/assets/img/banners/flicia-2026-arena-geek.webp"
 image_alt: "Grupo de cosplayers reunido no palco da FLICIA 2026 em Cianorte, sob a cobertura colorida da tenda."
 author: "Neto"
 autor: "neto"
 date: 2026-12-17 16:00:00 -0300
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 schema_type: "BlogPosting"
 content_style: "cianorte-card-master"
 permalink: /blog/do-dia-da-toalha-a-arena-geek/
@@ -24,51 +24,29 @@ tags:
   - Cianorte
 ---
 
-<p id="entrevista-flicia">Em julho de 2023, durante a sexta edição da Festa Literária de Cianorte, duas oficinas apresentavam ao público os jogos de cartas Yu-Gi-Oh! e Magic: The Gathering.</p>
+<div id="entrevista-flicia" hidden="hidden"></div>
 
-Às 15h30, Wellington Uzelotto ensinava Yu-Gi-Oh!. Às 16h45, Gustavo Scopel fazia uma introdução ao Magic.
+<strong class="neto">Neto</strong> — Como surgiu a ideia de fazer um dia geek dentro do FLICIA?
 
-Três anos depois, a gente ainda está combinando horário para jogar.
+**Diego** — Estava chegando a FLICIA e surgiu a ideia de fazer alguma coisa no sentido dessas feiras geek. Se você pegar, por exemplo, uma CCXP, era um pouco daquela experiência que a gente queria trazer.
 
-Nesse intervalo, surgiram campeonatos, ligas, equipes, amizades, rivalidades e até um jornal que agora entrevista duas das pessoas responsáveis por colocar aquela história em movimento.
+Eu já curtia esse universo e a Yara, que era bibliotecária, também. Ela já tinha uma ideia de fazer alguma coisa, só que não necessariamente na FLICIA.
 
-O Flesh and Blood ainda nem tinha chegado às mesas dos encontros.
+**Yara** — Era uma exposição pro Dia da Toalha, em maio. A ideia era expor os livros que a gente tinha na biblioteca, os de Star Wars e o que mais a gente tivesse na época.
 
-Quando me sentei para conversar com Diego e Yara, queria entender como havia surgido o Encontro Geek da FLICIA, conhecer um pouco dos bastidores da última edição e descobrir o que poderíamos esperar para o próximo ano.
+<strong class="neto">Neto</strong> — Mas voltado pra literatura?
 
-Também queria saber se seria possível realizar um torneio de card games durante a festa.
+**Yara** — Isso. Apresentei a ideia e não se falou mais nisso. Aí eu pensei “Ah, então tá bom, acho que morreu a ideia”. <i>(Risos.)</i>
 
-Dez minutos depois de fazer essa pergunta, eu já estava me oferecendo para ensinar Pokémon.
+Aí, quando voltou o assunto, já era pra fazer um evento.
 
-Mas, antes dos torneios, dos videogames, das mesas de RPG e de uma multidão de cosplayers, existia uma ideia bem mais modesta.
+<strong class="neto">Neto</strong> — Então vocês não pensaram no cosplay de primeira?
 
-Uma exposição de livros para o Dia da Toalha.
-
-<p class="fl-nota"><em>Entrevista de Neto com Diego e Yara. A conversa foi editada para leitura e organizada por temas.</em></p>
-
-## I — Achei que tinha morrido a ideia
-
-<strong class="neto">Neto</strong> — Como surgiu a ideia de fazer um dia geek dentro da FLICIA? Era alguma coisa que vocês já tinham visto em outros lugares e pensaram que seria legal trazer para Cianorte ou foi aquela coisa de colocar a mão na massa e fazer acontecer?
-
-**Diego** — Na época, a FLICIA estava se aproximando e surgiu a ideia de fazer alguma coisa no sentido dessas feiras geek. Se você pegar como inspiração uma das maiores, por exemplo, uma CCXP, era um pouco daquela experiência que a gente queria trazer.
-
-Eu já curtia bastante esse universo e a Yara, que era bibliotecária, também. Inclusive, ela já tinha uma ideia de fazer alguma coisa relacionada a isso, mas não necessariamente dentro da FLICIA, né?
-
-**Yara** — Era uma exposição para o Dia da Toalha, em maio. A ideia era colocar em exposição os livros que a gente tinha na biblioteca, os de Star Wars e tudo o que a gente tivesse na época relacionado a esse universo.
-
-<strong class="neto">Neto</strong> — Mas voltado para a literatura?
-
-**Yara** — Isso. Apresentei a ideia, passou um tempo e não se falou mais nisso. Aí pensei comigo mesma, “Ah, então tá bom. Acho que morreu a ideia”. <i>(Risos.)</i>
-
-Aí, quando o assunto voltou, já era para a gente fazer um evento.
-
-<strong class="neto">Neto</strong> — Então vocês não pensaram no cosplay logo de primeira?
-
-**Diego** — Não. Era só fazer algum tipo de ação para movimentar essa cena na cidade. Se você parar para observar, é meio óbvio que existe uma procura muito grande, que existe um público para esse tipo de projeto em Cianorte.
+**Diego** — Não. Era só fazer algum tipo de ação pra movimentar essa cena na cidade. Se você olhar, é meio óbvio que tem uma procura muito grande, que tem público pra esse tipo de projeto.
 
 E aí eu e a Yara começamos a trabalhar juntos nisso.
 
-<strong class="neto">Neto</strong> — O primeiro Encontro Geek foi em 2023 e já apareceu bastante gente de cosplay.
+<strong class="neto">Neto</strong> — A primeira feira foi em 2023 e já deu um público bem grande pro cosplay.
 
 **Diego** — E não tinha competição de cosplay!
 
@@ -83,52 +61,42 @@ E aí eu e a Yara começamos a trabalhar juntos nisso.
 
 A gente sabia que existia público, porque é muita gente. Mas não tinha ideia de como seria.
 
-<strong class="neto">Neto</strong> — Vocês chegaram a fazer alguma estimativa de quanto o público aumentou de uma edição para a outra? Porque a impressão que eu tive é que houve um crescimento muito grande.
+<strong class="neto">Neto</strong> — E da primeira pra segunda, vocês têm alguma estimativa de quanto aumentou? Porque deu bem mais gente.
 
-**Diego** — Acho que a gente nunca parou para fazer essa conta, né? Na realidade, a gente sempre comparava o público com os outros dias da própria FLICIA.
+**Diego** — Acho que a gente nunca parou pra pensar. A gente sempre comparava o público com os outros dias da FLICIA.
 
-Tinha o dia do palestrante, o dia do show… A gente ficava medindo ali para ver se estava ganhando ou não na questão do público.
+Tinha o dia do palestrante, o dia do show… A gente ficava medindo ali pra ver se estava ganhando ou não na questão do público.
 
 <div class="fl-fotos">
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/mascaras.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Quatro pessoas com capas e máscaras de Hollow Knight posam ao ar livre."><img src="/assets/img/entrevistas/flicia-2026/mascaras.webp" alt="Quatro pessoas com capas e máscaras de Hollow Knight posam ao ar livre." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Hollow Knight ganhou as ruas de Cianorte na FLICIA de 2026.</figcaption>
+    <figcaption>Cosplays de Hollow Knight na FLICIA de 2026.</figcaption>
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/concurso.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Participantes do concurso de cosplay de 2026 posam no palco com medalhas e acessórios."><img src="/assets/img/entrevistas/flicia-2026/concurso.webp" alt="Participantes do concurso de cosplay de 2026 posam no palco com medalhas e acessórios." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>A turma do 2º Concurso de Cosplay, em maio de 2026.</figcaption>
+    <figcaption>Participantes do 2º Concurso de Cosplay.</figcaption>
   </figure>
 </div>
 
-## II — Ninguém se conhecia. Sentavam e jogavam.
+## A Arena Geek no Centro Cultural
 
-Em sua quarta edição, realizada nos dias 23 e 24 de maio de 2026, o Encontro Geek ganhou um novo endereço e um fim de semana inteiro dedicado à programação.
+<strong class="neto">Neto</strong> — Na última FLICIA aumentou bastante o número de inscritos no cosplay. E veio caravana de fora também, né?
 
-O Centro Cultural José Sucaiar recebeu exposições de colecionadores, jogos eletrônicos, mesas de RPG, jogos de tabuleiro, oficinas, apresentações musicais, trocas de cartas e figurinhas, além do concurso de cosplay.
+**Diego** — Sim. A gente teve dois dias de evento.
 
-Em determinado momento, enquanto procurava alguém com quem trocar figurinhas da Copa do Mundo, tive dificuldade para encontrar algumas pessoas no meio daquela multidão.
+Teve a palestra, a gente teve que pensar no que fazer nos dois dias. E era um local novo também.
 
-Era uma boa dificuldade de se ter.
+<strong class="neto">Neto</strong> — E vocês aprovaram o local?
 
-<strong class="neto">Neto</strong> — Nesta última edição, além do aumento no número de inscritos para o concurso de cosplay, tinha muita gente caracterizada que nem estava participando da competição. Vieram caravanas de fora também, não é?
+**Diego** — É estratégico. Além de ser o Centro Cultural e de a gente precisar que ele tenha movimento, está do lado do terminal rodoviário, da circular também.
 
-**Diego** — Sim. E foi a primeira vez que tivemos dois dias de evento.
+Tem os mercados próximos. Pra quem vem de fora, tem bastante coisa por perto.
 
-Isso também significou mais coisas para organizar. Tivemos as palestras, precisávamos pensar nas atividades para os dois dias e ainda estávamos em um local novo.
-
-Até então, a FLICIA acontecia na Praça da República.
-
-<strong class="neto">Neto</strong> — E como vocês avaliaram a mudança para o Centro Cultural?
-
-**Diego** — É um local estratégico. Além de ser o Centro Cultural e de a gente querer que aquele espaço tenha movimento, ele fica ao lado do terminal rodoviário, tem o transporte coletivo e os mercados próximos.
-
-Para quem vem de fora, por exemplo, tem bastante coisa por perto.
-
-<strong class="neto">Neto</strong> — Eu gostei bastante da palestra do Irineu Soares, o Tio que Desenha. Achei interessante porque apareceu muita gente que normalmente não vemos frequentando os eventos geek.
+<strong class="neto">Neto</strong> — Eu gostei bastante da palestra do Irineu.
 
 **Diego** — Apareceu um pessoal das antigas também.
 
-<strong class="neto">Neto</strong> — Exatamente. Veio muita gente diferente e, como foi no mesmo dia do concurso de cosplay, acabou misturando todo mundo. Achei muito legal.
+<strong class="neto">Neto</strong> — É, achei bem legal. Veio muita gente diferente ali, que não era o pessoal do cosplay. E como foi no mesmo dia, acabou misturando todo mundo.
 
 <div class="fl-fotos">
   <figure class="fl-foto">
@@ -141,38 +109,36 @@ Para quem vem de fora, por exemplo, tem bastante coisa por perto.
   </figure>
 </div>
 
-<strong class="neto">Neto</strong> — Outra novidade desta edição foi a Arena Geek. Ela já existia e só recebeu esse nome agora ou é um projeto novo?
+<strong class="neto">Neto</strong> — A Arena Geek já existia e só deram esse nome agora ou foi nessa última FLICIA que ela surgiu?
 
-**Diego** — Na realidade, a Arena Geek reuniu uma série de ações que a gente já desenvolvia e possibilitou uma estruturação maior do projeto.
+**Diego** — Na realidade, a Arena Geek reuniu as ações que a gente já fazia. O que ela possibilitou foi dar mais estrutura ao projeto.
 
-São as mesas onde acontecem os card games e os board games, os próprios jogos de tabuleiro, os livros de RPG e toda a parte de jogos eletrônicos.
+São as mesas onde rolam os card games e os board games, os próprios jogos de tabuleiro, os livros de RPG, os jogos eletrônicos.
 
-A gente consegue trabalhar com todas essas vertentes dentro de um mesmo projeto.
+<strong class="neto">Neto</strong> — E a parte de jogos eletrônicos, vocês pretendem expandir?
 
-<strong class="neto">Neto</strong> — E a parte dos jogos eletrônicos? Vocês pretendem expandir?
+**Diego** — Desde o começo a gente teve jogos eletrônicos. A gente levava os próprios equipamentos ou pegava alguns emprestados pra galera jogar.
 
-**Diego** — Desde o começo a gente teve jogos eletrônicos. Inclusive, muitas vezes acabávamos levando os nossos próprios equipamentos ou pegando emprestado com outras pessoas para que a galera pudesse jogar.
+O que a gente precisa é que o pessoal apareça mais nos encontros.
 
-O que a gente precisa agora é de mais gente envolvida também nos encontros.
+<strong class="neto">Neto</strong> — Yara, o que você gostaria de ter ali no dia geek da FLICIA?
 
-<strong class="neto">Neto</strong> — Yara, quero ouvir um pouco de você também. O que você gostaria de ver nas próximas edições do Encontro Geek?
+**Yara** — Acho que dá pra melhorar. Uma coisa que chamou minha atenção este ano foi a parte dos jogos eletrônicos.
 
-**Yara** — Eu acho que dá para melhorar algumas coisas a partir do que vimos neste ano. Uma coisa que me chamou bastante a atenção foi justamente a parte dos jogos eletrônicos.
-
-Teve o pessoal que foi jogar Just Dance, mas principalmente o Mario Kart.
+Teve uma galera que foi jogar Just Dance, mas o que mais me chamou a atenção foi o Mario Kart.
 
 Tinha gente que chegava e falava “Eu jogava isso aqui quando tinha um Super Nintendo!”
 
 Foi uma coisa bem familiar, vamos dizer assim.
 
 <figure class="fala">
-  <blockquote><p><span class="aspas" aria-hidden="true">“</span>E, querendo ou não, juntou as gerações. As pessoas não se conheciam, simplesmente sentavam ali para jogar e pronto.”</p></blockquote>
+  <blockquote><p><span class="aspas" aria-hidden="true">“</span>E, querendo ou não, juntou as gerações. A pessoa sentava ali, ninguém se conhecia, sentava ali pra jogar e pronto.”</p></blockquote>
   <figcaption>Yara</figcaption>
 </figure>
 
-<strong class="neto">Neto</strong> — E jogavam! Eu mesmo fui lá jogar Just Dance com o meu filho.
+<strong class="neto">Neto</strong> — E jogava. Eu mesmo fui lá jogar Just Dance com o meu filho.
 
-**Yara** — E o pessoal nem se conhecia. Então foi bem legal.
+**Yara** — Foi bem legal.
 
 <div class="fl-fotos fl-solo">
   <figure class="fl-foto">
@@ -181,130 +147,100 @@ Foi uma coisa bem familiar, vamos dizer assim.
   </figure>
 </div>
 
-<strong class="neto">Neto</strong> — Essa interação que o jogo eletrônico consegue proporcionar é muito interessante. E a possibilidade de fazer campeonatos? Imagino que, dependendo do jogo, seja um pouco mais complicado por causa da estrutura necessária.
+<strong class="neto">Neto</strong> — Essa interação que o jogo eletrônico pode dar é legal também. E pra fazer um campeonato? Dependendo do jogo, tem a questão das máquinas.
 
-**Diego** — Principalmente pelo envolvimento da galera. A gente precisa saber onde essas pessoas estão, quais são as propostas, as ideias delas.
+**Diego** — Depende principalmente do envolvimento da galera. A gente precisa saber onde o pessoal está, quais são as propostas, as ideias.
 
-É importante que o pessoal apareça, sente para conversar e participe da construção dessas atividades.
+É importante o pessoal aparecer, sentar pra conversar, discutir as ideias.
 
-## III — Antes do Flesh and Blood
+## Os primeiros encontros de card games
 
-Para quem frequenta os torneios de Flesh and Blood em Cianorte, talvez seja difícil imaginar uma época em que o jogo sequer fazia parte dos encontros.
+<strong class="neto">Neto</strong> — Então a ideia surgiu com o Magic?
 
-Antes dos Armories, dos Skirmishes e das intermináveis discussões sobre qual herói está quebrado, havia algumas mesas, jogadores de Magic e Yu-Gi-Oh! e um sujeito chamado Scopel disposto a ensinar quem quisesse aprender.
+**Diego** — Na realidade, os primeiros encontros foram de Magic e Yu-Gi-Oh! O Flesh and Blood veio depois.
 
-Foi justamente sobre esse período que a nossa conversa começou a tomar um rumo que eu não havia previsto nas minhas anotações.
+Foi no primeiro Encontro Geek da FLICIA que a gente conheceu o Scopel e o pessoal que estava com ele.
 
-<strong class="neto">Neto</strong> — Como começou a aproximação de vocês com o pessoal dos card games?
+A gente entrou em contato com eles pra falarem sobre os jogos. A partir dali, como o Scopel se dispôs a dar aula, começaram os encontros.
 
-**Diego** — Nessa parte geek, somos eu e a Yara que estamos à frente das atividades. Então, a gente sempre dependeu bastante do apoio da comunidade.
+O Scopel ia bastante pra Maringá, frequentava as lojas de lá e acabou conhecendo o Flesh and Blood.
 
-Quando começamos com os encontros, chamamos algumas pessoas que já estavam envolvidas com os jogos.
-
-**Yara** — Tinha o Scopel e o Wellington, que era o rapaz do Yu-Gi-Oh!. No começo, era mais o Scopel que encabeçava os encontros. Depois foi entrando mais gente.
-
-**Diego** — E aí a gente foi aumentando essa rede.
-
-<strong class="neto">Neto</strong> — Os primeiros encontros eram de Magic, então?
-
-**Diego** — Na realidade, os primeiros encontros eram de Magic e Yu-Gi-Oh!. O Flesh and Blood veio depois.
-
-<strong class="neto">Neto</strong> — Veio depois?
-
-**Diego** — Veio depois. Foi dentro do primeiro Encontro Geek da FLICIA que a gente conheceu o Scopel, o Wellington e o pessoal que estava com eles.
-
-Entramos em contato para que eles apresentassem os jogos. A partir dali, como o Scopel se dispôs a dar aula, começamos a fazer os encontros.
-
-<strong class="neto">Neto</strong> — E como o Flesh and Blood entrou nessa história?
-
-**Diego** — O Scopel ia bastante para Maringá, frequentava as lojas de lá e acabou conhecendo o Flesh and Blood.
-
-Aí ele trouxe o jogo para cá, falando que estava começando a jogar aquilo lá.
-
-É um jogo sensacional.
+Aí ele trouxe o jogo pra cá. É um jogo sensacional.
 
 <div class="fl-fotos fl-solo">
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/liga.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Seis pessoas no palco da FLICIA com os certificados, a medalha e o troféu da Liga de Card Games."><img src="/assets/img/entrevistas/flicia-2026/liga.webp" alt="Seis pessoas no palco da FLICIA com os certificados, a medalha e o troféu da Liga de Card Games." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Três anos depois das primeiras oficinas, a premiação da II Liga de Card Games de Cianorte na FLICIA de 2026.</figcaption>
+    <figcaption>Premiação da II Liga de Card Games de Cianorte na FLICIA de 2026.</figcaption>
   </figure>
 </div>
 
-<strong class="neto">Neto</strong> — E, no começo, tinha muito essa questão de ensinar as pessoas a jogar, né?
+<aside class="fl-local" aria-label="Card games em Cianorte">
+  <small>Card games em Cianorte</small>
+  <p>O Cianorte Card Masters é o portal de notícias onde Neto publica os <a href="/resultados/">resultados dos torneios</a>.</p>
+  <p>Em Cianorte, Lucas e Isa abriram a Damage, uma loja só de card games.</p>
+</aside>
 
-**Diego** — Sim. Eu mesmo, que nunca tinha jogado um card game, estava ali para aprender.
+<strong class="neto">Neto</strong> — O que você acha que está faltando pra galera se reunir de novo e tentar atrair mais gente?
 
-Todo mundo ajudava um ao outro. O pessoal se reunia para fazer uma competiçãozinha amistosa, às vezes o prêmio era um sleeve, uma carta, abrir um booster…
+**Diego** — No começo, eu mesmo, que nunca tinha jogado um card game, estava ali pra aprender.
 
-A comunidade toda se envolvia para fazer aquilo acontecer.
+Um ajudava o outro. O pessoal se reunia pra fazer uma competiçãozinha amistosa. O prêmio era um sleeve, uma carta, abrir um booster…
 
-O Scopel ensinava todo mundo. E essa sempre foi uma das ideias do projeto, que quem já soubesse jogar pudesse ensinar quem estava começando, para fomentar a cena dos card games.
+A comunidade toda se envolvia pra fazer aquilo acontecer.
 
-<strong class="neto">Neto</strong> — Uma das coisas que eu estava conversando com o Scopel era justamente sobre a possibilidade de abrir um pouco mais o time, chegar a outras pessoas. A gente tem o Pokémon, que acaba atraindo bastante a criançada, mas também existe um público mais velho que gostaria de aprender a jogar. Precisamos retomar um pouco essa iniciativa de ajudar quem está começando.
+<strong class="neto">Neto</strong> — O duro é que tem uma galera que já tem tudo do melhor pra jogar. Isso é uma barreira pra quem tá entrando.
 
-**Yara** — Tem gente que só quer jogar para brincar mesmo.
+**Diego** — Quando o projeto foi criado, era uma oportunidade pra quem já estava mais avançado ensinar quem estava começando. No começo, o Scopel ensinava todo mundo. Esse era o objetivo desde o início.
 
-**Diego** — É isso aí. Quando se falou em criar um time, eu imaginava que a parte mais séria da competição ficaria para o time.
+<strong class="neto">Neto</strong> — Eu estava conversando com o Scopel sobre abrir um pouco mais o time. O Pokémon atrai muita criança. Tem um pessoal mais velho que quer aprender a jogar também. A gente tem que voltar a ajudar o pessoal que está começando.
 
-Quando a gente se encontra, pode fazer um amistoso, se distrair, independentemente de você ser bom ou ruim no jogo.
+**Yara** — Tem gente que só quer jogar pra brincar mesmo.
 
-Aí, na hora de competir, vamos treinar para competir. Quer participar do time? Vamos! Quer ser aquele jogador que quer ganhar tudo? Beleza, vamos competir.
+**Diego** — É isso aí. Quando se falou em criar um time, eu pensei que a parte mais séria da competição ia ficar pro time.
 
-Mas também tem que existir aquele espaço para a pessoa simplesmente jogar.
+Quando a gente se encontra, é um amistoso. É pra distrair, seja você bom ou ruim.
 
-## IV — Uma coisa leva à outra
+Aí, na hora de competir, vamos treinar pra competir. Quer participar do time? Vamos! Quer ser o cara que quer ganhar tudo? Beleza, vamos competir.
 
-Na entrevista que fiz com Mabi e Arilson, descobri que a inspiração para a Guilda Medieval de Cianorte veio das feiras renascentistas norte-americanas que a Mabi acompanhava pela internet.
+## As mesas de RPG e a Guilda Medieval
 
-Conversando com Diego e Yara, descobri um pouco mais sobre o caminho que aquela ideia percorreu até ganhar vida.
+<strong class="neto">Neto</strong> — E o pessoal do RPG tá firme e forte aqui. Você vê que tá aumentando.
 
-E, curiosamente, lá estavam os jogadores de cartas outra vez.
+**Yara** — Acho que tem uma média de 15 a 20 pessoas.
 
-<strong class="neto">Neto</strong> — Você falou bastante sobre a importância do envolvimento da comunidade. A Guilda Medieval também surgiu de uma dessas conversas, não foi?
+<strong class="neto">Neto</strong> — Tem hora que o pessoal fala que não tem mais vaga nas mesas de RPG. Antes o pessoal ia pra jogar card game.
 
-**Diego** — Foi exatamente isso. Foi em um encontro de card games que a galera resolveu parar um pouco para conversar, discutir algumas ideias e levar uma proposta adiante.
+**Diego** — A ideia do projeto é reunir a comunidade geek, a comunidade nerd. O card game faz parte disso, o RPG também.
 
-Foi dali que saiu a Guilda Medieval.
+O objetivo é fazer a comunidade crescer. Reunir todo mundo, um jogando videogame, outro jogando card game, outro no RPG.
 
-<strong class="neto">Neto</strong> — E o Arilson abraçou a ideia. Vocês têm interesse em trazer um dia medieval para dentro da FLICIA ou acham mais interessante manter os eventos separados?
+Aí surge uma ideia de fazer um evento, alguém pergunta o que os outros acham, todo mundo consegue conversar.
 
-**Yara** — Acho que vai depender do cronograma. Como a FLICIA já reúne várias atividades, teria que avaliar se seria interessante colocar mais essa programação junto.
+<strong class="neto">Neto</strong> — Você não tem deck? Tem deck aqui. Você joga também.
 
-**Diego** — A Guilda surpreendeu bastante. Como era a primeira edição, todo mundo estava meio apreensivo para saber no que ia dar.
+**Diego** — Exatamente.
+
+A Guilda Medieval surgiu de um encontro desses. Foi num encontro de card games que a galera resolveu parar um pouco pra conversar e discutir a ideia.
+
+<strong class="neto">Neto</strong> — E o Arilson abraçou a ideia. Vocês têm interesse em trazer um dia medieval pra FLICIA ou preferem deixar separado?
+
+**Yara** — Vai depender do cronograma. A FLICIA já reúne várias atividades, então tem que ver se é interessante colocar mais essa junto.
+
+**Diego** — A Guilda surpreendeu bastante. Como era a primeira edição, todo mundo estava meio apreensivo pra saber no que ia dar.
 
 No final, muita gente comentou que ficou sabendo em cima da hora e que gostaria de ter participado também.
 
 Tanto a Guilda quanto o Encontro Geek são eventos que têm um potencial muito grande de atrair público.
 
-Quando você distribui essas ações ao longo do ano, acaba mantendo aquilo mais fresco na memória das pessoas. Tem a FLICIA em maio e, mais próximo do frio, pode ter um evento medieval, em que a pessoa consegue colocar uma roupa um pouco mais pesada e caprichar na caracterização.
+Quando você distribui essas ações ao longo do ano, fica mais fresco na memória das pessoas. Tem a FLICIA em maio e, mais perto do frio, pode ter um evento medieval. Aí dá pra colocar uma roupa mais pesada e caprichar no cosplay.
 
-É mais um evento para movimentar essa área. Também fica mais fácil de organizar.
-
-Atingimos parte do mesmo público, mas são vertentes diferentes.
+É mais um evento e fica mais fácil de organizar. Atinge parte do mesmo público, mas são vertentes diferentes.
 
 <aside class="fl-leia" aria-label="Entrevista relacionada">
   <small>Leia também</small>
   <a href="/blog/entrevista-arilson-mabi-guilda-medieval-cafe-e-masmorras/">Da Guilda Medieval às mesas do Café e Masmorras</a>
   <span>Entrevista com Mabi e Arilson</span>
 </aside>
-
-<strong class="neto">Neto</strong> — E o pessoal do RPG está firme e forte. A impressão que eu tenho é que está aumentando cada vez mais.
-
-**Yara** — Acho que temos uma média de 15 a 20 pessoas.
-
-<strong class="neto">Neto</strong> — Às vezes, vejo o pessoal falando que não tem mais vaga nas mesas de RPG. E, no começo, praticamente todo mundo ia para jogar card game.
-
-**Diego** — É que a ideia do projeto sempre foi reunir a comunidade geek, a comunidade nerd.
-
-O card game faz parte disso, o RPG também, os jogos eletrônicos…
-
-O objetivo é que a comunidade cresça. Que a gente possa reunir todo mundo, um jogando videogame, outro jogando card game, outro participando de uma mesa de RPG.
-
-Aí surge uma ideia de fazer um evento, alguém pergunta o que os outros acham, todo mundo consegue conversar.
-
-<strong class="neto">Neto</strong> — E, se você não tem um deck, tem um deck aqui. Você joga também.
-
-**Diego** — Exatamente.
 
 <div class="fl-fotos">
   <figure class="fl-foto">
@@ -313,49 +249,45 @@ Aí surge uma ideia de fazer um evento, alguém pergunta o que os outros acham, 
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/mesas.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Participantes conversam ao redor de uma mesa com cartas e fichas."><img src="/assets/img/entrevistas/flicia-2026/mesas.webp" alt="Participantes conversam ao redor de uma mesa com cartas e fichas." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Mais uma mesa de jogo na tarde de sábado.</figcaption>
+    <figcaption>Mesa de jogos na Arena Geek, no sábado à tarde.</figcaption>
   </figure>
 </div>
 
-## V — Uma final de Street Fighter no telão?
+## Street Fighter no telão e música de anime
 
-A essa altura, já tínhamos passado pela história dos card games, pelas mesas de RPG e por uma feira medieval.
+<strong class="neto">Neto</strong> — O que vocês pretendem pra Arena Geek no ano que vem?
 
-Resolvi consultar minhas anotações e lembrar que, originalmente, eu tinha ido até lá fazer uma entrevista sobre a FLICIA.
+**Diego** — A gente ainda está planejando. Queremos visitar outros eventos, buscar referências, fazer contatos.
 
-A programação da próxima edição ainda estava em aberto, mas isso não nos impediu de passar alguns minutos imaginando possibilidades.
+Com os Xbox e os livros de RPG, por exemplo, a gente consegue pensar em alguma coisa um pouco maior.
 
-<strong class="neto">Neto</strong> — Voltando à Arena Geek, o que vocês imaginam para a próxima FLICIA?
+**Yara** — Acho que dá pra fazer oficinas e trabalhar com os jogos eletrônicos. Talvez fazer alguma coisa com os Xbox.
 
-**Diego** — Ainda estamos planejando. A gente quer visitar outros eventos, buscar referências, fazer contatos e conhecer novas possibilidades.
+<strong class="neto">Neto</strong> — Se falar que vai ter um torneio de Street Fighter, também vai rolar uma treta.
 
-Com os equipamentos e os materiais que temos hoje, conseguimos pensar em alguma coisa um pouco maior.
+**Diego** — Acho bem possível a gente fazer um dia de jogos eletrônicos.
 
-**Yara** — Acho que dá para trabalhar com mais oficinas e explorar também os jogos eletrônicos. Talvez fazer alguma atividade com os Xbox.
+Tendo o console lá, qualquer um pode participar. Não precisa montar um deck, não precisa saber jogar.
 
-<strong class="neto">Neto</strong> — Agora, se vocês anunciarem um torneio de Street Fighter, também vai rolar uma treta, hein!
+Você abre as inscrições no dia e o cara fica competindo lá ao vivo, pra todo mundo ver.
 
-**Diego** — Eu acho bem possível a gente fazer um dia voltado aos jogos eletrônicos.
+<strong class="neto">Neto</strong> — Coloca a final num telão, rapaz! Isso seria legal pra caramba. Eu perderia lá na frente.
 
-Tendo os consoles disponíveis, conseguimos trabalhar com uma atividade da qual qualquer pessoa pode participar. A pessoa não precisa montar um deck, não precisa ter o equipamento em casa e pode até aprender a jogar ali.
+**Diego** — A gente foi a um evento em Arapongas em que fizeram uma competição assim.
 
-Você pode abrir as inscrições no próprio dia e colocar o pessoal para competir ao vivo, para todo mundo assistir.
+Eram dois computadores, um de frente pro outro, e uma televisão de umas 60 polegadas na frente dos jogadores, espelhando as partidas.
 
-<strong class="neto">Neto</strong> — Coloca a final em um telão, rapaz! Isso seria legal pra caramba. Eu perderia na frente de todo mundo, bem bonito.
+Era uma espécie de auditório. Os caras ficavam ali na frente e a galera assistia da arquibancada.
 
-**Diego** — A gente foi a um evento em Arapongas em que eles fizeram uma competição assim.
+<strong class="neto">Neto</strong> — E música? Não tem aquelas bandas que tocam música de anime e a galera canta junto?
 
-Eram dois computadores, um de frente para o outro, e uma televisão de umas 60 polegadas na frente dos jogadores, espelhando as partidas.
+**Diego** — A gente procura isso nas feiras também. Estamos sempre buscando referências, tentando encontrar esses grupos.
 
-Eles fizeram em uma espécie de auditório, com arquibancada. Os jogadores ficavam ali na frente e a galera assistia à competição.
+<strong class="neto">Neto</strong> — Seria legal no dia do desfile de cosplay.
 
-<strong class="neto">Neto</strong> — E música? Aquelas bandas que tocam músicas de anime, que a galera vai lá e canta junto?
+## As oficinas de origami e de mosaico
 
-**Diego** — É uma coisa que a gente procura também. Nos eventos que visitamos, estamos sempre buscando referências e tentando encontrar grupos que trabalhem com isso.
-
-<strong class="neto">Neto</strong> — Imagina uma banda dessas no dia do desfile de cosplay.
-
-A conversa sobre possíveis atrações acabou chegando às oficinas. Assunto em que, modestamente, tenho alguma experiência depois de passar algumas manhãs ensinando crianças a transformar folhas de papel em Pokémon.
+<strong class="neto">Neto</strong> — Esse ano foi menos gente na minha oficina de origami de Pokémon. Na passada deu um monte de criança. Não sei se foi o horário, o que foi. Eu até escolhi uns Pokémon mais fáceis de fazer.
 
 <div class="fl-fotos fl-solo">
   <figure class="fl-foto">
@@ -364,115 +296,90 @@ A conversa sobre possíveis atrações acabou chegando às oficinas. Assunto em 
   </figure>
 </div>
 
-<strong class="neto">Neto</strong> — Neste ano, a minha oficina de origami de Pokémon teve menos participantes. Na edição anterior apareceu um monte de crianças. Não sei se foi o horário ou alguma outra coisa. Eu até selecionei uns Pokémon mais fáceis de fazer dessa vez.
+**Diego** — Pode ter sido o local, os dois dias de programação… Ali na Avenida Santa Catarina, por exemplo, tem mais movimento de gente que está passeando.
 
-**Diego** — Pode ter sido uma questão do local, dos dois dias de programação… Na região da Avenida Santa Catarina, por exemplo, existe um movimento maior de pessoas que estão simplesmente passeando.
+O cosplay lotou pra caramba.
 
-Já o cosplay lotou bastante.
+Talvez uma das mudanças seja começar às 13h ou 14h, em vez de fazer o dia todo.
 
-Talvez uma das mudanças que a gente possa estudar seja concentrar as atividades a partir das 13h ou 14h, em vez de fazer o evento durante o dia inteiro.
+<strong class="neto">Neto</strong> — E essas oficinas, que nem a de Pokémon que eu fiz, não precisam ser a atração principal. Enquanto tá rolando uma coisa, dá pra fazer a oficina.
 
-<strong class="neto">Neto</strong> — E essas oficinas, como a de Pokémon que eu fiz, não precisam ser a atração principal. Elas podem acontecer enquanto outras atividades estão acontecendo.
+**Yara** — É, porque aí dá público pras duas, né?
 
-**Yara** — É, porque aí dá público para as duas, né?
+**Diego** — Acho que a cada edição a gente vai conseguir trazer mais público e fazer com que as pessoas fiquem mais tempo.
 
-**Diego** — Acho que, a cada edição, a gente vai conseguir trazer mais público e fazer com que as pessoas permaneçam mais tempo no evento.
+<strong class="neto">Neto</strong> — E aquela oficina de quebrar azulejo pra fazer as araucárias? Ficou muito bonito aquele painel na frente do Centro Cultural.
 
-<strong class="neto">Neto</strong> — Tem outra oficina que aconteceu em uma das edições da FLICIA e que eu achei muito legal. Aquela em que o pessoal quebrava os azulejos para fazer as araucárias. Ficou muito bonito aquele painel em frente ao Centro Cultural.
+**Diego** — Fazer um pra colocar lá também, né?
 
-**Diego** — Fazer um para colocar lá também, né?
-
-<strong class="neto">Neto</strong> — Verdade! Eu acho aquelas araucárias tão bonitas quanto os grafites.
+<strong class="neto">Neto</strong> — Verdade. Acho aquelas araucárias tão bonitas quanto os grafites.
 
 **Diego** — É um trabalho muito manual, né?
 
-<strong class="neto">Neto</strong> — E tinha um monte de gente fazendo. Devia ter umas vinte pessoas lá dentro quebrando azulejo.
+<strong class="neto">Neto</strong> — E foi um monte de gente. Devia ter umas vinte pessoas lá dentro quebrando azulejo.
 
 **Diego** — Foram dois dias de oficina.
 
-<strong class="neto">Neto</strong> — Imagina fazer alguma coisa nesse estilo, mas voltada para o universo geek, com algum personagem. Essa é uma oficina que eu iria atrás para participar. Eu achei muito legal e acabei não conseguindo participar daquela vez.
+<strong class="neto">Neto</strong> — Imagina fazer um negócio desses com um personagem. Cara, eu ia atrás dessa oficina. Achei muito legal e não consegui participar.
 
-**Diego** — A pessoa que ministrou aquela oficina dava algumas orientações para que todo mundo conseguisse fazer uma araucária, independentemente da habilidade que tivesse.
+**Diego** — A pessoa que deu a oficina ia orientando pra que todo mundo conseguisse fazer uma araucária, independentemente da habilidade.
 
-Por isso, quando você olha, parece que existe um certo padrão. Mas, na realidade, cada um fez do jeito que quis. Ela só orientou como fazer a araucária.
+Por isso, quando você olha, parece que tem um padrão. Na realidade, cada um fez do jeito que quis. Ela só orientou como fazer a araucária.
 
-Daria para pensar em um projeto nesse sentido dentro da cultura geek também.
+O que eu achei mais legal ainda é que o nome de todo mundo que participou está lá.
 
-<strong class="neto">Neto</strong> — E é uma coisa que fica para a cidade. Toda vez que alguém tira uma foto ali, o seu trabalho está lá também.
+<strong class="neto">Neto</strong> — E fica lá. Toda vez que alguém tira uma foto daquele painel, o seu nome tá lá também.
 
-**Diego** — E sabe o que eu achei mais legal ainda? O nome de todo mundo que participou está lá.
+## Um torneio ou uma oficina de card games?
 
-## VI — Voltar a ensinar
+<strong class="neto">Neto</strong> — Na FLICIA teve a premiação da Liga de Card Games. Não seria legal fazer um torneio lá?
 
-Entre tantas possibilidades para a próxima edição da FLICIA, havia uma que eu tinha levado anotada desde o início da entrevista.
+**Diego** — Eu e a Yara cuidamos dessa parte geek. A gente depende muito do apoio da comunidade. Pra qualquer atividade, precisa ter alguém junto, alguém pra encabeçar.
 
-Um torneio de card games.
+Quando a gente começou com os encontros, chamou o pessoal que já jogava.
 
-Afinal, temos jogadores, uma comunidade organizada, experiência com campeonatos e um público que vem crescendo a cada edição do evento.
+**Yara** — Tinha o Scopel, tinha o rapaz do Yu-Gi-Oh! No começo era mais o Scopel que encabeçava os encontros. Aí depois foi entrando a galera.
 
-Parecia uma ideia bastante razoável.
+**Diego** — A gente foi aumentando essa rede.
 
-Até ouvir o Diego contar como tudo começou.
-
-<strong class="neto">Neto</strong> — Em uma das edições da FLICIA tivemos a premiação da Liga de Card Games. Vocês já pensaram em realizar um torneio dentro do próprio evento?
-
-**Diego** — Para qualquer ação desse tipo, a gente precisa ter alguém da comunidade junto, alguém que esteja disposto a encabeçar a atividade.
-
-Isso vale tanto para os card games quanto para os jogos eletrônicos. Eu e a Yara sozinhos dificilmente conseguimos abraçar tudo.
-
-<strong class="neto">Neto</strong> — Pensando no que você acabou de falar, talvez, em vez de fazer um torneio na FLICIA, fosse interessante fazer uma atividade para ensinar as pessoas a jogar.
+<strong class="neto">Neto</strong> — E se, em vez de fazer um torneio na FLICIA, a gente ensinasse o pessoal a jogar?
 
 **Yara** — É interessante. Tipo uma oficina.
 
-<strong class="neto">Neto</strong> — Porque hoje não temos só o Scopel. Praticamente todo mundo que está ali já tem condições de ensinar. Se fizermos uma oficina com a participação dos jogadores, conseguimos quebrar um pouco aquela barreira de quem tem receio de começar. Foi mais ou menos o que aconteceu com a Liga.
+<strong class="neto">Neto</strong> — Porque hoje não tem só o Scopel. Todo mundo ali tá apto pra ensinar. Você faz uma oficina com todo mundo e isso dá uma quebrada naquele medo de começar. Foi mais ou menos a ideia da Liga.
 
 **Yara** — Foi.
 
-<strong class="neto">Neto</strong> — Na época, quase ninguém estava com o deck pronto ainda. Foi quando entraram o Adrian, o Hermes, a Tati e vários outros jogadores que hoje continuam com a gente.
+<strong class="neto">Neto</strong> — Na Liga, ninguém estava com o deck pronto ainda. Entraram o Adrian, o Hermes, a Tati e vários jogadores novos que hoje estão ali com a gente.
 
-**Yara** — Talvez começar pelo Pokémon, que é uma coisa mais simples. Fazer uma oficina de Pokémon e também trabalhar com o Flesh and Blood.
+**Yara** — Talvez começar pelo Pokémon, que é uma coisa mais simples. Fazer uma oficina de Pokémon e uma de Flesh and Blood.
 
-O Pokémon ainda é mais acessível e pode ser um primeiro chamariz.
+O Pokémon é mais acessível. Pode ser o primeiro chamariz.
 
-<strong class="neto">Neto</strong> — Para ensinar Pokémon tem que ter um pouco mais de paciência, porque acaba vindo bastante criança. Mas eu ensino! Já ensinei o Caetano. Acho que tem mais gente que também pode ajudar. Eu gostaria bastante de fazer uma de Flesh and Blood.
+<strong class="neto">Neto</strong> — Pra ensinar Pokémon tem que ter mais paciência, porque vem mais criança. Eu ensino. Já ensinei o Caetano. Acho que tem mais gente que pode ensinar também. Mas eu queria fazer uma de Flesh and Blood. Se a gente fizer uma oficina na próxima FLICIA, já tem a estrutura? Tem os decks, né?
 
-<strong class="neto">Neto</strong> — E vocês já têm algum material que poderia ser utilizado nessas oficinas?
+**Diego** — A gente tem parte da estrutura. Tem os decks e o material pra ensinar.
 
-**Diego** — Temos parte da estrutura. Existem decks e materiais que podem ser utilizados justamente para isso.
+Às vezes a pessoa quer conhecer o jogo e ainda não tem como montar um deck. Tendo o deck ali, ela pode sentar, aprender e jogar.
 
-Muitas vezes, a pessoa quer conhecer o jogo e ainda não tem condições de montar um deck. Se existe um deck disponível ali, ela pode sentar, aprender e brincar.
+Quem for dar a oficina tem que conversar com a gente e dizer do que precisa. A partir daí, a gente vê como pode ajudar.
 
-Quem quiser desenvolver uma oficina precisa conversar com a gente, apresentar a proposta e dizer do que necessita. A partir daí, conseguimos ver o que temos disponível e como podemos ajudar.
-
-<strong class="neto">Neto</strong> — Então vamos conversar depois sobre essas oficinas. Acho que no ano que vem a gente consegue fazer isso com mais tranquilidade.
-
-<strong class="neto">Neto</strong> — Yara, para finalizar, o que você gostaria de acrescentar?
-
-**Yara** — Acho que é tentar manter o que deu certo e melhorar. Gostaria realmente de fazer uma oficina para ensinar Pokémon, essas coisas.
-
-<figure class="fala">
-  <blockquote><p><span class="aspas" aria-hidden="true">“</span>Voltar ali com aquela coisa de ensinar, né?”</p></blockquote>
-  <figcaption>Yara</figcaption>
-</figure>
-
-<strong class="neto">Neto</strong> — Pokémon é só me chamar que eu vou. O Caetano já nem gosta mais de Pokémon. Quem compra os cartinhos agora sou eu.
+<strong class="neto">Neto</strong> — Vamos conversar depois, então, pra ver essas oficinas. Acho que ano que vem vai dar mais tranquilo.
 
 <div class="fl-fotos fl-solo">
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/dobraduras.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Participantes acompanham a demonstração de uma dobra de papel na oficina de Pokémon."><img src="/assets/img/entrevistas/flicia-2026/dobraduras.webp" alt="Participantes acompanham a demonstração de uma dobra de papel na oficina de Pokémon." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Na oficina de origami, a turma aprende uma dobra de cada vez.</figcaption>
+    <figcaption>Neto mostra como dobrar o papel na oficina de origami de Pokémon.</figcaption>
   </figure>
 </div>
 
-<p class="fl-fecho">Em 2023, dois jogadores foram à FLICIA ensinar outras pessoas a jogar cartas.</p>
+<strong class="neto">Neto</strong> — Yara, quer falar mais alguma coisa?
 
-De lá para cá, aprendemos a montar decks, discutir estratégias, organizar campeonatos, viajar para competir e reclamar do preço das cartas.
+**Yara** — Acho que é tentar melhorar. Talvez fazer uma oficina pra ensinar Pokémon, essas coisas. Voltar ali com aquela coisa de ensinar, né?
 
-Talvez esteja na hora de alguns de nós aprendermos a ocupar o outro lado da mesa.
+<strong class="neto">Neto</strong> — Pokémon é só me chamar que eu vou. O Caetano já não gosta mais de Pokémon. Sou eu que compro os cartinhos.
 
-<p class="fl-ultima"><strong>O de quem ensina.</strong></p>
-
-<p class="fl-assina"><em>— Neto</em></p>
+<p class="fl-nota"><em>Entrevista editada para leitura e organizada por temas.</em></p>
 
 <h2 id="fl-album-heading">A FLICIA de 2026 em imagens</h2>
 
@@ -487,11 +394,11 @@ Talvez esteja na hora de alguns de nós aprendermos a ocupar o outro lado da mes
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/caixas.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Participantes abrem caixas de jogos e separam cartas e peças em uma mesa."><img src="/assets/img/entrevistas/flicia-2026/caixas.webp" alt="Participantes abrem caixas de jogos e separam cartas e peças em uma mesa." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Antes da partida, a escolha do jogo.</figcaption>
+    <figcaption>Participantes separam as peças e as cartas dos jogos.</figcaption>
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/tabuleiro.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Jogadores analisam cartas, tabuleiros individuais e fichas dispostas sobre duas mesas."><img src="/assets/img/entrevistas/flicia-2026/tabuleiro.webp" alt="Jogadores analisam cartas, tabuleiros individuais e fichas dispostas sobre duas mesas." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>A Arena Geek também teve espaço para os jogos de tabuleiro.</figcaption>
+    <figcaption>Jogos de tabuleiro na Arena Geek.</figcaption>
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/plateia.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Público sentado diante do palco, com cosplayers e outras pessoas circulando ao fundo."><img src="/assets/img/entrevistas/flicia-2026/plateia.webp" alt="Público sentado diante do palco, com cosplayers e outras pessoas circulando ao fundo." width="1426" height="951" loading="lazy" decoding="async"></a>
@@ -503,7 +410,7 @@ Talvez esteja na hora de alguns de nós aprendermos a ocupar o outro lado da mes
   </figure>
   <figure class="fl-foto">
     <a href="/assets/img/entrevistas/flicia-2026/premiacao.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem. Grupo posa no palco do concurso com medalhas, troféu e adereços de cosplay."><img src="/assets/img/entrevistas/flicia-2026/premiacao.webp" alt="Grupo posa no palco do concurso com medalhas, troféu e adereços de cosplay." width="1426" height="951" loading="lazy" decoding="async"></a>
-    <figcaption>Um registro da premiação do concurso de cosplay.</figcaption>
+    <figcaption>Premiação do concurso de cosplay.</figcaption>
   </figure>
 </div>
 
@@ -553,11 +460,6 @@ Talvez esteja na hora de alguns de nós aprendermos a ocupar o outro lado da mes
   max-width: 45rem;
   margin-inline: auto;
   overflow-wrap: break-word;
-}
-.post-content #entrevista-flicia {
-  color: var(--muted,#c9c2aa);
-  font: 400 clamp(1.25rem,1.05rem + .6vw,1.49rem)/1.52 Georgia,serif;
-  color: #fff3cf; margin-block: 0 1.15rem;
 }
 .post-content #entrevista-flicia ~ h2 {
   padding-top: 1.25rem;
@@ -637,14 +539,13 @@ Talvez esteja na hora de alguns de nós aprendermos a ocupar o outro lado da mes
 .post-content .fl-foto a:focus-visible,.fl-capa:focus-visible,.fl-janela button:focus-visible { outline: 3px solid #f3c85b; outline-offset: 3px; }
 .fl-capa::after { content: "Ampliar foto"; font: 600 .8rem/1.25 "Barlow",sans-serif; background: #06110bdf; color: #fff; padding: .46rem .8rem; position: absolute; right: .7rem; bottom: .7rem; border-radius: 4px; }
 .post-content #entrevista-flicia ~ p.fl-nota { margin-top: 1.6rem; font: italic 1rem/1.55 Georgia,serif; color: #c9c2aa; }
-.post-content .fl-leia { border-left: 3px solid #27c568; padding: .5rem 1.15rem; max-width: 45rem; margin: 2rem auto; }
-.post-content .fl-leia small { text-transform: uppercase; letter-spacing: .12em; font-weight: 700; font-size: .75rem; color: #71da9b; }
+.post-content .fl-leia, .post-content .fl-local { border-left: 3px solid #27c568; padding: .5rem 1.15rem; max-width: 45rem; margin: 2rem auto; }
+.post-content .fl-leia small, .post-content .fl-local small { text-transform: uppercase; letter-spacing: .12em; font-weight: 700; font-size: .75rem; color: #71da9b; }
+.post-content .fl-local p { font: 400 1rem/1.5 "Barlow",system-ui,sans-serif; margin: .35rem 0 0; color: #e4dfce; text-align: left; }
+.post-content .fl-local p a { color: #f5e4b7; text-decoration: underline; text-underline-offset: 3px; }
 .post-content .fl-leia a { display: block; color: #f5e4b7; text-decoration-color: #9e8553; text-underline-offset: 4px; font: 700 clamp(1.2rem,2.1vw,1.5rem)/1.3 Georgia,serif; margin: .35rem 0; }
 .post-content .fl-leia a:hover { text-decoration-color: currentColor; }
 .post-content .fl-leia span { color: #c9c2aa; font-size: .96rem; }
-.post-content #entrevista-flicia ~ .fl-fecho { padding-top: 1.85rem; border-top: 1px solid var(--line); margin-top: 2.3rem; }
-.post-content #entrevista-flicia ~ .fl-ultima { font: bold italic clamp(1.5rem,3vw,2rem)/1.28 Georgia,serif; color: #fff1c7; margin-bottom: .45rem; }
-.post-content #entrevista-flicia ~ .fl-assina { color: #71da9b; font-weight: 700; margin-bottom: 3rem; }
 .post-content #fl-album-heading { max-width: none; }
 .post-content .fl-janela {
   position: fixed; inset: 0; margin: auto; color: #f9f7eb; background: #0a110e; border: 1px solid #4e503f;
@@ -667,10 +568,9 @@ html:has(.fl-janela[open]) { overflow: hidden; }
 @media (max-height: 490px) { .post-content .fl-janela img { max-height: 58vh; max-height: 58dvh; } }
 @media print {
   .fl-janela, .fl-capa::after { display: none !important; }
-  .post-content .fl-leia *, .post-content .fl-foto figcaption { color: #222; }
+  .post-content .fl-leia *, .post-content .fl-local *, .post-content .fl-foto figcaption { color: #222; }
 }
 .fl-album .fl-foto:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.post-content #entrevista-flicia ~ .fl-ultima strong { color: inherit; }
 </style>
 
 <script>
