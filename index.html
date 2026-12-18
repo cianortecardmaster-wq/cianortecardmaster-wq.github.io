@@ -27,7 +27,7 @@ image_alt: "Mesa de card games em um ambiente de fantasia representando a comuni
       <h1>É na mesa<br>que a história<br><em>acontece.</em></h1>
       <p>Card games, RPG e encontros presenciais. Encontre sua próxima mesa, acompanhe os resultados e conheça quem mantém o jogo vivo em Cianorte.</p>
       <div class="ccm-home-actions">
-        <a class="ccm-btn ccm-btn-green" href="#agenda-home">Ver agenda da semana <span>→</span></a>
+        <a class="ccm-btn ccm-btn-green" href="#agenda-home">Ver agenda e horários <span>→</span></a>
         <a class="ccm-btn ccm-btn-ghost" href="{{ whatsapp.url }}" target="_blank" rel="noopener noreferrer">Conhecer a comunidade</a>
       </div>
     </div>
@@ -48,16 +48,7 @@ image_alt: "Mesa de card games em um ambiente de fantasia representando a comuni
 
 <section class="ccm-home-section" id="agenda-home">
   <div class="container">
-    <div class="ccm-section-heading"><div><p class="ccm-kicker"><span>●</span> A semana nas mesas</p><h2>Próximos<br><em>encontros</em></h2></div><div><p>Dos eventos competitivos às mesas casuais.<br>Escolha seu jogo e chegue junto.</p><a href="{{ '/agenda/' | relative_url }}">Agenda completa →</a></div></div>
-    <div class="ccm-event-list" data-home-agenda-board>
-      {% for event in site.data.home_agenda %}
-      <a class="ccm-event-row ccm-event-{{ forloop.index }}" href="{{ event.url | relative_url }}" data-home-agenda-item data-weekday="{{ event.weekday }}">
-        <div class="ccm-event-day"><small>{{ event.day | slice: 0, 3 | upcase }}</small><strong>{{ event.weekday }}</strong></div>
-        <div class="ccm-event-title"><small>{{ event.game }}</small><h3>{{ event.title }}</h3></div>
-        <div class="ccm-event-detail"><span>◷ {{ event.time }}</span><span>⌖ {{ event.location }}</span></div><b>›</b>
-      </a>
-      {% endfor %}
-    </div>
+    <div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div><p><strong>DAMAGE:</strong> Terça a sexta: 16h às 22h. Sábado: 14h às 18h. Domingo: consultar o grupo do WhatsApp. <a href="{{ '/agenda/' | relative_url }}">Ver endereço e agenda</a></p>
   </div>
 </section>
 

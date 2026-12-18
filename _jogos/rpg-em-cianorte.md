@@ -41,6 +41,9 @@ tags:
   - Fantasia sombria
 ---
 
+<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+
+
 Se você pesquisou **RPG em Cianorte**, **onde jogar RPG de mesa em Cianorte**, **D&D Cianorte**, **Ordem Paranormal Cianorte**, **boardgames Cianorte** ou só queria uma desculpa socialmente aceita para rolar um dado e tomar decisões ruins em cavernas suspeitas, você chegou no lugar certo.
 
 O grupo de RPG da comunidade é o **Café e Masmorras**, administrado pelo **Mestre Arilson**. É ele quem ajuda a organizar as mesas, reunir jogadores e manter o caos narrativo dentro de um nível aceitável de sanidade. Os encontros acontecem de forma **quinzenal na Biblioteca Municipal**, e as mesas são combinadas pelo **WhatsApp**, onde os mestres passam as informações necessárias para cada campanha.

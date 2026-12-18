@@ -40,6 +40,9 @@ tags:
   - DAMAGE
 ---
 
+<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+
+
 Se você pesquisou **Yu-Gi-Oh! em Cianorte**, **Yugioh Cianorte**, **onde jogar Yu-Gi-Oh na região** ou só ouviu uma voz interna dizendo “é hora do duelo” depois de vinte anos, você chegou no lugar certo.
 
 **Yu-Gi-Oh!** é um dos card games mais famosos do Brasil e do mundo. Ele nasceu ligado a uma franquia gigantesca de mangá, anime, jogos digitais e cartas físicas, e até hoje carrega uma força nostálgica absurda. Muita gente conheceu o jogo pela TV, pelo Yugi, Kaiba, Joey, Exodia, Dragão Branco de Olhos Azuis e aquela estética dramática em que uma partida de cartas parecia decidir o destino da humanidade. Bons tempos. Levemente exagerados. Perfeitos.

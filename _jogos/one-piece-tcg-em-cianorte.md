@@ -41,6 +41,9 @@ tags:
   - Cartas colecionáveis
 ---
 
+<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+
+
 Se você pesquisou **One Piece Card Game em Cianorte**, **One Piece TCG Cianorte**, **onde jogar card game de anime em Cianorte** ou simplesmente quer colocar Luffy, Zoro, Nami, Ace, Law, Doflamingo e outros absurdos carismáticos em uma mesa de cartas, esta página é para você.
 
 O **One Piece Card Game** é o TCG oficial inspirado no universo de **One Piece**, um dos mangás e animes mais famosos do mundo. É um jogo de cartas colecionáveis com líderes, personagens, eventos, estágios, cartas DON!! e muita arte bonita para fazer o jogador dizer “é só para colecionar” antes de comprar sleeve, deck box e começar a falar de matchup.

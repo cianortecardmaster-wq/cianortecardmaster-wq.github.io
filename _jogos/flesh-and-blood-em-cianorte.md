@@ -31,6 +31,9 @@ tags:
   - DAMAGE
 ---
 
+<div class="cta-box"><h2>Encontros em recesso</h2><p>Os encontros de card games da comunidade estão temporariamente em recesso. Em 2027 teremos novidades, com a possibilidade de retomada dos encontros na Biblioteca Municipal de Cianorte.</p><p>Acompanhem o <a href="https://chat.whatsapp.com/HjmzPtLTCIALlwS2mIg55R">grupo de card games no WhatsApp</a> e os perfis do <a href="https://www.instagram.com/cianortecardmasters/">CC Masters</a> e do <a href="https://www.instagram.com/cafesemasmorras/">Café e Masmorras</a> no Instagram para mais informações.</p></div>
+
+
 Se você pesquisou **Flesh and Blood em Cianorte**, caiu no lugar certo. O **Cianorte Card Masters** reúne jogadores para partidas presenciais, treino, torneios, ligas e recepção de novatos que querem conhecer o jogo sem precisar decifrar a Matrix sozinho.
 
 Flesh and Blood é um **trading card game de duelo entre heróis**. Cada jogador controla um herói, escolhe armas e equipamentos, administra recursos usando o sistema de **pitch** das cartas e tenta sobreviver a uma troca de ataques, defesas, reações e decisões que parecem simples até você perceber que bloqueou errado e sua dignidade foi para o cemitério.

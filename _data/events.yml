@@ -1,48 +1,24 @@
-# Agenda fixa / locais de encontro
-# Edite este arquivo para atualizar horários, endereços, imagens e links do Google Maps.
-# A home usa _data/home_agenda.yml, então este arquivo alimenta a página /agenda/.
-
-- title: "Encontro semanal da comunidade"
-  game: "Flesh and Blood, Pokémon, Magic, RPG e jogos de tabuleiro"
-  day: "Domingo"
-  time: "13:30 - 18:00"
-  location: "Centro Cultural de Cianorte"
-  address: "Av. América, 4000 - Zona 6, Cianorte - PR, 87200-000"
-  image: "/assets/img/agenda/fachada-centro-cultural.webp"
-  maps_url: "https://www.google.com/maps/search/?api=1&query=Av.%20Am%C3%A9rica%2C%204000%20-%20Zona%206%2C%20Cianorte%20-%20PR%2C%2087200-000"
-  directions_url: "https://www.google.com/maps/dir/?api=1&destination=Av.%20Am%C3%A9rica%2C%204000%20-%20Zona%206%2C%20Cianorte%20-%20PR%2C%2087200-000"
-  maps_embed_url: "https://www.google.com/maps?q=Av.%20Am%C3%A9rica%2C%204000%20-%20Zona%206%2C%20Cianorte%20-%20PR%2C%2087200-000&output=embed"
-  calendar_note: "Domingo fixo"
-  note: "Aberto para quem já joga e para quem quer aprender. Confirme no grupo da comunidade em caso de feriado, evento especial ou mudança de local."
-
-- title: "DAMAGE — Loja de card games"
-  game: "Card games variados"
-  day: "Quarta a sábado"
-  time: "Conforme calendário"
-  location: "DAMAGE"
-  whatsapp_url: "https://wa.me/5544998849946"
-  whatsapp_phone: "(44) 99884-9946"
-  address: "Rua Ipiranga, 425, Zona 1 - Cianorte - PR"
-  image: "/assets/img/agenda/damage-logo.webp"
-  maps_url: "https://www.google.com/maps/search/?api=1&query=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR"
-  directions_url: "https://www.google.com/maps/dir/?api=1&destination=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR"
-  maps_embed_url: "https://www.google.com/maps?q=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR&output=embed"
-  calendar_note: "Calendário semanal"
-  note: "Quarta: Armory Flesh and Blood, 19:00 - 22:30. Quinta: Pokémon, 19:00 - 22:30. Sexta: Friday Night Magic, 19:00 - 22:30. Sábado: eventos, 14:00 - 18:00."
+- title: DAMAGE — Loja de card games
+  game: Card games variados
+  day: Terça a domingo
+  time: Horário de funcionamento
+  location: DAMAGE
+  whatsapp_url: https://wa.me/5544998849946
+  whatsapp_phone: (44) 99884-9946
+  address: Rua Ipiranga, 425, Zona 1 - Cianorte - PR
+  image: /assets/img/agenda/damage-logo.webp
+  maps_url: https://www.google.com/maps/search/?api=1&query=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR
+  directions_url: https://www.google.com/maps/dir/?api=1&destination=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR
+  maps_embed_url: https://www.google.com/maps?q=Rua%20Ipiranga%2C%20425%2C%20Zona%201%2C%20Cianorte%20-%20PR&output=embed
+  calendar_note: Horário comercial
+  note: 'Domingo: consultar o grupo do WhatsApp.'
   schedule:
-    - day: "Quarta"
-      event: "Armory"
-      game: "Flesh and Blood"
-      time: "19:00 - 22:30"
-    - day: "Quinta"
-      event: "Pokémon"
-      game: "Pokémon TCG"
-      time: "19:00 - 22:30"
-    - day: "Sexta"
-      event: "Friday Night Magic"
-      game: "Magic: The Gathering"
-      time: "19:00 - 22:30"
-    - day: "Sábado"
-      event: "Eventos"
-      game: "Card games variados"
-      time: "14:00 - 18:00"
+  - day: Terça a sexta
+    event: Funcionamento
+    time: 16:00 - 22:00
+  - day: Sábado
+    event: Funcionamento
+    time: 14:00 - 18:00
+  - day: Domingo
+    event: Consultar grupo do WhatsApp
+    time: A confirmar
