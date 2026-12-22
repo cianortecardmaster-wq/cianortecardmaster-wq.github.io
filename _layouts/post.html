@@ -217,6 +217,8 @@ layout: default
 
 {% if is_pokemon_result_detail %}
   {% include pokemon-result-standalone.html %}
+{% elsif is_fab_result_detail and post_style == "armory" %}
+  {% include armory-arcade.html %}
 {% elsif is_fab_result_detail %}
   {% include fab-result-standalone.html %}
 {% else %}

@@ -1,0 +1,323 @@
+{%- comment -%}
+  A ordem de results é a classificação do GEM. Participantes que saíram ficam em drops.
+  Rodadas só contam como confrontos quando há partidas individuais registradas.
+{%- endcomment -%}
+{%- assign aa_format = page.format | default: "Classic Constructed" -%}
+{%- assign aa_slug = aa_format | slugify -%}
+{%- assign aa_young = false -%}
+{%- assign aa_title = "Armory" -%}
+{%- if aa_slug == "classic-constructed" or aa_slug == "cc" -%}
+  {%- assign aa_title = "Armory CC" -%}
+{%- elsif aa_slug contains "silver-age" or aa_slug contains "blitz" or aa_slug contains "young" or aa_slug == "sage" -%}
+  {%- assign aa_young = true -%}
+  {%- if aa_slug contains "silver-age" or aa_slug == "sage" -%}{%- assign aa_title = "Armory SAGE" -%}{%- endif -%}
+{%- elsif aa_slug == "living-legend" -%}
+  {%- assign aa_title = "Armory LL" -%}
+{%- endif -%}
+{%- assign aa_place = page.local | default: page.location | default: page.venue | default: page.local_evento | default: "Cianorte" -%}
+{%- assign aa_date = page.event_date | default: page.date -%}
+{%- assign aa_all = page.results -%}
+{%- if page.drops.size > 0 -%}{%- assign aa_all = aa_all | concat: page.drops -%}{%- endif -%}
+{%- assign aa_anim = site.static_files | where_exp: "f", "f.path contains '/fab-heroes/animados/'" -%}
+{%- assign aa_pixel = site.static_files | where_exp: "f", "f.path contains '/fab-heroes/pixel/'" -%}
+{%- assign aa_files = aa_anim | concat: aa_pixel -%}
+{%- assign aa_games = page.partidas | default: page.matches | default: page.confrontos -%}
+{%- assign aa_count = aa_games | size -%}
+{%- assign aa_rounds = page.rounds | default: page.rodadas -%}
+{%- assign aa_byes = 0 -%}
+{%- assign aa_round_ids = "" -%}
+{%- for match in aa_games -%}
+  {%- assign rid = match.rodada | default: match.round | plus: 0 -%}
+  {%- if rid > 0 -%}{%- assign aa_round_ids = aa_round_ids | append: rid | append: "|" -%}{%- endif -%}
+  {%- if match.bye -%}{%- assign aa_byes = aa_byes | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign aa_round_ids = aa_round_ids | split: "|" | uniq -%}
+{%- if aa_count > 0 and aa_round_ids.size > 0 -%}{%- assign aa_has_games = true -%}{%- else -%}{%- assign aa_has_games = false -%}{%- endif -%}
+{%- assign aa_hero_keys = "" -%}
+{%- assign aa_heads = "" -%}
+{%- assign aa_ladder = "" -%}
+{%- assign aa_penultimate = page.results.size | minus: 1 -%}
+{%- assign aa_rows = "" -%}
+{%- assign aa_draws = false -%}
+{%- for row in aa_all -%}
+  {%- assign aa_record = row.record | default: row.campanha | default: row.score | split: "-" -%}
+  {%- if aa_record.size > 2 or row.draws or row.empates -%}{%- assign aa_draws = true -%}{%- endif -%}
+{%- endfor -%}
+{%- for row in aa_all -%}
+  {%- assign pos = forloop.index -%}
+  {%- assign ranked = true -%}
+  {%- if pos > page.results.size -%}{%- assign ranked = false -%}{%- endif -%}
+  {%- assign player = row.player | default: row.jogador | default: row.nome | default: "Jogador" | strip -%}
+  {%- assign hero = row.hero | default: row.heroi | default: row.deck | default: "Herói" | strip -%}
+  {%- assign short_hero = hero | split: "," | first -%}
+  {%- case short_hero -%}
+    {%- when "Zyggy Starlight", "Ziggy Starlight", "Jarl Vetreiði", "Jarl Vetreidi" -%}{%- assign short_hero = short_hero | split: " " | first -%}
+    {%- when "Ser Boltyn" -%}{%- assign short_hero = "Boltyn" -%}
+  {%- endcase -%}
+  {%- assign short_hero = row.hero_short | default: short_hero -%}
+  {%- assign key = hero | downcase | replace: 'α','a' | replace: 'ð','d' | replace: '&',' and ' | slugify: 'latin' -%}
+  {%- assign young = aa_young -%}
+  {%- if row.hero_version == "jovem" or row.hero_version == "young" -%}{%- assign young = true -%}{%- elsif row.hero_version == "regular" -%}{%- assign young = false -%}{%- endif -%}
+  {%- if young -%}
+    {%- assign info = site.data.fab_heroes.young[key] | default: site.data.fab_heroes.regular[key] -%}
+  {%- else -%}
+    {%- if key == "dr-mortimer" -%}{%- assign key = "dr-mortimer-blight-of-the-pits" -%}{%- endif -%}
+    {%- if key == "malice" -%}{%- assign key = "malice-domina-of-the-dead" -%}{%- endif -%}
+    {%- assign info = site.data.fab_heroes.regular[key] | default: site.data.fab_heroes.young[key] -%}
+  {%- endif -%}
+  {%- assign portrait = row.hero_icon | default: row.heroIcon | default: row.icon | default: "" -%}
+  {%- if portrait == "" or portrait contains "://" -%}
+    {%- if info.portrait -%}{%- assign portrait = "/" | append: info.portrait -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign art_id = info.portrait | default: key | remove_first: "assets/img/fab-heroes/" | remove: ".webp" -%}
+  {%- assign aa_hero_keys = aa_hero_keys | append: art_id | append: "|" -%}
+  {%- assign pixel_src = row.hero_pixel -%}
+  {%- assign motion_src = row.hero_animation -%}
+  {%- if aa_files.size > 0 -%}
+    {%- assign pixel_path = "/assets/img/fab-heroes/pixel/" | append: art_id -%}
+    {%- assign motion_path = "/assets/img/fab-heroes/animados/" | append: art_id -%}
+    {%- for art in aa_files -%}
+      {%- assign art_path = art.path | remove: art.extname -%}
+      {%- if art_path == pixel_path -%}{%- assign pixel_src = pixel_src | default: art.path -%}{%- endif -%}
+      {%- if art_path == motion_path -%}{%- assign motion_src = motion_src | default: art.path -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- assign sprite = "" -%}
+  {%- unless pixel_src -%}
+    {%- comment -%}Recortes da arte de 17/12. Coordenadas em pixels no arquivo de 906 × 904.{%- endcomment -%}
+    {%- case art_id -%}
+      {%- when "fang-dracai-of-blades" -%}{%- assign sprite = "408,80,88" -%}
+      {%- when "zyggy-starlight" -%}{%- assign sprite = "407,177,84" -%}
+      {%- when "pleiades-superstar" -%}{%- assign sprite = "407,273,84" -%}
+      {%- when "jarl-vetreidi" -%}{%- assign sprite = "407,370,83" -%}
+      {%- when "hala-bladesaint-of-the-vow" -%}{%- assign sprite = "407,464,83" -%}
+      {%- when "riptide-lurker-of-the-deep" -%}{%- assign sprite = "407,561,83" -%}
+      {%- when "puffin-hightail" -%}{%- assign sprite = "407,655,83" -%}
+      {%- when "viserai-the-forsaken" -%}{%- assign sprite = "407,754,83" -%}
+    {%- endcase -%}
+  {%- endunless -%}
+  {%- assign rec = row.record | default: row.campanha | default: row.score | replace: "–", "-" | strip -%}
+  {%- assign parts = rec | split: "-" -%}
+  {%- assign wins = row.wins | default: row.vitorias | default: parts[0] -%}
+  {%- assign losses = row.losses | default: row.derrotas | default: parts[1] -%}
+  {%- assign draws = row.draws | default: row.empates | default: parts[2] | default: 0 -%}
+  {%- if rec == "" and wins != nil -%}
+    {%- if losses != nil -%}
+      {%- assign rec = wins | append: "-" | append: losses -%}
+    {%- else -%}
+      {%- assign rec = wins | append: " V" -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign games_played = wins | plus: losses | plus: draws -%}
+  {%- assign aa_initial = hero | slice: 0 | upcase | escape -%}
+  {%- capture aa_avatar -%}
+    <span class="aa-initial" aria-hidden="true">{{ aa_initial }}</span>
+    {% if portrait != "" %}<img src="{{ portrait | relative_url | escape }}" alt="" decoding="async" {% if pos > 3 %}loading="lazy"{% endif %} onerror="this.hidden=true">{% endif %}
+  {%- endcapture -%}
+  {%- if ranked and pos <= 3 -%}
+    {%- assign card_name = info.name | default: hero -%}
+    {%- assign print_id = row.hero_print | default: info.card -%}
+    {%- assign custom_card = row.hero_card | default: "" | strip -%}
+    {%- if custom_card != "" -%}
+      {%- unless custom_card contains '://' -%}{%- assign custom_card = custom_card | relative_url -%}{%- endunless -%}
+    {%- endif -%}
+    {%- capture aa_one_head -%}
+      <li class="aa-medal aa-medal-{{ pos }}">
+        <div class="aa-ribbon" aria-hidden="true"><span class="aa-rank">{{ pos }}º</span></div>
+        <a class="aa-card-link" href="{% if portrait != "" %}{{ portrait | relative_url | escape }}{% else %}#jogador-{{ pos }}{% endif %}"
+           data-place="{{ pos }}º" data-player="{{ player | escape }}" data-hero="{{ card_name | escape }}" data-printing="{{ print_id | escape }}"
+           {% if custom_card != "" %}data-custom-card="{{ custom_card | escape }}"{% endif %}
+           {% if motion_src %}data-animation="{{ motion_src | relative_url | escape }}"{% endif %}
+           aria-label="{{ pos }}º lugar, {{ player | escape }}. Ampliar retrato de {{ card_name | escape }}">
+          <span class="aa-frame">
+            <span class="aa-art">{{ aa_avatar }}</span>
+          </span>
+        </a>
+        <a class="aa-caption" href="#jogador-{{ pos }}" aria-label="{{ pos }}º lugar, {{ player | escape }}, {{ hero | escape }}, {{ rec | escape }}. Ver estatísticas">
+          <strong class="aa-ink" style="--letters:{{ player | size }}">{{ player | escape }}</strong>
+          <span class="aa-name" title="{{ hero | escape }}">{{ short_hero | escape }}</span>
+          <span class="aa-score">{{ rec | default: "—" | escape }}</span>
+        </a>
+      </li>
+    {%- endcapture -%}
+    {%- assign aa_heads = aa_heads | append: aa_one_head -%}
+  {%- endif -%}
+  {%- if ranked -%}
+    {%- comment -%}O segundo andar é contado a partir do chão. Só o miolo se repete.{%- endcomment -%}
+    {%- if pos == 1 -%}
+      {%- assign aa_piece = 'topo' -%}
+    {%- elsif pos == page.results.size -%}
+      {%- assign aa_piece = 'base' -%}
+    {%- elsif pos == aa_penultimate -%}
+      {%- assign aa_piece = 'segundo' -%}
+    {%- else -%}
+      {%- assign aa_piece = 'andar' -%}
+    {%- endif -%}
+    {%- capture aa_one_level -%}
+      <li data-piece="{{ aa_piece }}">
+        <span class="aa-stone" aria-hidden="true"></span>
+        {% if page.results.size == 1 %}<span class="aa-stone aa-foot" aria-hidden="true"></span>{% endif %}
+        <a href="#jogador-{{ pos }}" class="aa-level" aria-label="{{ pos }}º lugar, {{ player | escape }}, {{ hero | escape }}, {{ rec | escape }}. Ver estatísticas">
+          <span class="aa-slot" aria-hidden="true">
+            <span class="aa-initial">{{ aa_initial }}</span>
+            {%- if sprite != "" -%}
+              {%- assign xy = sprite | split: "," -%}
+              <img class="aa-sprite" src="{{ '/assets/img/armory-arcade/galeria.webp' | relative_url }}" alt="" data-crop="{{ sprite }}" style="--x:{{ xy[0] }};--y:{{ xy[1] }};--w:{{ xy[2] }}" decoding="async">
+            {%- elsif pixel_src -%}
+              <img class="aa-pixel" src="{{ pixel_src | relative_url | escape }}" alt="" decoding="async">
+            {%- elsif portrait != "" -%}
+              <img class="aa-auto" src="{{ portrait | relative_url | escape }}" alt="" decoding="async">
+            {%- endif -%}
+          </span>
+          <span class="aa-label">
+            <strong class="aa-ink" style="--letters:{{ player | size }}">{{ player | escape }}</strong>
+            <span class="aa-meta"><span title="{{ hero | escape }}">{{ short_hero | escape }}</span><b>{{ rec | default: "—" | escape }}</b></span>
+          </span>
+        </a>
+      </li>
+    {%- endcapture -%}
+    {%- assign aa_ladder = aa_ladder | append: aa_one_level -%}
+  {%- endif -%}
+  {%- capture aa_one_row -%}
+    <tr id="jogador-{{ pos }}" tabindex="-1">
+      <td>{% if ranked %}{{ pos }}º{% else %}<span class="aa-drop">DROP</span>{% endif %}</td>
+      <th scope="row">{{ player | escape }}{% unless ranked %}{% if row.drop_apos_rodada != nil %}<small>Saída após a rodada {{ row.drop_apos_rodada | escape }}</small>{% endif %}{% endunless %}</th>
+      <td><div class="aa-character"><span>{{ aa_avatar }}</span>{{ hero | escape }}</div></td>
+      <td>{{ wins | default: "—" | escape }}</td>
+      <td>{{ losses | default: "—" | escape }}</td>
+      {% if aa_draws %}<td>{{ draws | escape }}</td>{% endif %}
+      <td>{% if games_played > 0 and wins != nil and losses != nil %}{{ wins | times: 100.0 | divided_by: games_played | round: 1 | replace: ".0", "" | replace: ".", "," }}%{% else %}—{% endif %}</td>
+    </tr>
+  {%- endcapture -%}
+  {%- assign aa_rows = aa_rows | append: aa_one_row -%}
+{%- endfor -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/armory-arcade.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<article class="aa" aria-labelledby="armory-title">
+  <section class="aa-scene aa-hero" id="podio" aria-label="Pódio">
+    <div class="aa-heading">
+      <p class="aa-divider"><span>Flesh and Blood</span></p>
+      <h1 id="armory-title" class="aa-ink">{{ aa_title }}</h1>
+      <div class="aa-info">
+        {% if aa_date %}<time datetime="{{ aa_date | date: '%Y-%m-%d' }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 0h2v2h6V0h2v2h3v13H0V2h3zm-1 6v7h12V6zm2 2h2v2H4zm4 0h2v2H8z" fill-rule="evenodd"/></svg>{{ aa_date | date: "%d/%m/%Y" }}</time>{% endif %}
+        <span><svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M4 0h8v2h2v7h-2v2h-2v2H9v2H7v-2H6v-2H4V9H2V2h2zm2 4v4h4V4z"/></svg>{{ aa_place | escape }}</span>
+        <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h2v10h7v2H1zm4-3h10v12H5zm2 2v8h6V2zm1 2h4v4H8z" fill-rule="evenodd"/></svg>{{ aa_format | escape }}</span>
+      </div>
+    </div>
+    {% if page.results.size > 0 %}<ol class="aa-podium aa-size-{{ page.results.size | at_most: 3 }}" aria-label="Primeiros colocados">{{ aa_heads }}</ol>{% endif %}
+    {% if page.results.size > 0 %}
+      <p class="aa-hint">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M10 6v8M6 10h8"/></svg>
+        Selecione uma carta para ampliar
+      </p>
+    {% endif %}
+  </section>
+  {% if page.results.size > 0 %}
+    <dialog class="aa-reader" aria-labelledby="aa-reader-title">
+      <div class="aa-reader-body">
+        <div class="aa-reader-head">
+          <h2 id="aa-reader-title" aria-live="polite"></h2>
+          <button class="aa-reader-close" type="button" autofocus aria-label="Fechar carta">Fechar <span aria-hidden="true">×</span></button>
+        </div>
+        <div class="aa-reader-content"><img alt="" referrerpolicy="no-referrer"></div>
+        <div class="aa-reader-tools">
+          <button type="button" data-step="-1" aria-label="Carta anterior">‹</button>
+          <button type="button" class="aa-zoom" aria-pressed="false">Ampliar mais</button>
+          <button type="button" class="aa-motion" hidden>Ver animação</button>
+          <button type="button" data-step="1" aria-label="Próxima carta">›</button>
+        </div>
+      </div>
+    </dialog>
+  {% endif %}
+  <nav class="aa-nav" aria-label="Seções deste Armory">
+    <a href="#podio">Pódio</a>
+    {% if page.results.size > 0 %}<a href="#torre">Torre de heróis</a>{% endif %}
+    <a href="#estatisticas">Estatísticas</a>
+    {% if aa_has_games %}<a href="#confrontos">Confrontos</a>{% endif %}
+  </nav>
+
+  {% if page.results.size > 0 %}
+  <section class="aa-scene aa-tower" id="torre" aria-labelledby="torre-titulo">
+    <h2 id="torre-titulo" class="aa-divider"><span class="aa-ink">Torre de heróis</span></h2>
+    <div class="aa-stage">
+      <img class="aa-atlas" src="{{ '/assets/img/armory-arcade/torre.webp' | relative_url }}" alt="" decoding="async" hidden>
+      <ol class="aa-levels" aria-label="Classificação do Armory">{{ aa_ladder }}</ol>
+    </div>
+    <div class="aa-signature">CC Masters <i></i> {{ aa_title }}{% if aa_date %} <i></i> {{ aa_date | date: "%d.%m.%Y" }}{% endif %}</div>
+  </section>
+  <div class="aa-poster">
+    <img class="aa-view" src="{{ '/assets/img/armory-arcade/vale.webp' | relative_url }}" alt="" hidden>
+    <button class="aa-save" type="button" hidden>
+      <svg viewBox="0 0 20 18" aria-hidden="true"><path fill-rule="evenodd" d="M0 0h20v18H0zm2 2v14h16V2zm2 11 4-5 3 3 2-2 3 4v1H4zm8-9h3v3h-3z"/></svg>
+      Salvar torre para o Instagram
+    </button>
+    <span class="aa-status" role="status"></span>
+    <dialog class="aa-dialog" aria-label="Torre para o Instagram">
+      <div>
+        <label class="aa-parts" hidden>Imagem
+          <select aria-label="Imagem para baixar"></select>
+        </label>
+        <img alt="Prévia da torre de heróis deste Armory">
+        <div><button type="button" class="aa-close">Fechar</button>
+          <a download="CC-Masters-Armory-{{ aa_date | date: '%Y-%m-%d' }}.png">Baixar PNG <small>1080 × 1350</small></a>
+        </div>
+      </div>
+    </dialog>
+  </div>
+  {% endif %}
+  <div class="aa-details">
+    <section id="estatisticas" aria-labelledby="stats-titulo">
+      <h2 class="aa-divider" id="stats-titulo"><span class="aa-ink">Estatísticas</span></h2>
+      <dl class="aa-stats">
+        <div><dt>Jogadores</dt><dd>{{ aa_all.size }}</dd></div>
+        <div><dt>Heróis distintos</dt><dd>{{ aa_hero_keys | split: "|" | uniq | size }}</dd></div>
+        {% if aa_rounds or aa_has_games %}<div><dt>Rodadas</dt><dd>{{ aa_rounds | default: aa_round_ids.size | escape }}</dd></div>{% endif %}
+        {% if aa_has_games %}<div><dt>Partidas</dt><dd>{{ aa_count | minus: aa_byes }}</dd></div>{% endif %}
+      </dl>
+      <table class="aa-table{% if aa_draws %} aa-draws{% endif %}">
+        <caption class="aa-sr">Classificação final do Armory e aproveitamento de cada jogador</caption>
+        <thead>
+          <tr>
+            <th scope="col" aria-label="Posição">#</th><th scope="col">Jogador<span class="aa-mobile"> / Herói</span></th>
+            <th scope="col">Herói</th><th scope="col"><span>Vitórias</span><abbr title="Vitórias">V</abbr></th>
+            <th scope="col"><span>Derrotas</span><abbr title="Derrotas">D</abbr></th>
+            {% if aa_draws %}<th scope="col"><span>Empates</span><abbr title="Empates">E</abbr></th>{% endif %}
+            <th scope="col"><span>Aproveitamento</span><abbr title="Aproveitamento">%</abbr></th>
+          </tr>
+        </thead>
+        <tbody>{{ aa_rows }}</tbody>
+      </table>
+      {% if aa_byes > 0 %}<p class="aa-note">Cada BYE vale uma vitória e fica fora da contagem de partidas.</p>{% endif %}
+    </section>
+    {% if aa_has_games %}
+    <section id="confrontos" aria-labelledby="matches-titulo">
+      <h2 class="aa-divider" id="matches-titulo"><span class="aa-ink">Confrontos</span></h2>
+      {% for rid in aa_round_ids %}
+        <details class="aa-round"{% if forloop.first %} open{% endif %}>
+          <summary>Rodada {{ rid | escape }}</summary>
+          <ul>
+            {% for match in aa_games %}
+              {% assign round_num = match.rodada | default: match.round | plus: 0 | append: "" %}
+              {% if round_num == rid %}
+                {% assign winner = match.vencedor | default: match.winner %}
+                {% assign loser = match.perdedor | default: match.loser %}
+                <li><strong>{{ winner | escape }}</strong>{% if match.bye %}<span>BYE</span><span>Sem adversário</span>{% else %}<span>venceu</span><span>{{ loser | escape }}</span>{% endif %}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </details>
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% assign aa_notes = content | strip %}
+    {% if aa_notes != "" %}<section class="aa-notes"><h2>Sobre o Armory</h2>{{ content }}</section>{% endif %}
+    <nav class="aa-links" aria-label="Mais do CC Masters">
+      <a href="{{ '/resultados/' | relative_url }}">Outros resultados</a>
+      <a href="{{ '/agenda/' | relative_url }}">Agenda</a>
+      <a href="{{ '/comunidade/' | relative_url }}">Comunidade</a>
+      <a href="{{ '/guias/guia-fab-para-lerdos/' | relative_url }}">Guia de Flesh and Blood</a>
+    </nav>
+    <img class="aa-fab" src="{{ '/assets/img/resultados/fab/img-logo-flesh-and-blood.png' | relative_url }}" alt="Flesh and Blood" loading="lazy">
+  </div>
+</article>
+<script defer src="{{ '/assets/js/armory-arcade.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

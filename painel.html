@@ -12,7 +12,7 @@ sitemap: false
 <meta name="theme-color" content="#0a100e">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://ckomcllckbmsvmgjapuc.supabase.co; script-src 'sha256-Tu2MTjY25Z498homkxfHPUs9A//dselsXNVvL9CU3po='; style-src 'sha256-nmxLZgFRTFCIB2HZj7smQX96iuO7emHCKYqjcKTRJh8='; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://ckomcllckbmsvmgjapuc.supabase.co; script-src 'sha256-beT6STPSUC1/J5VWTMvD9sSnhnLzwjfc33P1lptR0oU='; style-src 'sha256-nmxLZgFRTFCIB2HZj7smQX96iuO7emHCKYqjcKTRJh8='; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="cc-project" content="https://ckomcllckbmsvmgjapuc.supabase.co">
 <meta name="cc-publishable" content="sb_publishable_XfLtcWcImNisaT1m9oyfHg_582HZFoW">
 <title>Painel do Armory · CC Masters</title>
@@ -1114,7 +1114,7 @@ function showHome(){
     <div class="choices">${mode('simplificado','Informe jogador, herói, vitórias e colocação final.','Lançar classificação')}${mode('rodadas','Registre cada confronto, os BYEs e as desistências.','Lançar rodadas')}</div>
     <section><div class="line"><h2>Meus rascunhos</h2>${button('refresh',icon('refresh')+'Atualizar','plain')}</div>
     ${drafts.length?drafts.map((x,i)=>{const ev=x.dados.evento;return listRow('open',i,labelMode(x.modo)+' · '+shortDate(ev.data),(ev.formato||'Sem formato')+' · '+quantity(ev.players?.length||0,'jogador','jogadores')+' · '+new Date(x.atualizado_em).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}),'Continuar','edit')}).join(''):`<p class="empty">${icon('page')} Você ainda não tem rascunhos.</p>`}</section>
-    <section><h2>Últimos registros</h2><p class="muted">Estes registros ficam no banco do CC Masters. A página pública de resultados ainda é atualizada separadamente.</p>${events.length?events.map((ev,i)=>listRow('history',i,labelMode(ev.modo)+' · '+shortDate(ev.data),ev.formato+' · '+placeName(ev.local_id)+' · '+quantity(ev.rodadas,'rodada','rodadas'),'Ver','calendar')).join(''):'<p class="empty">Nenhum Armory registrado.</p>'}</section>
+    <section><h2>Últimos registros</h2><p class="muted">Abra um registro para baixar o resultado em Markdown e publicar no site.</p>${events.length?events.map((ev,i)=>listRow('history',i,labelMode(ev.modo)+' · '+shortDate(ev.data_evento),ev.formato+' · '+placeName(ev.local_id)+' · '+quantity(ev.rodadas,'rodada','rodadas'),'Ver','calendar')).join(''):'<p class="empty">Nenhum Armory registrado.</p>'}</section>
     </div>`;
 }
 const stages=()=>d.modo==='rodadas'?['event','players','matches','review']:['event','players','review'];
@@ -1187,6 +1187,62 @@ function roundView(){
 }
 
 
+// Exportação local de um registro confirmado. Não inclui IDs, dados de login nem rascunhos.
+function makeArmoryMarkdown(event,heroList,venues){
+  const quote=value=>JSON.stringify(String(value).trim().replace(/[\r\n]+/g,' ')
+    .replaceAll('<','‹').replaceAll('>','›').replaceAll('{','｛').replaceAll('}','｝'));
+  const place=venues.find(v=>v.id===event.local);
+  const date=displayDate(event.data), active=ranked(event), dropped=event.players.filter(p=>p.drop);
+  if(!place||!active.length||!dateOk(event.data))throw Error('Confira a data, o local e a classificação do Armory.');
+  const heroesById=new Map(heroList.map(h=>[h.id,h]));
+  const name=k=>{
+    const p=getPlayer(event,k);
+    if(!p?.name)throw Error('Um confronto ficou sem jogador. Consulte o registro novamente.');
+    return quote(p.name);
+  };
+  const lines=['---','published: true','title: '+quote('Armory – '+date),
+    'summary: '+quote('Classificação do Armory de '+event.formato+' de '+date+' em '+place.nome+'.'),
+    'game: "Flesh and Blood"','format: '+quote(event.formato),'rounds: '+Number(event.rodadas),
+    'next_armory: "Quarta • 19:30"','date: '+event.data,'author: "Cianorte Card Masters"','local: '+quote(place.nome),
+    'image: "/assets/img/banners/banner-armory-resultado-card.png"','image_alt: '+quote('Resultado do Armory de '+date)];
+  function standings(key,players){
+    if(!players.length)return;
+    lines.push(key+':');
+    for(const p of players){
+      const hero=heroesById.get(p.h);
+      if(!hero?.nome)throw Error('O cadastro do herói de '+p.name+' não está disponível.');
+      const {v,l}=scores(event,p);
+      lines.push('  - player: '+name(p.k),'    hero: '+quote(hero.nome),
+        '    hero_version: '+quote(hero.versao),'    wins: '+v);
+      if(l!==null)lines.push('    record: '+quote(v+'-'+l));
+      if(p.drop&&p.last!=='')lines.push('    drop_apos_rodada: '+Number(p.last));
+    }
+  }
+  standings('results',active);
+  standings('drops',dropped);
+  if(event.modo==='rodadas'&&event.games.length){
+    lines.push('partidas:');
+    for(const g of [...event.games].sort((a,b)=>a.r-b.r)){
+      lines.push('  - rodada: '+Number(g.r),'    vencedor: '+name(g.a),
+        g.b===null?'    bye: true':'    perdedor: '+name(g.b));
+    }
+  }
+  return lines.concat('---','').join('\n');
+}
+function downloadArmory(){
+  if(!d||!['history','done'].includes(page))return;
+  try{
+    const md=makeArmoryMarkdown(d,heroes,places);
+    const url=URL.createObjectURL(new Blob([md],{type:'text/markdown;charset=utf-8'}));
+    const link=document.createElement('a');
+    link.href=url;
+    link.download=d.data+'-armory.md';
+    document.body.append(link);
+    link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),30000);
+  }catch(err){notify(err.message,true)}
+}
+
 function reviewView(){
   const active=ranked(d),out=d.players.filter(p=>p.drop),full=d.modo==='rodadas',edit=page==='review',finished=page==='done';
   const row=(p,i)=>{
@@ -1196,7 +1252,7 @@ function reviewView(){
   const perRound=new Map();
   for(const g of d.games){if(!perRound.has(g.r))perRound.set(g.r,[]);perRound.get(g.r).push(g)}
   return `${!edit?button('home',icon('back')+'Painel','plain')+`<h1 id="heading" tabindex="-1">${finished?'Armory registrado':labelMode(d.modo)}</h1>`:''}
-    ${finished?`<div class="notice ok">${'Resultado confirmado no banco do CC Masters. A página pública do site ainda não exibe este registro.'}</div>`:''}
+    ${finished?`<div class="notice ok">${'Resultado confirmado no banco do CC Masters. A publicação no site é feita pelo GitHub.'}</div>`:''}
     <section class="box review">
       <div class="line"><h2>Classificação do GEM</h2>${edit?button('step',icon('edit')+'Editar ordem','plain',attr('step','players')):''}</div>
       <p class="muted">${esc(d.formato)} · ${shortDate(d.data)} · ${esc(placeName(d.local))}</p>
@@ -1207,7 +1263,8 @@ function reviewView(){
     </section>
     ${full?`<section class="box"><div class="line"><h2>Confrontos</h2>${edit?button('step',icon('edit')+'Editar rodadas','plain',attr('step','matches')):''}</div>
       ${[...perRound].sort(([a],[b])=>a-b).map(([r,ms])=>`<details class="round-list"><summary>Rodada ${r}<span>${quantity(ms.filter(g=>g.b).length,'partida','partidas')}${ms.some(g=>!g.b)?' · 1 BYE':''} ${icon('down')}</span></summary>${ms.map(g=>battle(g)).join('')}</details>`).join('')}</section>`:''}
-    ${edit?(`<div class="final-check"><label><input id="confirm-gem" type="checkbox">Conferi os resultados e a ordem final com o GEM.</label><p>O registro é definitivo no banco do CC Masters. Ele ainda não aparece no site.</p></div>`)+`<footer>${button('previous',icon('back')+'Voltar','outline')}${button('finish',icon('check')+'Registrar no banco','primary')}</footer>`:`<footer>${button('home',icon('back')+'Voltar ao painel','outline')}</footer>`}`;
+    ${edit?(`<div class="final-check"><label><input id="confirm-gem" type="checkbox">Conferi os resultados e a ordem final com o GEM.</label><p>O registro é definitivo no banco do CC Masters. Ele ainda não aparece no site.</p></div>`)+`<footer>${button('previous',icon('back')+'Voltar','outline')}${button('finish',icon('check')+'Registrar no banco','primary')}</footer>`:`<p class="footnote">Para publicar no site, envie o arquivo .md à pasta <strong>_comunidade/Armory</strong> no GitHub. Se já houver um evento com a mesma data, confira o nome do arquivo antes de enviar.</p>
+      <footer>${button('home',icon('back')+'Voltar ao painel','outline')}${button('export-md',icon('page')+'Baixar resultado (.md)','primary')}</footer>`}`;
 }
 function openPanel(){
   $('gate').hidden=true;$('main').hidden=false;
@@ -1328,6 +1385,7 @@ function action(e){
       catch(err){notify(err.message,true)}
       break;
     }
+    case 'export-md':return downloadArmory();
     case 'history':return withBusy(()=>viewEvent(+index),'Consultando resultado…');
     case 'save':return withBusy(saveDraft,'Salvando rascunho…');
     case 'step':{
