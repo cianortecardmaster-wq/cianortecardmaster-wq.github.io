@@ -10,11 +10,13 @@
       <span></span>
     </button>
 
-    <nav class="main-nav" aria-label="Menu principal">
+    <nav class="main-nav" aria-label="Menu principal"
+         style="max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); overflow-y: auto;">
       <a href="{{ '/agenda/' | relative_url }}">Agenda</a>
       <a href="{{ '/resultados/' | relative_url }}">Resultados</a>
       <a href="{{ '/posts/' | relative_url }}">Publicações</a>
       <a href="{{ '/comunidade/' | relative_url }}">Comunidade</a>
+      <a href="{{ '/painel/' | relative_url }}">Login</a>
     </nav>
   </div>
 </header>
